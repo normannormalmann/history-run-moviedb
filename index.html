@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="Die Geschichte der Welt in 150 Spielfilmen und Serien. Mit historischen Einordnungen, Filmplakaten und einer persönlichen Merkliste.">
+  <title>Filmzeitreise — Geschichte im Heimkino</title>
+  <link rel="icon" href="blende.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stil.css">
+  <script defer src="katalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="oben">
+<header>
+  <div class="top wrap">
+    <a class="wordmark" href="#oben" aria-label="Filmzeitreise, Start"><img src="blende.svg" width="32" height="32" alt="">Filmzeitreise</a>
+    <nav aria-label="Meine Filme">
+      <button id="shelf" aria-pressed="false"><span data-icon="save"></span>Merkliste <b id="marked">0</b></button>
+      <button id="seenList" aria-pressed="false" aria-label="Gesehene Titel">
+        <svg id="ring" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><circle id="arc" cx="16" cy="16" r="13" pathLength="100"/><path d="m10.5 16 4 4 7-8"/></svg>
+        <span><b id="total">0</b> / 150 <span class="desktop">gesehen</span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="overline"><i></i> 7 Epochen <span>✦</span> 150 Titel</div>
+    <h1>Geschichte<br><em>im Heimkino.</em></h1>
+    <p>Von der letzten Eiszeit bis heute. 124 Spielfilme und 26 Serien oder Mehrteiler führen dich um die Welt.</p>
+    <div class="hero-actions">
+      <button class="primary" id="start"><span id="startText">Reise beginnen</span> <span data-icon="forward"></span></button>
+      <button class="glass" id="world"><span data-icon="globe"></span> Weltreise · 50</button>
+    </div>
+    <button id="pairMenu" aria-haspopup="dialog"><span data-icon="pair"></span> 16 Doppelabende entdecken <span data-icon="forward"></span></button>
+  </div>
+</section>
+<main id="programm" class="wrap">
+  <section class="chooser" aria-label="Programm filtern">
+    <div class="rail" id="eras" role="group" aria-label="Epochen"></div>
+    <div class="toolbar">
+      <label class="search"><span data-icon="search"></span><input id="query" type="search" placeholder="Titel, Ort oder Jahr suchen" aria-label="Titel, Ort oder Jahr suchen" autocomplete="off"></label>
+      <label class="choice"><select id="route" aria-label="Route"><option value="all">Alle Routen</option><option value="world">Weltreise · 50</option><option value="short">Kurzroute · 30</option><option value="nap">Napoleon bis 1848</option></select></label>
+      <label class="choice"><select id="region" aria-label="Region"><option value="">Alle Regionen</option></select></label>
+      <label class="choice"><select id="type" aria-label="Format"><option value="">Alle Formate</option><option value="f">Spielfilme</option><option value="s">Serien &amp; Mehrteiler</option></select></label>
+      <label class="choice"><select id="lens" aria-label="Historische Einordnung"><option value="">Geschichtsbezug</option><option value="r">Reale Ereignisse</option><option value="z">Freie Handlung</option><option value="m">Stark stilisiert</option></select></label>
+      <label class="toggle"><input id="unseen" type="checkbox"><i></i>Ungesehen</label>
+      <div class="views" role="group" aria-label="Ansicht"><button id="grid" data-icon="grid" aria-label="Plakate" aria-pressed="true" title="Plakate"></button><button id="rows" data-icon="rows" aria-label="Zeitstrahl" aria-pressed="false" title="Zeitstrahl"></button></div>
+    </div>
+    <div class="summary"><span id="result" role="status"></span><button class="link" id="reset" hidden>Alles zurücksetzen</button><button class="link" id="info" type="button">Über die Auswahl</button></div>
+  </section>
+  <noscript>Bitte aktiviere JavaScript, um den Filmkatalog zu öffnen.</noscript>
+  <div id="results"></div>
+  <div id="empty" hidden><span data-icon="film"></span><h2 id="emptyHeading">Keine Treffer</h2><p id="emptyText"></p><button id="all" class="primary">Alle Titel ansehen</button></div>
+</main>
+<footer class="wrap">
+  <div><a class="wordmark" href="#oben"><img src="blende.svg" width="25" height="25" alt="">Filmzeitreise</a><p>© Plakate und Cover bei den jeweiligen Rechteinhabern.<br>Bildnachweise stehen bei jedem Titel.</p></div>
+  <div class="footerActions"><button id="credits">Bildnachweise</button><button id="manage">Fortschritt &amp; Einstellungen</button><a href="#oben">Nach oben ↑</a></div>
+</footer>
+<dialog id="modal" aria-labelledby="modalHeading"><div id="inner"></div><button id="close" class="circle" aria-label="Schließen" data-icon="close"></button></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
