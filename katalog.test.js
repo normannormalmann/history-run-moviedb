@@ -120,6 +120,18 @@ test('Bilder und Vorschau sind da und klein genug',()=>{
   assert.match(page,/og:image" content="https:[^"]+\/vorschau\.jpg"/);
   assert.doesNotMatch(fs.readFileSync(__dirname+'/stil.css','utf8'),/panorama\.png/);
 });
+test('Impressum und Datenschutz sind erreichbar und laden nichts von außen',()=>{
+  const read=n=>fs.readFileSync(__dirname+'/'+n,'utf8'),index=read('index.html');
+  for(const name of ['impressum.html','datenschutz.html']){
+    const page=read(name);
+    assert.ok(index.includes('href="'+name+'"'));
+    assert.match(page,/01099 Dresden/);assert.match(page,/mailto:/);
+    assert.doesNotMatch(page,/<script|src="https?:/);
+  }
+  // Die genannte Zahl der Plakate stimmt mit dem Katalog überein.
+  const count=films.filter(f=>f.provider==='MoviePosterDB').length;
+  assert.ok(read('datenschutz.html').includes(count+' Vorschaubilder')&&index.includes(count+' Plakate kommen'));
+});
 // Stellt den Katalog um und muss deshalb zuletzt laufen.
 test('Die englische Fassung ist vollständig',()=>{
   const page=fs.readFileSync(__dirname+'/index.html','utf8').replace(/<script>[^]*?<\/script>/g,'').replace(/^[^]*<body/,'<body').replace(/<noscript>.*?<\/noscript>/,'').replace(/&amp;/g,'&');

@@ -280,6 +280,8 @@ globalThis.ENGLISCH_TEXT = {
 "Was schauen wir heute?":"What shall we watch?",
 "Über die Auswahl":"About the selection",
 "74 Plakate kommen von MoviePosterDB. Beim Laden erfährt der Anbieter deine IP-Adresse.":"74 posters come from MoviePosterDB. When they load, the provider sees your IP address.",
+"Impressum":"Legal notice",
+"Datenschutz":"Privacy",
 "Plakate laden":"Load posters",
 "Der Katalog konnte nicht geladen werden. Bitte lade die Seite neu.":"The catalogue could not be loaded. Please reload the page.",
 "Karte vergrößern":"Zoom in on the map",

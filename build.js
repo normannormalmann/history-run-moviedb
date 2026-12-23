@@ -7,6 +7,7 @@ const css=read('stil.css').replace('panorama.webp',data('panorama.webp','image/w
 const code=['katalog.js','englisch.js','karte.js','app.js'].map(name=>read(name).replace(/<\/script/gi,'<\\/script')).join('\n');
 const html=read('index.html').replaceAll('blende.svg',data('blende.svg','image/svg+xml'))
   .replace(/ *<link rel="preload".*\n/,'')
+  .replace(/href="(impressum|datenschutz)\.html"/g,'href="https://normannormalmann.github.io/history-run-moviedb/$1.html"')
   .replace('<link rel="stylesheet" href="stil.css">',()=>'<style>'+css+'</style>')
   .replace('<script defer src="katalog.js"></script>','')
   .replace('<script defer src="englisch.js"></script>','')

@@ -35,6 +35,7 @@ Your progress and watchlist are stored in your browser. Under **Progress & setti
 | `englisch.js` | English titles, texts and labels |
 | `app.js` | Filters, eras, views, watchlist, progress and backup |
 | `index.html`, `stil.css` | Page structure and layout for desktop and phone |
+| `impressum.html`, `datenschutz.html` | Legal notice and privacy policy (German with English summary) |
 | `karte.js` | World map outlines ([Natural Earth](https://www.naturalearthdata.com/), public domain) and one location per title |
 | `panorama.webp`, `blende.svg` | Title image and logo made for this project, `panorama.png` is the original |
 | `vorschau.jpg` | Preview image for shared links |

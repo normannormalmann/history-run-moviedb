@@ -21,7 +21,7 @@ jobs:
       - name: README und Bildnachweise passen zum Katalog
         run: node readme.js && git diff --exit-code
       - name: Dateien der Webseite sammeln
-        run: mkdir _site && cp index.html stil.css katalog.js englisch.js karte.js app.js blende.svg panorama.webp vorschau.jpg _site/
+        run: mkdir _site && cp index.html impressum.html datenschutz.html stil.css katalog.js englisch.js karte.js app.js blende.svg panorama.webp vorschau.jpg _site/
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:

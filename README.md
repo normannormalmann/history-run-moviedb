@@ -47,6 +47,7 @@ Fortschritt und Merkliste speichert der Browser lokal. Unter **Fortschritt & Ein
 | `englisch.js` | Englische Titel, Texte und Beschriftungen |
 | `app.js` | Filter, Epochen, Ansichten, Merkliste, Fortschritt und Datensicherung |
 | `index.html`, `stil.css` | Seitenstruktur und Layout für Desktop und Smartphone |
+| `impressum.html`, `datenschutz.html` | Impressum und Datenschutzerklärung der Webseite |
 | `karte.js` | Umrisse der Weltkarte ([Natural Earth](https://www.naturalearthdata.com/), gemeinfrei) und ein Schauplatz je Titel |
 | `panorama.webp`, `blende.svg` | Titelmotiv und Markenzeichen, `panorama.png` ist das Original |
 | `vorschau.jpg` | Vorschaubild für geteilte Links |

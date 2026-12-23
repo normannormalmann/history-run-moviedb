@@ -317,3 +317,11 @@ html.failed :is(#programm,body>footer){display:none}
 
 /* Am Handy steht der Schalter „Ungesehen“ neben der Trefferzahl, die Links darunter nutzen die volle Breite. */
 @media(max-width:620px){.summary{width:100%;pointer-events:none}.summary .link{pointer-events:auto}.summary #result{padding-right:126px;min-height:34px}}
+
+/* Impressum und Datenschutz */
+.legal{max-width:760px;padding:28px 0 50px}
+.legal h1{font-size:clamp(38px,7vw,58px);line-height:1.05;margin:38px 0 14px}
+.legal h2{font-size:23px;line-height:1.25;margin:30px 0 8px}
+.legal p,.legal li{color:#d4d3d0;margin:8px 0;overflow-wrap:anywhere}
+.legal ul{padding-left:22px;margin:0}
+.legal section,.legal nav{margin-top:40px;border-top:1px solid var(--hair);padding-top:6px}
