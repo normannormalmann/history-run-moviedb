@@ -3,6 +3,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 require('./katalog.js');
 const {timePos,yearLabel,CHAPTERS,LENSES,REGIONS,PAIRS,keywords,selectCatalog,parseProgress}=require('./app.js');
+const {project,ORTE,LAND}=require('./karte.js');
 const films=globalThis.FILME.map(f=>({...f,keywords:keywords(f)}));
 const pick=(extra={},seen=[],saved=[])=>selectCatalog(films,{search:'',route:'all',...extra},new Set(seen),new Set(saved));
 test('237 Titel, sieben Epochen, 30 Favoriten und die ursprünglichen IDs',()=>{
@@ -69,6 +70,17 @@ test('Genannte Jahre bleiben in der Beschriftung erhalten',()=>{
   const label=id=>yearLabel(films.find(f=>f.id===id));
   assert.deepEqual([12,28,149,191,228].map(label),['um 391','um 1529','um 2012','um 1942','um 1980']);
   for(const f of films){const m=f.period.match(/^um (\d{3,4})(?!\d)/);if(m)assert.ok(label(f.id).includes(m[1]),f.title)}
+});
+test('Jeder Titel hat einen Punkt auf der Karte, der zu seiner Region passt',()=>{
+  assert.equal(Object.keys(ORTE).length,237);
+  assert.ok(LAND.startsWith('M') && !LAND.includes('NaN'));
+  // Grobe Rahmen: [Süd, Nord, West, Ost]
+  const frame={af:[-36,38,-19,52],sa:[-56,14,-93,-34],us:[18,50,-160,-66],ka:[13,33,-118,-59],se:[-12,29,92,142],su:[5,39,60,93],oa:[24,54,73,146],oz:[-48,-10,112,180],wa:[12,42,25,64],eu:[34,72,-25,60]};
+  for(const f of films){
+    const [lat,lon]=ORTE[f.id],[x,y]=project(lat,lon);
+    assert.ok(x>0&&x<1000&&y>0&&y<440,f.title);
+    if(f.regions.length)assert.ok(f.regions.some(r=>{const [s,n,w,e]=frame[r];return lat>=s&&lat<=n&&lon>=w&&lon<=e}),f.title);
+  }
 });
 test('Lesen von Sicherungen und alten Fortschritts-IDs',()=>{
   assert.deepEqual([...parseProgress(films,['film-01','film-40','film-999']).seen],[1,40]);

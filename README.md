@@ -11,6 +11,9 @@ Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enth
 Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt die 74 Vorschauen von MoviePosterDB und sonst gestaltete Titelkarten. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
 
 - Der **Zeitstrahl** bleibt beim Scrollen oben stehen und zeigt, in welcher Zeit du gerade bist. Ein Tippen oder Ziehen springt in eine andere Zeit. Mit den Pfeiltasten geht es Reihe für Reihe weiter.
+- Die **Weltkarte** (Globus neben der Ansichtsauswahl) zeigt jeden Titel an einem wichtigen Schauplatz. Beim Ziehen am Zeitstrahl wandert die Reise über die Karte. Mit einem Regionenfilter zoomt sie auf das Gebiet.
+- **Was schauen wir heute?** öffnet einen zufälligen ungesehenen Titel, passend zu den gesetzten Filtern.
+- In der Detailansicht führt **Wo läuft das?** zur Suche von JustWatch. Jeder Titel hat eine eigene Adresse, die du teilen kannst.
 - **Weltreise** zeigt die 137 später aufgenommenen Filme und Serien. Mit **Alle Routen** kehrst du zu allen 237 Titeln zurück.
 - Im **Regionenfilter** kannst du zum Beispiel Südostasien wählen oder ganz Asien erkunden. Er erfasst Handlungsorte und erzählte Perspektiven. Mehrere Zuordnungen sind möglich. Die Zuordnung sagt nichts über das Produktionsland aus.
 - Unter **24 Doppelabende entdecken** findest du thematische Paare. Über **Perspektivwechsel** in der Detailansicht gelangst du direkt zum zweiten Film.
@@ -40,6 +43,7 @@ Fortschritt und Merkliste speichert der Browser lokal. Unter **Fortschritt & Ein
 | `katalog.js` | Titel, historische Anmerkungen, Quellen, Bildadressen und feste IDs |
 | `app.js` | Filter, Epochen, Ansichten, Merkliste, Fortschritt und Datensicherung |
 | `index.html`, `stil.css` | Seitenstruktur und Layout für Desktop und Smartphone |
+| `karte.js` | Umrisse der Weltkarte ([Natural Earth](https://www.naturalearthdata.com/), gemeinfrei) und ein Schauplatz je Titel |
 | `panorama.png`, `blende.svg` | Eigenes Titelmotiv und Markenzeichen |
 | `katalog.test.js` | Daten- und Funktionstests |
 | `build.js` | Erzeugt eine einzelne HTML-Datei mit den lokalen Ressourcen |

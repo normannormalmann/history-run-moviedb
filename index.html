@@ -9,6 +9,7 @@
   <link rel="icon" href="blende.svg" type="image/svg+xml">
   <link rel="stylesheet" href="stil.css">
   <script defer src="katalog.js"></script>
+  <script defer src="karte.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body id="oben">
@@ -46,9 +47,9 @@
       <label class="choice"><select id="type" aria-label="Format"><option value="">Alle Formate</option><option value="f">Spielfilme</option><option value="s">Serien &amp; Mehrteiler</option></select></label>
       <label class="choice"><select id="lens" aria-label="Historische Einordnung"><option value="">Geschichtsbezug</option><option value="r">Reale Ereignisse</option><option value="z">Freie Handlung</option><option value="m">Stark stilisiert</option></select></label>
       <label class="toggle"><input id="unseen" type="checkbox"><i></i>Ungesehen</label>
-      <div class="views" role="group" aria-label="Ansicht"><button id="grid" data-icon="grid" aria-label="Plakate" aria-pressed="true" title="Plakate"></button><button id="rows" data-icon="rows" aria-label="Zeitstrahl" aria-pressed="false" title="Zeitstrahl"></button></div>
+      <div class="views" role="group" aria-label="Ansicht"><button id="grid" data-icon="grid" aria-label="Plakate" aria-pressed="true" title="Plakate"></button><button id="rows" data-icon="rows" aria-label="Zeitstrahl" aria-pressed="false" title="Zeitstrahl"></button><button id="mapView" data-icon="globe" aria-label="Weltkarte" aria-pressed="false" title="Weltkarte"></button></div>
     </div>
-    <div class="summary"><span id="result" role="status"></span><button class="link" id="reset" hidden>Alles zurücksetzen</button><button class="link" id="info" type="button">Über die Auswahl</button></div>
+    <div class="summary"><span id="result" role="status"></span><button class="link" id="reset" hidden>Alles zurücksetzen</button><button class="link" id="lucky" type="button">Was schauen wir heute?</button><button class="link" id="info" type="button">Über die Auswahl</button></div>
   </section>
   <div id="timeline" hidden>
     <div class="now"><strong id="tlYear"></strong><span id="tlEra"></span></div>
@@ -61,6 +62,15 @@
     </div>
   </div>
   <noscript>Bitte aktiviere JavaScript, um den Filmkatalog zu öffnen.</noscript>
+  <section id="map" aria-label="Weltkarte" hidden>
+    <div id="mapBox">
+      <svg id="mapSvg" aria-hidden="true"><path id="mapLand"/><g id="mapTrail"></g><g id="mapDots"></g><g id="mapTop"></g></svg>
+      <div id="mapLabel" aria-hidden="true"></div><div id="mapTip" aria-hidden="true" hidden></div>
+      <div class="mapZoom"><button id="zoomIn" aria-label="Karte vergrößern" title="Vergrößern">+</button><button id="zoomOut" aria-label="Karte verkleinern" title="Verkleinern">−</button></div>
+    </div>
+    <div class="mapHead"><div><h2 id="mapPlace"></h2><span id="mapInfo" class="small"></span></div>
+      <div class="mapSteps"><button class="glass" id="mapPrev"><span data-icon="back"></span>Früher</button><button class="glass" id="mapNext">Später<span data-icon="forward"></span></button></div></div>
+  </section>
   <div id="results"></div>
   <div id="empty" hidden><span data-icon="film"></span><h2 id="emptyHeading">Keine Treffer</h2><p id="emptyText"></p><button id="all" class="primary">Alle Titel ansehen</button></div>
 </main>

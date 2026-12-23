@@ -106,9 +106,10 @@ if (typeof module !== 'undefined' && module.exports)
 if (typeof document !== 'undefined') init();
 
 function init(){
-  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),keywords:keywords(f)})), $=id=>document.getElementById(id);
+  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),xy:project(...ORTE[f.id]),keywords:keywords(f)})), $=id=>document.getElementById(id);
   // Im Netz erscheinen nur die Vorschauen von MoviePosterDB; alle Motive zeigt nur die lokale Datei.
   const local=location.protocol==='file:';
+  const SITE='https://normannormalmann.github.io/history-run-moviedb/';
   const storeKey='filmzeitreise.1', legacy='zeitreise-spielfilme-100-v1';
   const base={chapter:0,route:'all',region:'',shelf:'',type:'',lens:'',search:'',unseen:false};
   let state={...base},seen=new Set(),saved=new Set(),view='grid',images,ok=true;
@@ -119,7 +120,7 @@ function init(){
   try {
     const raw=JSON.parse(localStorage.getItem(storeKey)||localStorage.getItem(legacy)||'[]');
     ({seen,saved}=parseProgress(list,raw));
-    if(raw.view==='rows')view='rows';
+    if(['rows','map'].includes(raw.view))view=raw.view;
     if(['none','mpdb'].includes(raw.images))images=raw.images;
   }catch{ok=false}
   const icons={
@@ -199,8 +200,8 @@ function init(){
     count();
     $('query').value=state.search;$('unseen').checked=state.unseen;
     for(const k of ['route','lens','type','region'])$(k).value=state[k];
-    pressed($('grid'),view==='grid');pressed($('rows'),view==='rows');
-    $('results').className=view;
+    pressed($('grid'),view==='grid');pressed($('rows'),view==='rows');pressed($('mapView'),view==='map');
+    $('results').className=view==='rows'?'rows':'grid';
     $('eras').querySelectorAll('button').forEach((el,i)=>pressed(el,i===state.chapter));
     const label=state.shelf==='seen'?'Gesehen':state.shelf==='saved'?'Merkliste':state.route==='world'?'Weltreise':state.route==='short'?'Kurzroute':state.route==='nap'?'Napoleon bis 1848':'Chronologisch';
     $('result').textContent=label+(state.region?' · '+REGIONS[state.region]:'')+' · '+visible.length+' Titel';
@@ -210,12 +211,12 @@ function init(){
       state.shelf==='saved'&&!saved.size?['Deine Merkliste ist leer','Mit dem Lesezeichen am Plakat merkst du dir einen Titel.']:
       state.shelf==='seen'&&!seen.size?['Noch nichts gesehen','Mit dem Häkchen am Plakat markierst du einen Titel als gesehen.']:
       ['Keine Treffer','Probiere eine andere Epoche oder setze die Filter zurück.'];
-    $('results').innerHTML=CHAPTERS.map(([title,span],idx)=>{
+    $('results').innerHTML=view==='map'?'':CHAPTERS.map(([title,span],idx)=>{
       const films=visible.filter(f=>f.chapter===idx+1);
       return films.length?`<section class="chapter"><div class="chapterHead"><span class="eraNo">${pad(idx+1)}</span><h2>${title}</h2><span class="period">${span}</span></div><div class="tiles">${films.map(card).join('')}</div></section>`:'';
     }).join('');
     $('results').querySelectorAll('img').forEach(img=>{if(img.complete)ready(img)});
-    if(view==='grid')alignButtons();
+    alignButtons();
     drawTimeline();
   }
   // Zeitstrahl: ein Strich je Titel, goldener Zeiger für die aktuelle Stelle im Katalog.
@@ -223,10 +224,11 @@ function init(){
   let cards=[],here=null,frame=0,target=null;
   function drawTimeline(){
     cards=[...$('results').querySelectorAll('.card')];
-    $('timeline').hidden=!cards.length;
+    $('timeline').hidden=!visible.length;
     const shown=new Set(visible);
     $('tlTicks').innerHTML=ticks(f=>shown.has(f));
-    here=target=null;locate();
+    here=target=null;
+    drawMap();locate();
   }
   function locate(){
     frame=0;
@@ -259,6 +261,7 @@ function init(){
     track.setAttribute('aria-valuetext',yearLabel(f)+', '+f.title);
   }
   function jump(f){
+    if(view==='map'){show(f);return}
     $('f'+f.id).scrollIntoView({block:'start',behavior:'instant'});
     target=f;locate();
   }
@@ -300,16 +303,138 @@ function init(){
     if(to===null)return;
     e.preventDefault();to=Math.min(visible.length-1,Math.max(0,to));
     // Karten einer Reihe stehen auf gleicher Höhe. Deshalb bis zur nächsten Reihe weitergehen.
-    if(step)while(to>0&&to<visible.length-1&&Math.abs(cards[to].getBoundingClientRect().top-cards[at].getBoundingClientRect().top)<2)to+=Math.sign(step);
+    if(step&&view!=='map')while(to>0&&to<visible.length-1&&Math.abs(cards[to].getBoundingClientRect().top-cards[at].getBoundingClientRect().top)<2)to+=Math.sign(step);
     jump(visible[to]);
   };
   addEventListener('scroll',()=>{frame||=requestAnimationFrame(locate)},{passive:true});
   addEventListener('resize',()=>{frame||=requestAnimationFrame(locate)});
   function alignButtons(){
-    if(view!=='grid')return;
+    if(view==='rows')return;
     document.querySelectorAll('.card .watch').forEach(x=>x.style.top=(x.parentNode.querySelector('.tile').offsetTop+x.parentNode.querySelector('.poster').offsetHeight-43)+'px');
   }
   window.addEventListener('resize',alignButtons);
+  // Weltkarte: ein Punkt je Titel. Der Zeitstrahl bestimmt den aktuellen Titel, darunter stehen er und die nächsten fünf.
+  const STEP=6,WORLD=[1000,440],calm=matchMedia('(prefers-reduced-motion:reduce)');
+  let spot=null,zoom=1,cam=null,goal=null,moving=0,region=null,paint=0,grab=null;
+  $('mapLand').setAttribute('d',LAND);
+  const box=()=>{const r=$('mapBox').getBoundingClientRect();return {width:r.width||1,height:r.height||1,left:r.left,top:r.top}};
+  const fullWidth=()=>{const b=box();return Math.max(WORLD[0],WORLD[1]*b.width/b.height)};
+  const between=(v,size,all)=>size>=all?all/2:Math.min(all-size/2,Math.max(size/2,v));
+  function aim(cx,cy){
+    const b=box(),w=fullWidth()/zoom;
+    goal={w,cx:between(cx,w,WORLD[0]),cy:between(cy,w*b.height/b.width,WORLD[1])};
+    if(!cam||calm.matches)cam={...goal};
+    moving||=requestAnimationFrame(glide);
+  }
+  function glide(){
+    moving=0;
+    for(const k in goal)cam[k]+=(goal[k]-cam[k])*.2;
+    const rest=Math.max(...Object.keys(goal).map(k=>Math.abs(goal[k]-cam[k])))/cam.w;
+    if(rest<.0005)cam={...goal};else moving=requestAnimationFrame(glide);
+    camera();
+  }
+  function camera(){
+    const b=box(),h=cam.w*b.height/b.width;
+    $('mapSvg').setAttribute('viewBox',[cam.cx-cam.w/2,cam.cy-h/2,cam.w,h].map(v=>v.toFixed(2)).join(' '));
+    $('mapBox').classList.toggle('near',zoom>3);
+    if(spot)pin($('mapLabel'),onScreen(spot));
+  }
+  function onScreen(f){const b=box();return [(f.xy[0]-cam.cx)*b.width/cam.w+b.width/2,(f.xy[1]-cam.cy)*b.width/cam.w+b.height/2]}
+  function pin(el,[x,y]){
+    const b=box(),half=el.offsetWidth/2,below=y<48;
+    el.style.visibility=x<0||y<0||x>b.width||y>b.height?'hidden':'';
+    el.style.left=Math.max(half+6,Math.min(b.width-half-6,x))+'px';
+    el.style.top=(below?y+16:y-el.offsetHeight-14)+'px';
+  }
+  function frameRegion(){
+    // Ausreißer weglassen, damit etwa ein Seegefecht vor Galápagos Europa nicht klein macht.
+    const span=i=>{const a=visible.map(f=>f.xy[i]).sort((x,y)=>x-y),cut=Math.floor(a.length*.1);return [a[cut],a[a.length-1-cut]]};
+    const b=box(),[x0,x1]=span(0),[y0,y1]=span(1),w=Math.max(80,(x1-x0)*1.35,(y1-y0)*1.45*b.width/b.height);
+    zoom=Math.min(12,Math.max(1,fullWidth()/w));aim((x0+x1)/2,(y0+y1)/2);
+  }
+  const dot=(f,cls='')=>'<path data-id="'+f.id+'" class="'+cls+'" d="M'+f.xy.map(v=>v.toFixed(2)).join(' ')+'h0"/>';
+  function drawMap(){
+    const on=view==='map'&&visible.length>0;
+    $('map').hidden=!on;
+    if(!on)return;
+    $('mapDots').innerHTML=visible.map(f=>dot(f)).join('');
+    if(!visible.includes(spot))spot=spot?nearest(spot.x):visible[0];
+    const moved=region!==state.region;
+    if(moved){
+      region=state.region;
+      if(region)frameRegion();else{zoom=box().width<620?2.4:1;aim(...spot.xy)}
+    }
+    show(spot,undefined,moved);
+  }
+  function show(f,group,still){
+    spot=f;
+    const i=visible.indexOf(f),films=group||visible.slice(i,i+STEP);
+    // Eigene Ebene, damit der aktuelle Punkt in dichten Gegenden obenauf liegt.
+    $('mapTop').innerHTML=films.filter(x=>x!==f).map(x=>dot(x,'on')).join('')+dot(f,'now');
+    $('mapTrail').innerHTML=group?'':visible.slice(Math.max(0,i-4),i+1).map((b,n,all)=>{
+      const a=all[n-1];if(!a)return '';
+      const [x0,y0]=a.xy,[x1,y1]=b.xy,bend=Math.hypot(x1-x0,y1-y0)*.18;
+      return '<path style="opacity:'+(.16+.6*n/(all.length-1)).toFixed(2)+'" d="M'+x0.toFixed(1)+' '+y0.toFixed(1)+'Q'+((x0+x1)/2).toFixed(1)+' '+((y0+y1)/2-bend).toFixed(1)+' '+x1.toFixed(1)+' '+y1.toFixed(1)+'"/>';
+    }).join('');
+    $('mapLabel').innerHTML='<b>'+yearLabel(f)+'</b> '+esc(f.title);
+    $('mapPlace').textContent=f.place;
+    $('mapInfo').textContent=group?group.length+' Titel an dieser Stelle':films.length>1?'Dieser Titel und die nächsten '+(films.length-1):'Letzter Titel der Auswahl';
+    $('mapPrev').disabled=i<1;$('mapNext').disabled=i===visible.length-1;
+    mark(f,group?f:films[films.length-1]);
+    clearTimeout(paint);
+    const fill=()=>{
+      $('results').innerHTML='<div class="tiles">'+films.map(card).join('')+'</div>';
+      $('results').querySelectorAll('img').forEach(img=>{if(img.complete)ready(img)});
+      alignButtons();
+    };
+    if(press)paint=setTimeout(fill,120);else fill();
+    if(still)return;
+    const b=box(),w=fullWidth()/zoom,at=goal||{cx:500,cy:220};
+    const far=Math.abs(f.xy[0]-at.cx)>w*.34||Math.abs(f.xy[1]-at.cy)>w*b.height/b.width*.34;
+    aim(...(far&&zoom>1?f.xy:[at.cx,at.cy]));
+  }
+  function zoomBy(by,to=[goal.cx,goal.cy]){zoom=Math.min(14,Math.max(1,zoom*by));aim(...to)}
+  // Alle Titel, die auf dem Bildschirm praktisch auf demselben Punkt liegen.
+  function under(e,reach){
+    const b=box(),x=e.clientX-b.left,y=e.clientY-b.top;
+    const away=(f,[px,py])=>{const p=onScreen(f);return Math.hypot(p[0]-px,p[1]-py)};
+    const first=visible.reduce((a,f)=>!a||away(f,[x,y])<away(a,[x,y])?f:a,null);
+    if(!first||away(first,[x,y])>reach)return [];
+    const centre=onScreen(first);
+    return visible.filter(f=>away(f,centre)<7);
+  }
+  $('zoomIn').onclick=()=>zoomBy(1.7,spot.xy);$('zoomOut').onclick=()=>zoomBy(1/1.7);
+  $('mapPrev').onclick=()=>{show(visible[visible.indexOf(spot)-1]);if($('mapPrev').disabled)$('mapNext').focus()};
+  $('mapNext').onclick=()=>{show(visible[visible.indexOf(spot)+1]);if($('mapNext').disabled)$('mapPrev').focus()};
+  $('mapSvg').onpointerdown=e=>{if(!e.button)grab={x:e.clientX,y:e.clientY,cx:cam.cx,cy:cam.cy,drag:false}};
+  $('mapSvg').onpointermove=e=>{
+    if(grab){
+      const dx=e.clientX-grab.x,dy=e.clientY-grab.y;
+      if(!grab.drag&&Math.hypot(dx,dy)<7)return;
+      if(!grab.drag){grab.drag=true;$('mapTip').hidden=true;$('mapSvg').setPointerCapture(e.pointerId)}
+      const unit=cam.w/box().width;
+      aim(grab.cx-dx*unit,grab.cy-dy*unit);cam={...goal};
+      return;
+    }
+    if(e.pointerType==='touch')return;
+    const films=under(e,14),tip=$('mapTip');
+    tip.hidden=!films.length||(films.length===1&&films[0]===spot);
+    $('mapSvg').style.cursor=films.length?'pointer':'';
+    if(tip.hidden)return;
+    tip.innerHTML=films.length>1?'<b>'+films.length+' Titel</b> '+esc(films[0].place):'<b>'+yearLabel(films[0])+'</b> '+esc(films[0].title);
+    pin(tip,onScreen(films[0]));
+  };
+  $('mapSvg').onpointerup=e=>{
+    const tap=grab&&!grab.drag;grab=null;
+    if(!tap)return;
+    const films=under(e,e.pointerType==='touch'?26:14);
+    $('mapTip').hidden=true;
+    if(films.length)show(films[0],films.length>1?films:undefined);
+  };
+  $('mapSvg').onpointercancel=()=>{grab=null};
+  $('mapSvg').onpointerleave=()=>{$('mapTip').hidden=true};
+  $('mapSvg').ondblclick=e=>{const b=box(),unit=cam.w/b.width;zoomBy(1.7,[cam.cx+(e.clientX-b.left-b.width/2)*unit,cam.cy+(e.clientY-b.top-b.height/2)*unit])};
+  addEventListener('resize',()=>{if(view==='map'&&goal)aim(goal.cx,goal.cy)});
   function reset(overrides={},jump=false){
     state={...base,...overrides};render();
     $('eras').scrollLeft=0;
@@ -326,7 +451,20 @@ function init(){
     state[k]=$(k).value;if(k==='route')state.chapter=0;render();
   };
   $('unseen').onchange=e=>{state.unseen=e.target.checked;if(state.unseen&&state.shelf==='seen')state.shelf='';render()};
-  for(const k of ['grid','rows'])$(k).onclick=()=>{view=k;persist();render()};
+  for(const [id,next] of [['grid','grid'],['rows','rows'],['mapView','map']])$(id).onclick=()=>{
+    if(view===next)return;
+    // Beim Wechsel zur Karte und zurück bleibt die Stelle im Zeitstrahl erhalten.
+    const here=visible[+$('tlTrack').getAttribute('aria-valuenow')-1],leaving=view==='map';
+    if(next==='map')spot=here||null;
+    view=next;persist();render();
+    if(leaving&&here)jump(here);
+    if(view==='map'&&$('timeline').getBoundingClientRect().top<=0)$('timeline').previousElementSibling.scrollIntoView({behavior:'instant'});
+  };
+  $('lucky').onclick=()=>{
+    const fresh=visible.filter(f=>!seen.has(f.id)),pool=fresh.length?fresh:visible;
+    if(!pool.length){toast('Für diese Filter gibt es keinen Titel.');return}
+    detailList=[...visible];detail(pool[Math.floor(Math.random()*pool.length)]);
+  };
   $('reset').onclick=$('all').onclick=()=>reset({},true);
   $('shelf').onclick=()=>reset({shelf:state.shelf==='saved'?'':'saved'},true);
   $('seenList').onclick=()=>reset({shelf:state.shelf==='seen'?'':'seen'},true);
@@ -335,6 +473,7 @@ function init(){
     reset({shelf:seen.size===list.length?'seen':''});
     const next=list.find(x=>!seen.has(x.id));
     if(!next){$('programm').scrollIntoView();return}
+    if(view==='map')jump(next);
     const node=$('f'+next.id);node.scrollIntoView({block:'center'});
     node.querySelector('.tile').focus({preventScroll:true});
   };
@@ -350,7 +489,7 @@ function init(){
   // Verschwindet eine Karte aus der Liste, bekommt die nächste den Fokus.
   function focusCard(f,action,at){
     const card=$('f'+f.id)||$('f'+visible[Math.min(at,visible.length-1)]?.id);
-    (card?.querySelector('[data-action="'+action+'"]')||$('all')).focus({preventScroll:true});
+    (card?.querySelector('[data-action="'+action+'"]')||$('results').querySelector('[data-action="'+action+'"]')||$('all')).focus({preventScroll:true});
   }
   // Nach dem Neuaufbau des Fensters ist der angeklickte Knopf weg.
   function keepFocus(id){
@@ -376,8 +515,27 @@ function init(){
       <button id="companion" data-to="${other.id}">${esc(other.title)} ${icon('forward')}</button>
       <button id="pairIndex">Alle Doppelabende</button></aside>`;
   }
+  // Jeder Titel hat eine eigene Adresse. Die Zurück-Taste schließt das Fenster.
+  const address=f=>'#film-'+f.id;
+  function remember(f){
+    if(location.hash===address(f))return;
+    try{history[history.state?.film?'replaceState':'pushState']({film:history.state?.film||'opened'},'',address(f))}catch{}
+  }
+  function follow(){
+    const f=byId(+location.hash.match(/^#film-(\d+)$/)?.[1]);
+    if(f){if(!detailList.includes(f))detailList=visible.includes(f)?[...visible]:[f];detail(f)}
+    else if($('modal').open)$('modal').close();
+  }
+  addEventListener('popstate',follow);
+  async function share(f){
+    const url=(local?SITE:location.href.split('#')[0])+address(f);
+    try{
+      if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title:f.title,url});
+      else{await navigator.clipboard.writeText(url);toast('Link kopiert.')}
+    }catch(e){if(e.name!=='AbortError')toast(url)}
+  }
   function detail(f){
-    active=f;
+    active=f;remember(f);
     const pos=detailList.indexOf(f);
     open(`<div class="detail">
       <div class="detailArt">${art(f,true)}<div class="credit">${link(f.credit,'Bild · '+f.provider)}<br>© Plakat oder Cover beim jeweiligen Rechteinhaber.</div></div>
@@ -390,9 +548,15 @@ function init(){
         <button class="glass ${saved.has(f.id)?'saved':''}" id="saveOne" aria-pressed="${saved.has(f.id)}">${icon('save')}${saved.has(f.id)?'Gemerkt':'Merken'}</button>
         <button class="glass" id="seeOne" aria-pressed="${seen.has(f.id)}">${icon('check')}${seen.has(f.id)?'Gesehen':'Als gesehen markieren'}</button>
       </div>
+      <div class="actions where">
+        ${link('https://www.justwatch.com/de/Suche?q='+encodeURIComponent(f.title),'Wo läuft das? JustWatch')}
+        ${link('https://www.youtube.com/results?search_query='+encodeURIComponent((f.also||f.title)+' '+f.year),'YouTube')}
+        <button id="share">Link teilen</button>
+      </div>
       <div class="note"><strong>${LENSES[f.lens]}</strong><p>${esc(f.history)}</p></div>
       <div class="links">${f.sources.map((s,i)=>link(s,(i+1)+' · '+new URL(s).hostname.replace(/^www\./,''))).join('')}</div>${pairLink(f)}</div></div>
       <div class="pager"><button id="prev" ${pos<1?'disabled':''}>${icon('back')}Zurück</button><span class="small">${pos+1} / ${detailList.length}</span><button id="next" ${pos===detailList.length-1?'disabled':''}>Weiter ${icon('forward')}</button></div>`);
+    $('share').onclick=()=>share(f);
     if($('companion')){
       $('companion').onclick=e=>{
         const target=byId(+e.currentTarget.dataset.to);
@@ -422,6 +586,8 @@ function init(){
   $('modal').onclick=e=>{if(pressedOutside&&outside(e))$('modal').close()};
   $('modal').onclose=()=>{
     document.body.append($('toast'));
+    if(history.state?.film==='opened')history.back();
+    else if(/^#film-/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);
     const old=byId(+focusTarget?.closest('.card')?.dataset.id),action=focusTarget?.dataset.action,at=visible.indexOf(old);
     if(stale||state.shelf||state.unseen)render();
     active=null;stale=false;
@@ -472,6 +638,8 @@ function init(){
     <p><b>Reale Ereignisse</b> bilden den Kern der Geschichte. Gespräche, Motive und einzelne Figuren können erfunden sein.</p>
     <p><b>Freie Handlung</b> bedeutet, dass eine erfundene Geschichte durch eine Epoche führt. <b>Stark stilisiert</b> kennzeichnet Sagen und besonders großzügige Interpretationen.</p>
     <p>Öffne einen Titel für die historische Einordnung, Quellen und den Bildnachweis. Die Hinweise können Wendungen vorwegnehmen. Einige Werke enthalten explizite Gewalt oder sexualisierte Gewalt.</p>
+    <p>Die <b>Weltkarte</b> zeigt jeden Titel an einem wichtigen Schauplatz. Spielt eine Geschichte an mehreren Orten oder ist der Ort nur grob bekannt, steht der Punkt an einer typischen Stelle. Heutige Staatsgrenzen fehlen, weil sie für die meisten Epochen falsch wären. Die Umrisse stammen von Natural Earth.</p>
+    <p>„Wo läuft das?“ öffnet die Suche von JustWatch. Dort stehen aktuelle Angebote zum Streamen, Leihen und Kaufen. Auf YouTube liegen manche älteren Filme, aber nicht jeder Upload ist rechtmäßig.</p>
     <p>Mit den Pfeiltasten wechselst du zwischen Titeln. Escape schließt das Fenster. Mit / springst du in die Suche.</p>`);
   $('credits').onclick=()=>sheet('Bildnachweise',`
     <p>© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.</p>
@@ -503,4 +671,6 @@ function init(){
     };
   };
   render();
+  // Direkt aufgerufener Titel: Beim Schließen bleibt die Seite offen.
+  if(/^#film-/.test(location.hash)){try{history.replaceState({film:'direct'},'')}catch{}follow()}
 }
