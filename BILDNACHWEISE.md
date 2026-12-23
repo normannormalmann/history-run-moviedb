@@ -3,7 +3,7 @@
 Die 237 Motive sind über externe URLs eingebunden. Das Repository enthält keine lokalen Kopien von Filmplakaten oder Seriencovern. © Die Bildrechte liegen bei den jeweiligen Rechteinhabern. Die Quellenangaben führen zu den Fundstellen. Sie weisen keine ausschließlichen Nutzungsrechte der genannten Portale nach.
 
 - Für 74 Titel werden die kleinen Vorschauen des [MoviePosterDB-Einbettungsdienstes](https://movieposterdb.com/it/embed/docs) verwendet. Die Bildadressen verwenden die Größe `s_`.
-- Die 163 weiteren Fundstellen stehen in der Tabelle. Für diese Motive liegt im Projekt keine separate Veröffentlichungserlaubnis vor. Vor einem öffentlichen Einsatz die Rechte klären oder die betreffenden Motive deaktivieren.
+- Die 163 weiteren Fundstellen stehen in der Tabelle. Für diese Motive liegt im Projekt keine separate Veröffentlichungserlaubnis vor. Die Webseite und die README zeigen sie deshalb nicht. Nur die lokal geöffnete Datei lädt sie.
 - `panorama.png` ist ein für dieses Projekt mit OpenAI generiertes Titelmotiv. Das Bild ist keine Szene aus einem der aufgeführten Filme.
 - Das Blendensymbol und die Bedienelemente wurden für die Anwendung gezeichnet.
 

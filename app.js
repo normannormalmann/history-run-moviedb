@@ -101,9 +101,12 @@ if (typeof document !== 'undefined') init();
 
 function init(){
   const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),keywords:keywords(f)})), $=id=>document.getElementById(id);
+  // Im Netz erscheinen nur die Vorschauen von MoviePosterDB; alle Motive zeigt nur die lokale Datei.
+  const local=location.protocol==='file:';
   const storeKey='filmzeitreise.1', legacy='zeitreise-spielfilme-100-v1';
   const base={chapter:0,route:'all',region:'',shelf:'',type:'',lens:'',search:'',unseen:false};
-  let state={...base},seen=new Set(),saved=new Set(),view='grid',images='all',ok=true;
+  let state={...base},seen=new Set(),saved=new Set(),view='grid',images,ok=true;
+  images=local?'all':'mpdb';
   let active=null,visible=[],timer,lastScroll=0,detailList=[],focusTarget=null;
   const byId=id=>list.find(x=>x.id===id);
   $('region').append(...Object.entries(REGIONS).map(([key,title])=>new Option(title,key)));
@@ -407,7 +410,7 @@ function init(){
     <p>Mit den Pfeiltasten wechselst du zwischen Titeln. Escape schließt das Fenster. Mit / springst du in die Suche.</p>`);
   $('credits').onclick=()=>sheet('Bildnachweise',`
     <p>© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.</p>
-    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} kleine Vorschauen über ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. Die übrigen ${list.filter(f=>f.provider!=='MoviePosterDB').length} Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen. Das Panorama wurde für dieses Projekt mit OpenAI erstellt.</p>
+    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} kleine Vorschauen über ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. Die übrigen ${list.filter(f=>f.provider!=='MoviePosterDB').length} ${local?'Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen.':'Titel erscheinen hier als gestaltete Titelkarte. Der Link führt zu einer Fundstelle des Plakats.'} Das Panorama wurde für dieses Projekt mit OpenAI erstellt.</p>
     <table><thead><tr><th>Titel</th><th>Bildquelle</th></tr></thead><tbody>${list.map(f=>'<tr><td>'+pad(f.pos)+' · '+esc(f.title)+'</td><td>'+link(f.credit,f.provider)+'</td></tr>').join('')}</tbody></table>`);
   $('manage').onclick=()=>{
     sheet('Fortschritt &amp; Einstellungen',`
@@ -416,7 +419,7 @@ function init(){
       <p id="feedback" role="status">Beim Einlesen werden beide Listen zusammengeführt.</p>
       <h3>Externe Bildquellen</h3>
       <p>Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Ohne externe Bilder erscheinen gestaltete Titelkarten.</p>
-      <label class="choice"><select aria-label="Bildquellen" id="images"><option value="all">Alle externen Motive</option><option value="mpdb">Nur MoviePosterDB</option><option value="none">Nur lokale Titelkarten</option></select></label>`);
+      <label class="choice"><select aria-label="Bildquellen" id="images">${local?'<option value="all">Alle externen Motive</option>':''}<option value="mpdb">Nur MoviePosterDB</option><option value="none">Nur lokale Titelkarten</option></select></label>`);
     $('images').value=images;
     $('images').onchange=e=>{images=e.target.value;persist();render()};
     $('download').onclick=()=>{
