@@ -1,4 +1,5 @@
 // Chronologische Reihenfolge. Die IDs sind zugleich die lokalen Fortschritts-IDs.
+// "when" ist das Jahr für den Zeitstrahl. Negative Zahlen liegen vor Christus.
 globalThis.FILME = [
   {
     "id": 1,
@@ -21,7 +22,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": -18000
   },
   {
     "id": 2,
@@ -45,7 +47,8 @@ globalThis.FILME = [
     "provider": "filmladen.at",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": -3300
   },
   {
     "id": 3,
@@ -70,7 +73,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "af"
-    ]
+    ],
+    "when": -1330
   },
   {
     "id": 4,
@@ -95,7 +99,8 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "wa"
-    ]
+    ],
+    "when": -1200
   },
   {
     "id": 5,
@@ -119,7 +124,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": -480
   },
   {
     "id": 6,
@@ -146,7 +152,33 @@ globalThis.FILME = [
       "wa",
       "su",
       "af"
-    ]
+    ],
+    "when": -336
+  },
+  {
+    "id": 151,
+    "chapter": 1,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "3. Jh. v. Chr.",
+    "place": "Maurya-Reich · heutiges Indien",
+    "title": "Asoka – Der Weg des Kriegers",
+    "by": "Santosh Sivan · 2001",
+    "about": "Prinz Asoka lebt unerkannt fern vom Hof und verliebt sich in eine geflohene Prinzessin. Zurück an der Macht führt er einen Krieg gegen Kalinga, der ihn verändert.",
+    "history": "Ashoka und der Kalinga-Krieg sind durch seine Felsinschriften belegt. Die Liebesgeschichte und viele Kämpfe folgen Legenden und den Regeln des Bollywoodkinos.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Asoka_%E2%80%93_Der_Weg_des_Kriegers",
+      "https://en.wikipedia.org/wiki/Asoka_(2001_film)"
+    ],
+    "year": 2001,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Asoka_%282001_film%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Asoka_(2001_film).jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": -265
   },
   {
     "id": 7,
@@ -170,7 +202,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": -227
   },
   {
     "id": 8,
@@ -196,7 +229,8 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "af"
-    ]
+    ],
+    "when": -52
   },
   {
     "id": 9,
@@ -220,7 +254,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 9
   },
   {
     "id": 10,
@@ -244,7 +279,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 180
   },
   {
     "id": 11,
@@ -268,7 +304,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 208
   },
   {
     "id": 12,
@@ -291,7 +328,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 391
   },
   {
     "id": 13,
@@ -315,7 +353,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 645
   },
   {
     "id": 14,
@@ -339,7 +378,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 793
   },
   {
     "id": 15,
@@ -362,7 +402,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 878
   },
   {
     "id": 16,
@@ -385,7 +426,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 900
   },
   {
     "id": 101,
@@ -408,10 +450,9 @@ globalThis.FILME = [
     "poster": "https://m.media-amazon.com/images/M/MV5BNTcxOTI3OTEtYzk1MS00NzIyLThjZDAtZWE3ZDBhZGYzMDRiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
     "credit": "https://www.imdb.com/title/tt0285441/reviews/",
     "provider": "imdb.com",
-    "regions": [
-      "ca"
-    ],
-    "also": "Atanarjuat – Die Legende vom schnellen Läufer"
+    "regions": [],
+    "also": "Atanarjuat – Die Legende vom schnellen Läufer",
+    "when": 1000
   },
   {
     "id": 17,
@@ -435,7 +476,8 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "wa"
-    ]
+    ],
+    "when": 1020
   },
   {
     "id": 18,
@@ -459,7 +501,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1123
   },
   {
     "id": 19,
@@ -484,7 +527,8 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "wa"
-    ]
+    ],
+    "when": 1184
   },
   {
     "id": 20,
@@ -507,7 +551,57 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 1190
+  },
+  {
+    "id": 152,
+    "chapter": 2,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "13. Jh. · Rahmen in den 1990ern",
+    "place": "Westafrika · Mali-Reich",
+    "title": "Keïta! L’héritage du griot",
+    "by": "Dani Kouyaté · 1995",
+    "about": "Ein alter Griot erzählt dem Schüler Mabo, woher sein Familienname stammt. So öffnet sich die Geschichte von Sundiata, dem Gründer des Mali-Reichs.",
+    "history": "Der Film verarbeitet das erste Drittel des Sundiata-Epos. Die mündliche Überlieferung verbindet eine historische Herrscherfigur mit Wundern und Sagen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ke%C3%AFta!_l%27H%C3%A9ritage_du_griot"
+    ],
+    "year": 1995,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Keita%21.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Keita!.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1235
+  },
+  {
+    "id": 153,
+    "chapter": 2,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "etwa 13. Jh. · nicht genau datiert",
+    "place": "Westafrika · Mali-Reich",
+    "title": "Yeelen – Das Licht",
+    "by": "Souleymane Cissé · 1987",
+    "about": "Der junge Nianankoro besitzt magische Kräfte. Sein Vater will ihn deshalb töten. Auf der Flucht sucht er Hilfe bei seinem Onkel.",
+    "history": "Grundlage ist eine Legende der Bambara. Der Film nennt keine Jahreszahl. Die Einordnung ins 13. Jahrhundert ist eine übliche Annahme.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Das_Licht_(1987)",
+      "https://en.wikipedia.org/wiki/Yeelen"
+    ],
+    "year": 1987,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Yeelen.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Yeelen.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1250
   },
   {
     "id": 21,
@@ -531,7 +625,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1304
   },
   {
     "id": 22,
@@ -554,7 +649,8 @@ globalThis.FILME = [
     "provider": "filmstarts.de",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1327
   },
   {
     "id": 23,
@@ -578,7 +674,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1386
   },
   {
     "id": 24,
@@ -601,7 +698,8 @@ globalThis.FILME = [
     "provider": "filmweb.pl",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1415
   },
   {
     "id": 25,
@@ -625,7 +723,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1429
   },
   {
     "id": 102,
@@ -651,7 +750,8 @@ globalThis.FILME = [
       "ka",
       "eu"
     ],
-    "also": "1492: Conquest of Paradise"
+    "also": "1492: Conquest of Paradise",
+    "when": 1492
   },
   {
     "id": 26,
@@ -675,7 +775,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "ka"
-    ]
+    ],
+    "when": 1500
   },
   {
     "id": 104,
@@ -700,7 +801,8 @@ globalThis.FILME = [
     "regions": [
       "af"
     ],
-    "also": "The Last Queen"
+    "also": "The Last Queen",
+    "when": 1516
   },
   {
     "id": 27,
@@ -724,7 +826,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1517
   },
   {
     "id": 103,
@@ -748,7 +851,8 @@ globalThis.FILME = [
     "provider": "primevideo.com",
     "regions": [
       "ka"
-    ]
+    ],
+    "when": 1519
   },
   {
     "id": 105,
@@ -771,7 +875,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "su"
-    ]
+    ],
+    "when": 1524
   },
   {
     "id": 28,
@@ -794,7 +899,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1529
   },
   {
     "id": 106,
@@ -818,7 +924,58 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1548
+  },
+  {
+    "id": 154,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Mitte des 16. Jh.",
+    "place": "Küste des heutigen Brasilien",
+    "title": "Wie schmackhaft war mein kleiner Franzose",
+    "also": "Como era gostoso o meu francês",
+    "by": "Nelson Pereira dos Santos · 1971",
+    "about": "Ein Franzose gerät in die Gefangenschaft der Tupinambá. Er lebt monatelang mit ihnen, bekommt eine Frau und weiß doch, dass er am Ende verspeist werden soll.",
+    "history": "Die Satire greift europäische Reiseberichte des 16. Jahrhunderts auf und kehrt deren Blick um. Gesprochen wird überwiegend Tupi. Die Hauptfigur ist erfunden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/How_Tasty_Was_My_Little_Frenchman"
+    ],
+    "year": 1971,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1557
+  },
+  {
+    "id": 155,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "1560–1561",
+    "place": "Amazonasgebiet · Peru",
+    "title": "Aguirre, der Zorn Gottes",
+    "by": "Werner Herzog · 1972",
+    "about": "Spanische Eroberer suchen im Regenwald nach El Dorado. Lope de Aguirre reißt das Kommando an sich und treibt die Gruppe auf einem Floß ins Verderben.",
+    "history": "Aguirres Meuterei gab es wirklich. Herzog vermischt mehrere Expeditionen, erfindet das Tagebuch des Mönchs und lässt die Geschichte anders enden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Aguirre,_der_Zorn_Gottes",
+      "https://en.wikipedia.org/wiki/Aguirre,_the_Wrath_of_God"
+    ],
+    "year": 1972,
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/6/68/Aguirre%2C_The_Wrath_of_God_%28New_Yorker_Films%2C_1977%29.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Aguirre%2C_The_Wrath_of_God_(New_Yorker_Films%2C_1977).jpg",
+    "provider": "Wikimedia Commons",
+    "regions": [
+      "sa"
+    ],
+    "when": 1560
   },
   {
     "id": 29,
@@ -842,7 +999,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "su"
-    ]
+    ],
+    "when": 1562
+  },
+  {
+    "id": 156,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Ende des 16. Jh.",
+    "place": "Japan",
+    "title": "Die sieben Samurai",
+    "by": "Akira Kurosawa · 1954",
+    "about": "Banditen plündern jedes Jahr dasselbe Dorf. Diesmal werben die Bauern sieben herrenlose Samurai an, obwohl sie ihnen nur Reis als Lohn bieten können.",
+    "history": "Die Zeit der streitenden Reiche bildet den Hintergrund. Dorf, Kämpfer und Überfall sind erfunden. Der Film zeigt vor allem das Misstrauen zwischen Bauern und Kriegern.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Die_sieben_Samurai",
+      "https://en.wikipedia.org/wiki/Seven_Samurai"
+    ],
+    "year": 1954,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c8/Seven_Samurai_Poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Seven_Samurai_Poster.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1586
   },
   {
     "id": 107,
@@ -867,7 +1050,8 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Myeongnyang"
+    "also": "Myeongnyang",
+    "when": 1597
   },
   {
     "id": 30,
@@ -890,7 +1074,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 1600
+  },
+  {
+    "id": 157,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "um 1600",
+    "place": "Mogulreich · heutiges Indien und Pakistan",
+    "title": "Mughal-e-Azam",
+    "by": "K. Asif · 1960",
+    "about": "Prinz Salim liebt die Hoftänzerin Anarkali. Sein Vater, Großmogul Akbar, verbietet die Verbindung. Der Streit endet auf dem Schlachtfeld.",
+    "history": "Akbar und Salim, der spätere Kaiser Jahangir, sind historisch. Für Anarkali gibt es keine gesicherten Belege. Ihre Geschichte ist eine Legende.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Mughal-e-Azam",
+      "https://en.wikipedia.org/wiki/Mughal-e-Azam"
+    ],
+    "year": 1960,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/16/Mughal-e-Azam.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Mughal-e-Azam.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1600
   },
   {
     "id": 108,
@@ -914,7 +1124,8 @@ globalThis.FILME = [
     "provider": "impawards.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1607
   },
   {
     "id": 31,
@@ -938,7 +1149,34 @@ globalThis.FILME = [
     "provider": "filmstarts.de",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1627
+  },
+  {
+    "id": 158,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1613–1629 · Schwerpunkt 1628",
+    "place": "Java · heutiges Indonesien",
+    "title": "Sultan Agung",
+    "also": "Sultan Agung: Tahta, Perjuangan, Cinta",
+    "by": "Hanung Bramantyo · 2018",
+    "about": "Ein junger Mann muss früh den Thron von Mataram übernehmen. Als Herrscher lässt er Batavia belagern, den Stützpunkt der niederländischen Ostindien-Kompanie.",
+    "history": "Die Feldzüge gegen Batavia fanden 1628 und 1629 statt und scheiterten. Die Liebesgeschichte und viele persönliche Szenen sind frei gestaltet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sultan_Agung_Mataram_1628",
+      "https://www.thejakartapost.com/news/2018/08/18/sultan-agung-a-messy-grand-biopic-revered-javanese-sultan.html"
+    ],
+    "year": 2018,
+    "poster": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FkY5IMnZzxs1tr5Ic7ArEPoQz0ro.jpg",
+    "credit": "https://watch.plex.tv/movie/sultan-agung-tahta-perjuangan-cinta",
+    "provider": "Plex",
+    "regions": [
+      "se"
+    ],
+    "when": 1628
   },
   {
     "id": 32,
@@ -962,7 +1200,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 1636
+  },
+  {
+    "id": 159,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "um 1640",
+    "place": "Region Nagasaki · Japan",
+    "title": "Silence",
+    "by": "Martin Scorsese · 2016",
+    "about": "Zwei portugiesische Jesuiten suchen in Japan ihren verschollenen Lehrer. Die Christen dort leben im Verborgenen. Wer entdeckt wird, soll seinen Glauben öffentlich verleugnen.",
+    "history": "Vorlage ist der Roman von Shūsaku Endō. Die Christenverfolgung und der Jesuit Cristóvão Ferreira sind historisch. Die Hauptfigur ist an Giuseppe Chiara angelehnt.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Silence_(Film)",
+      "https://en.wikipedia.org/wiki/Silence_(2016_film)"
+    ],
+    "year": 2016,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Silence_%282016_film%29.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Silence_(2016_film).png",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1640
   },
   {
     "id": 33,
@@ -986,7 +1250,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1665
   },
   {
     "id": 34,
@@ -1009,7 +1274,80 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1667
+  },
+  {
+    "id": 160,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "17. Jh. · bis 1695",
+    "place": "Palmares · heutiges Brasilien",
+    "title": "Quilombo",
+    "by": "Carlos Diegues · 1984",
+    "about": "Entflohene Versklavte gründen in den Bergen ihre eigene Gemeinschaft. Ganga Zumba und später Zumbi verteidigen Palmares gegen die Kolonialmacht.",
+    "history": "Palmares bestand fast das ganze 17. Jahrhundert. Weil die Bewohner kaum eigene Schriftquellen hinterließen, ergänzt der Film Musik, Mythen und Utopie.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quilombo_(film)"
+    ],
+    "year": 1984,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Quilombo_FilmPoster.jpeg",
+    "credit": "https://en.wikipedia.org/wiki/File:Quilombo_FilmPoster.jpeg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1680
+  },
+  {
+    "id": 161,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Ende des 17. Jh.",
+    "place": "Westafrika",
+    "title": "Adanggaman",
+    "by": "Roger Gnoan M’Bala · 2000",
+    "about": "Kriegerinnen des Königs Adanggaman überfallen das Dorf des jungen Ossei. Er folgt ihnen, um seine verschleppte Mutter freizubekommen.",
+    "history": "Der Film aus der Elfenbeinküste behandelt die Beteiligung afrikanischer Herrscher am Sklavenhandel. König und Reich sind als Beispiel gestaltet und kein Porträt einer belegten Person.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adanggaman"
+    ],
+    "year": 2000,
+    "poster": "https://metadata-static.plex.tv/a/gracenote/a0e2355cb2741b72609616aac1c005e7.jpg",
+    "credit": "https://watch.plex.tv/movie/adanggaman",
+    "provider": "Plex",
+    "regions": [
+      "af"
+    ],
+    "when": 1690
+  },
+  {
+    "id": 162,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "17. und 18. Jh. · verdichtet",
+    "place": "Senegal",
+    "title": "Ceddo",
+    "by": "Ousmane Sembène · 1977",
+    "about": "Der König hat den Islam angenommen und seine Untertanen sollen folgen. Aus Protest entführen die Ceddo die Prinzessin Dior Yacine.",
+    "history": "Sembène fasst Entwicklungen aus langen Zeiträumen in einem Dorf zusammen. Es geht um Islamisierung, christliche Mission und Sklavenhandel. Eine genaue Jahreszahl gibt es nicht.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ceddo_(film)"
+    ],
+    "year": 1977,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Ceddo_1977.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Ceddo_1977.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1700
   },
   {
     "id": 35,
@@ -1032,7 +1370,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1705
   },
   {
     "id": 109,
@@ -1056,7 +1395,59 @@ globalThis.FILME = [
     "provider": "magnetreleasingfilms.com",
     "regions": [
       "oz"
-    ]
+    ],
+    "when": 1750
+  },
+  {
+    "id": 163,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1750er-Jahre",
+    "place": "Grenzgebiet von Paraguay, Argentinien und Brasilien",
+    "title": "Mission",
+    "also": "The Mission",
+    "by": "Roland Joffé · 1986",
+    "about": "Ein Jesuit und ein früherer Sklavenhändler leben in einer Missionsstation der Guaraní. Dann soll das Gebiet an Portugal fallen und die Mission verschwinden.",
+    "history": "Der Vertrag von Madrid von 1750 und der Widerstand der Guaraní sind belegt. Die Hauptfiguren sind erfunden oder frei angelehnt. Erzählt wird vor allem aus Sicht der Europäer.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Mission_(Film)",
+      "https://en.wikipedia.org/wiki/The_Mission_(1986_film)"
+    ],
+    "year": 1986,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c1/The_Mission_%281986_film_poster%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Mission_(1986_film_poster).jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1750
+  },
+  {
+    "id": 164,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "1765–1767",
+    "place": "Bang Rachan · Siam, heutiges Thailand",
+    "title": "Bang Rajan – Kampf der Verlorenen",
+    "by": "Thanit Jitnukul · 2000",
+    "about": "Ein kleines siamesisches Dorf stellt sich der birmanischen Armee entgegen. Mit Bauernwaffen und einer selbst gegossenen Kanone halten die Bewohner stand.",
+    "history": "Der Krieg führte 1767 zum Untergang von Ayutthaya. Die Verteidigung des Dorfs ist Teil der thailändischen Nationalerzählung. Birmanische Quellen stützen die Einzelheiten nicht.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Bang_Rajan_%E2%80%93_Kampf_der_Verlorenen",
+      "https://en.wikipedia.org/wiki/Bang_Rajan_(film)"
+    ],
+    "year": 2000,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f4/Bang_Rajan_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Bang_Rajan_film_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1766
   },
   {
     "id": 36,
@@ -1079,7 +1470,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1768
   },
   {
     "id": 37,
@@ -1103,7 +1495,8 @@ globalThis.FILME = [
     "provider": "afi.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1770
   },
   {
     "id": 38,
@@ -1126,7 +1519,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1789
   },
   {
     "id": 39,
@@ -1150,7 +1544,33 @@ globalThis.FILME = [
     "provider": "allocine.fr",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1789
+  },
+  {
+    "id": 165,
+    "chapter": 3,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1790er-Jahre",
+    "place": "Spanische Kolonie · heutiges Paraguay",
+    "title": "Zama",
+    "by": "Lucrecia Martel · 2017",
+    "about": "Der Kolonialbeamte Don Diego de Zama wartet auf seine Versetzung. Brief um Brief bleibt folgenlos, während sein Ansehen und sein Verstand zerfallen.",
+    "history": "Die Vorlage ist ein Roman von Antonio di Benedetto. Die Figur ist erfunden. Sichtbar wird der Alltag eines Kolonialreichs, das auf der Arbeit Versklavter und Indigener beruht.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Zama_(Film)",
+      "https://en.wikipedia.org/wiki/Zama_(film)"
+    ],
+    "year": 2017,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Zama_%282017_film%29.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Zama_(2017_film).png",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1790
   },
   {
     "id": 110,
@@ -1175,7 +1595,8 @@ globalThis.FILME = [
     "regions": [
       "ka"
     ],
-    "also": "Toussaint L’Ouverture"
+    "also": "Toussaint L’Ouverture",
+    "when": 1791
   },
   {
     "id": 40,
@@ -1200,7 +1621,32 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1795
+  },
+  {
+    "id": 166,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1798–1799",
+    "place": "Alexandria und Kairo · Ägypten",
+    "title": "Adieu Bonaparte",
+    "by": "Youssef Chahine · 1985",
+    "about": "Napoleons Truppen besetzen Ägypten. Der junge Ali freundet sich mit General Caffarelli an, während seine Brüder über den richtigen Widerstand streiten.",
+    "history": "Der Feldzug und General Caffarelli sind historisch. Alis Familie ist erfunden. Chahine betrachtet Napoleon aus ägyptischer Sicht und macht ihn zur Nebenfigur.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adieu_Bonaparte"
+    ],
+    "year": 1985,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/27/Adieu_Bonaparte.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Adieu_Bonaparte.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1798
   },
   {
     "id": 41,
@@ -1224,7 +1670,8 @@ globalThis.FILME = [
     "regions": [
       "sa",
       "eu"
-    ]
+    ],
+    "when": 1805
   },
   {
     "id": 42,
@@ -1248,7 +1695,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1805
   },
   {
     "id": 111,
@@ -1272,7 +1720,8 @@ globalThis.FILME = [
     "provider": "cohenmedia.net",
     "regions": [
       "sa"
-    ]
+    ],
+    "when": 1810
   },
   {
     "id": 43,
@@ -1295,7 +1744,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1814
   },
   {
     "id": 44,
@@ -1320,7 +1770,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1815
   },
   {
     "id": 45,
@@ -1344,7 +1795,34 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1815
+  },
+  {
+    "id": 167,
+    "chapter": 4,
+    "short": false,
+    "format": "s",
+    "lens": "r",
+    "period": "1816–1828 mit Rückblenden",
+    "place": "KwaZulu · heutiges Südafrika",
+    "title": "Shaka Zulu",
+    "by": "1986 · Serie mit Henry Cele · Regie: William C. Faure",
+    "about": "Ein verstoßener Königssohn formt aus einem kleinen Klan das Reich der Zulu. Britische Händler suchen den Kontakt zu ihm und verfolgen eigene Ziele.",
+    "history": "Vieles beruht auf Berichten britischer Händler, die Shaka oft verzerrt darstellen. Die Serie entstand in Südafrika während der Apartheid. Das prägt ihren Blick.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Shaka_Zulu_(Fernsehserie)",
+      "https://en.wikipedia.org/wiki/Shaka_Zulu_(TV_series)",
+      "https://esat.sun.ac.za/index.php/Shaka_Zulu"
+    ],
+    "year": 1986,
+    "poster": "https://metadata-static.plex.tv/5/gracenote/53323c1a95fd1767f961e867e12a99cc.jpg",
+    "credit": "https://watch.plex.tv/show/shaka-zulu",
+    "provider": "Plex",
+    "regions": [
+      "af"
+    ],
+    "when": 1816
   },
   {
     "id": 46,
@@ -1367,7 +1845,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1823
   },
   {
     "id": 112,
@@ -1391,7 +1870,8 @@ globalThis.FILME = [
     "provider": "fandango.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1823
   },
   {
     "id": 47,
@@ -1415,7 +1895,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1832
   },
   {
     "id": 113,
@@ -1438,7 +1919,8 @@ globalThis.FILME = [
     "provider": "allocine.fr",
     "regions": [
       "oz"
-    ]
+    ],
+    "when": 1835
   },
   {
     "id": 48,
@@ -1462,7 +1944,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1841
   },
   {
     "id": 49,
@@ -1486,7 +1969,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1842
   },
   {
     "id": 50,
@@ -1510,7 +1994,33 @@ globalThis.FILME = [
     "provider": "neuevisionen.de",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1843
+  },
+  {
+    "id": 168,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1847–1848",
+    "place": "Buenos Aires · Argentinien",
+    "title": "Camila – Das Mädchen und der Priester",
+    "by": "María Luisa Bemberg · 1984",
+    "about": "Camila O’Gorman aus gutem Haus verliebt sich in den Priester Ladislao Gutiérrez. Das Paar flieht und beginnt unter falschem Namen ein neues Leben.",
+    "history": "Der Fall ist belegt. Die Regierung von Juan Manuel de Rosas ließ beide 1848 hinrichten. Der Film kam kurz nach dem Ende der argentinischen Militärdiktatur ins Kino.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Camila_%E2%80%93_Das_M%C3%A4dchen_und_der_Priester",
+      "https://en.wikipedia.org/wiki/Camila_(film)"
+    ],
+    "year": 1984,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Camila1984.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Camila1984.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1847
   },
   {
     "id": 114,
@@ -1534,7 +2044,8 @@ globalThis.FILME = [
     "provider": "focusfeatures.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1849
   },
   {
     "id": 51,
@@ -1558,7 +2069,34 @@ globalThis.FILME = [
     "provider": "csfd.cz",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1853
+  },
+  {
+    "id": 169,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1856",
+    "place": "Lakhnau · Indien",
+    "title": "Die Schachspieler",
+    "also": "Shatranj Ke Khilari",
+    "by": "Satyajit Ray · 1977",
+    "about": "Zwei Adlige spielen Schach und bemerken kaum, was um sie herum geschieht. Zur selben Zeit drängt ein britischer General ihren König zur Abdankung.",
+    "history": "Die Britische Ostindien-Kompanie annektierte Awadh 1856. König Wajid Ali Shah und General Outram sind historisch. Die beiden Spieler stammen aus einer Erzählung von Premchand.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Die_Schachspieler",
+      "https://en.wikipedia.org/wiki/The_Chess_Players_(film)"
+    ],
+    "year": 1977,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/The_Chess_Players_%281977_film%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Chess_Players_(1977_film).jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1856
   },
   {
     "id": 52,
@@ -1581,7 +2119,8 @@ globalThis.FILME = [
     "provider": "rottentomatoes.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1860
   },
   {
     "id": 115,
@@ -1606,7 +2145,8 @@ globalThis.FILME = [
     "regions": [
       "us"
     ],
-    "also": "Dances with Wolves"
+    "also": "Dances with Wolves",
+    "when": 1863
   },
   {
     "id": 53,
@@ -1630,7 +2170,32 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1865
+  },
+  {
+    "id": 170,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1872",
+    "place": "Manila und Cavite · Philippinen",
+    "title": "GomBurZa",
+    "by": "Pepe Diokno · 2023",
+    "about": "Drei philippinische Priester fordern gleiche Rechte in der Kirche. Nach einem Aufstand in Cavite macht die spanische Kolonialmacht ihnen den Prozess.",
+    "history": "Mariano Gomez, José Burgos und Jacinto Zamora wurden im Februar 1872 hingerichtet. Ihr Tod prägte die Generation von José Rizal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GomBurZa_(film)"
+    ],
+    "year": 2023,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/Gomburza_2023_MMFF.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Gomburza_2023_MMFF.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1872
   },
   {
     "id": 54,
@@ -1654,7 +2219,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 1876
   },
   {
     "id": 116,
@@ -1679,7 +2245,32 @@ globalThis.FILME = [
     "regions": [
       "us"
     ],
-    "also": "Bury My Heart at Wounded Knee"
+    "also": "Bury My Heart at Wounded Knee",
+    "when": 1876
+  },
+  {
+    "id": 171,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1881",
+    "place": "Theben · Ägypten",
+    "title": "Al-Mummia – The Night of Counting the Years",
+    "by": "Shadi Abdel Salam · 1969",
+    "about": "Nach dem Tod seines Vaters erfährt Wanis, wovon sein Stamm lebt. Die Familie verkauft Schätze aus einem geheimen Versteck mit Pharaonenmumien.",
+    "history": "Die Familie Abd el-Rassul und das 1881 geborgene Mumienversteck bei Deir el-Bahari sind belegt. Wanis und sein Gewissenskonflikt sind gestaltet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Night_of_Counting_the_Years"
+    ],
+    "year": 1969,
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Night_of_Counting_the_Years_%281969%29.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:The_Night_of_Counting_the_Years_(1969).jpg",
+    "provider": "Wikimedia Commons",
+    "regions": [
+      "af"
+    ],
+    "when": 1881
   },
   {
     "id": 55,
@@ -1702,7 +2293,8 @@ globalThis.FILME = [
     "provider": "thalia.de",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1888
   },
   {
     "id": 117,
@@ -1727,7 +2319,8 @@ globalThis.FILME = [
     "regions": [
       "su"
     ],
-    "also": "Lagaan: Once Upon a Time in India"
+    "also": "Lagaan: Once Upon a Time in India",
+    "when": 1893
   },
   {
     "id": 56,
@@ -1745,13 +2338,64 @@ globalThis.FILME = [
       "https://www.filmdienst.de/artikel/fd246309/der-vermessene-mensch"
     ],
     "year": 2023,
-    "poster": "https://www.kinofenster.de/system/files/image/50483.jpg",
-    "credit": "https://www.kinofenster.de/50482/der-vermessene-mensch",
-    "provider": "kinofenster.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/Measures_of_Men_film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Measures_of_Men_film.jpg",
+    "provider": "Wikipedia",
     "regions": [
       "eu",
       "af"
-    ]
+    ],
+    "when": 1896
+  },
+  {
+    "id": 172,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1861–1896 · Schwerpunkt 1896",
+    "place": "Manila · Philippinen",
+    "title": "José Rizal",
+    "by": "Marilou Diaz-Abaya · 1998",
+    "about": "Der Arzt und Schriftsteller José Rizal sitzt in Manila in Haft. Mit seinem Verteidiger blickt er auf sein Leben und seine Romane über die Kolonialherrschaft zurück.",
+    "history": "Rizal wurde am 30. Dezember 1896 hingerichtet. Der Film verbindet seine Biografie mit Szenen und Figuren aus seinen Romanen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal_(film)"
+    ],
+    "year": 1998,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jose_Rizal_original_Philippine_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Jose_Rizal_original_Philippine_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1896
+  },
+  {
+    "id": 173,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1896–1897",
+    "place": "Bahia · Brasilien",
+    "title": "Guerra de Canudos",
+    "also": "The Battle of Canudos",
+    "by": "Sérgio Rezende · 1997",
+    "about": "Eine arme Familie schließt sich im trockenen Nordosten dem Prediger Antônio Conselheiro an. Die junge Republik schickt Soldaten gegen die Siedlung.",
+    "history": "Der Krieg endete 1897 mit der Zerstörung von Canudos und einem Massaker an den Bewohnern. Conselheiro ist historisch, die Familie im Mittelpunkt ist erfunden.",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Guerra_de_Canudos_(filme)",
+      "https://www.adorocinema.com/filmes/filme-118416/"
+    ],
+    "year": 1997,
+    "poster": "https://upload.wikimedia.org/wikipedia/pt/5/5f/Guerra_de_Canudos.jpg",
+    "credit": "https://pt.wikipedia.org/wiki/Guerra_de_Canudos_(filme)",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1896
   },
   {
     "id": 57,
@@ -1774,7 +2418,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1898
   },
   {
     "id": 118,
@@ -1798,7 +2443,83 @@ globalThis.FILME = [
     "provider": "jerroldtarog.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1899
+  },
+  {
+    "id": 174,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1899 bis Anfang des 20. Jh.",
+    "place": "Aceh · heutiges Indonesien",
+    "title": "Tjoet Nja’ Dhien",
+    "by": "Eros Djarot · 1988",
+    "about": "Nach dem Tod ihres Mannes führt Tjoet Nja’ Dhien den Kampf gegen die niederländische Kolonialarmee weiter. Sie wird älter, krank und verliert ihr Augenlicht.",
+    "history": "Cut Nyak Dhien war eine Anführerin im Aceh-Krieg und gilt in Indonesien als Nationalheldin. Der Film behandelt die Jahre bis zu ihrer Gefangennahme.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tjoet_Nja%27_Dhien"
+    ],
+    "year": 1988,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/71/Tjoet_Nja%27_Dhien_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Tjoet_Nja'_Dhien_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1899
+  },
+  {
+    "id": 175,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1899",
+    "place": "Gebiet des heutigen Niger",
+    "title": "Sarraounia",
+    "also": "Der Kampf der schwarzen Königin",
+    "by": "Med Hondo · 1986",
+    "about": "Eine französische Kolonne zieht mordend durch den Sahel. Viele Herrscher unterwerfen sich. Die Königin der Azna stellt sich ihr bei Lougou entgegen.",
+    "history": "Die Mission der Offiziere Voulet und Chanoine und ihre Verbrechen sind belegt. Über Sarraounia selbst ist wenig gesichert. Der Film folgt einem Roman von Abdoulaye Mamani.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Der_Kampf_der_schwarzen_K%C3%B6nigin",
+      "https://en.wikipedia.org/wiki/Sarraounia_(film)"
+    ],
+    "year": 1986,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/45/SarraouniaFilm.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:SarraouniaFilm.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1899
+  },
+  {
+    "id": 176,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "Juni bis Dezember 1899",
+    "place": "Luzon · Philippinen",
+    "title": "Goyo: The Boy General",
+    "also": "Goyo: Ang Batang Heneral",
+    "by": "Jerrold Tarog · 2018",
+    "about": "Der junge General Gregorio del Pilar wird bewundert und genießt seinen Ruhm. Als die US-Armee vorrückt, soll er dem Präsidenten am Tirad-Pass die Flucht sichern.",
+    "history": "Der Film setzt „Heneral Luna“ fort. Del Pilar fiel am 2. Dezember 1899 am Tirad-Pass. Sein Bild als makelloser Held wird bewusst hinterfragt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goyo:_The_Boy_General"
+    ],
+    "year": 2018,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/49/Goyo_Ang_Batang_Heneral_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Goyo_Ang_Batang_Heneral_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1899
   },
   {
     "id": 119,
@@ -1822,7 +2543,33 @@ globalThis.FILME = [
     "provider": "detik.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1900
+  },
+  {
+    "id": 177,
+    "chapter": 4,
+    "short": false,
+    "format": "f",
+    "lens": "m",
+    "period": "um 1900",
+    "place": "Iquitos und Amazonas · Peru",
+    "title": "Fitzcarraldo",
+    "by": "Werner Herzog · 1982",
+    "about": "Ein Opernliebhaber will im Urwald ein Opernhaus bauen. Das Geld soll Kautschuk bringen. Dafür lässt er ein Dampfschiff über einen Berg ziehen.",
+    "history": "Vorbild ist der Kautschukunternehmer Carlos Fitzcarrald. Der Film erzählt wenig von der Gewalt des Kautschukbooms gegen Indigene. Auch die Dreharbeiten selbst waren umstritten.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Fitzcarraldo",
+      "https://en.wikipedia.org/wiki/Fitzcarraldo"
+    ],
+    "year": 1982,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ae/Fitzcarraldo.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Fitzcarraldo.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1900
   },
   {
     "id": 120,
@@ -1847,7 +2594,61 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "The Settlers"
+    "also": "The Settlers",
+    "when": 1901
+  },
+  {
+    "id": 178,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1904–1907",
+    "place": "Deutsch-Südwestafrika · heutiges Namibia",
+    "title": "Morenga",
+    "by": "Egon Günther · 1985",
+    "about": "Ein deutscher Militärveterinär kommt in die Kolonie und zweifelt bald an diesem Krieg. Auf der anderen Seite führt Jakob Morenga den Kampf der Nama an.",
+    "history": "Jakob Morenga war ein wichtiger Anführer im Widerstand. Vorlage ist der Roman von Uwe Timm. Der Tierarzt Gottschalk ist erfunden. Der deutsche Krieg war ein Völkermord an Herero und Nama.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Morenga_(Film)",
+      "https://en.wikipedia.org/wiki/Morenga_(film)",
+      "https://www.dhm.de/zeughauskino/vorfuehrung/morenga-2771/"
+    ],
+    "year": 1985,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d4/Morenga_%28film%29_Poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Morenga_(film)_Poster.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "af",
+      "eu"
+    ],
+    "when": 1904
+  },
+  {
+    "id": 179,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1908–1967",
+    "place": "Peking und Mandschurei · China",
+    "title": "Der letzte Kaiser",
+    "also": "The Last Emperor",
+    "by": "Bernardo Bertolucci · 1987",
+    "about": "Mit zwei Jahren wird Puyi Kaiser von China. Er wächst eingeschlossen in der Verbotenen Stadt auf und endet Jahrzehnte später als einfacher Gärtner.",
+    "history": "Grundlage ist Puyis Autobiografie, die nach seiner Umerziehung entstand. Seine Rolle als Kaiser im japanischen Marionettenstaat Mandschukuo wird gezeigt, aber milde beurteilt.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Der_letzte_Kaiser",
+      "https://en.wikipedia.org/wiki/The_Last_Emperor"
+    ],
+    "year": 1987,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e5/The_Last_Emperor_filmposter.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Last_Emperor_filmposter.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1908
   },
   {
     "id": 121,
@@ -1872,7 +2673,8 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "El abrazo de la serpiente · Embrace of the Serpent"
+    "also": "El abrazo de la serpiente · Embrace of the Serpent",
+    "when": 1909
   },
   {
     "id": 58,
@@ -1896,7 +2698,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1912
   },
   {
     "id": 59,
@@ -1919,7 +2722,34 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1913
+  },
+  {
+    "id": 180,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1893–1948",
+    "place": "Südafrika und Indien",
+    "title": "Gandhi",
+    "by": "Richard Attenborough · 1982",
+    "about": "Ein junger Anwalt wird in Südafrika aus dem Zug geworfen. Jahre später führt er in Indien den gewaltlosen Widerstand gegen die Briten an.",
+    "history": "Der Film rafft über fünfzig Jahre. Er zeichnet Gandhi fast als Heiligen. Kritiker bemängeln vor allem, wie einseitig Muhammad Ali Jinnah gezeigt wird.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Gandhi_(Film)",
+      "https://en.wikipedia.org/wiki/Gandhi_(film)"
+    ],
+    "year": 1982,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/Gandhi-poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Gandhi-poster.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "su",
+      "af"
+    ],
+    "when": 1915
   },
   {
     "id": 122,
@@ -1944,7 +2774,8 @@ globalThis.FILME = [
     "regions": [
       "wa"
     ],
-    "also": "Theeb – Wolf"
+    "also": "Theeb – Wolf",
+    "when": 1916
   },
   {
     "id": 60,
@@ -1967,7 +2798,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1917
   },
   {
     "id": 61,
@@ -1990,7 +2822,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1917
   },
   {
     "id": 62,
@@ -2013,7 +2846,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1919
   },
   {
     "id": 123,
@@ -2037,7 +2871,33 @@ globalThis.FILME = [
     "provider": "rottentomatoes.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1921
+  },
+  {
+    "id": 181,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1920–1922",
+    "place": "Santa Cruz · Argentinien",
+    "title": "Aufstand in Patagonien",
+    "also": "La Patagonia rebelde",
+    "by": "Héctor Olivera · 1974",
+    "about": "Landarbeiter streiken für bessere Bedingungen auf den Schaffarmen. Erst wird verhandelt. Dann schickt die Regierung noch einmal das Militär.",
+    "history": "Das Militär erschoss Hunderte, nach Schätzungen etwa 1.500 Arbeiter. Osvaldo Bayer recherchierte die Ereignisse und schrieb am Drehbuch mit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rebellion_in_Patagonia"
+    ],
+    "year": 1974,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/48/La_Patagonia_rebelde_%28film_poster%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:La_Patagonia_rebelde_(film_poster).jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1921
   },
   {
     "id": 124,
@@ -2061,7 +2921,33 @@ globalThis.FILME = [
     "provider": "senscritique.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1922
+  },
+  {
+    "id": 182,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1924–1977",
+    "place": "Peking · China",
+    "title": "Lebewohl, meine Konkubine",
+    "by": "Chen Kaige · 1993",
+    "about": "Zwei Jungen durchleiden die harte Ausbildung der Peking-Oper und werden Stars. Ihre Freundschaft gerät durch Liebe, Krieg und Politik immer wieder in Gefahr.",
+    "history": "Die Figuren sind erfunden. Bürgerkrieg, japanische Besatzung und Kulturrevolution bestimmen den Hintergrund. In China wurde der Film zeitweise verboten und gekürzt.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Lebewohl,_meine_Konkubine",
+      "https://en.wikipedia.org/wiki/Farewell_My_Concubine_(film)"
+    ],
+    "year": 1993,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c5/Farewell_My_Concubine_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Farewell_My_Concubine_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1924
   },
   {
     "id": 63,
@@ -2085,7 +2971,59 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1929
+  },
+  {
+    "id": 183,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1929–1931",
+    "place": "Kyrenaika · Libyen",
+    "title": "Omar Mukhtar – Löwe der Wüste",
+    "also": "Lion of the Desert",
+    "by": "Moustapha Akkad · 1981",
+    "about": "Der alte Koranlehrer Omar Mukhtar führt den Widerstand gegen das faschistische Italien. General Graziani antwortet mit Lagern und Stacheldraht.",
+    "history": "Mukhtar wurde 1931 hingerichtet. Die italienischen Lager sind belegt. Der Film wurde von Libyen unter Gaddafi finanziert und durfte in Italien lange nicht gezeigt werden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Omar_Mukhtar_%E2%80%93_L%C3%B6we_der_W%C3%BCste",
+      "https://en.wikipedia.org/wiki/Lion_of_the_Desert"
+    ],
+    "year": 1981,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/59/Lion_of_the_Desert_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Lion_of_the_Desert_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1929
+  },
+  {
+    "id": 184,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1930–1954",
+    "place": "Französisch-Indochina · heutiges Vietnam",
+    "title": "Indochine",
+    "by": "Régis Wargnier · 1992",
+    "about": "Éliane leitet eine Kautschukplantage und zieht die Vietnamesin Camille auf. Beide lieben denselben Offizier. Camille schließt sich dem Kampf gegen die Kolonialmacht an.",
+    "history": "Die Figuren sind erfunden. Der Film zeigt Zwangsarbeit und Unterdrückung, blickt aber überwiegend mit französischer Wehmut auf die Kolonie.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Indochine_(Film)",
+      "https://en.wikipedia.org/wiki/Indochine_(film)"
+    ],
+    "year": 1992,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/29/Indochine-movie-poster-1992-french.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Indochine-movie-poster-1992-french.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1930
   },
   {
     "id": 125,
@@ -2109,7 +3047,58 @@ globalThis.FILME = [
     "provider": "nfsa.gov.au",
     "regions": [
       "oz"
-    ]
+    ],
+    "when": 1931
+  },
+  {
+    "id": 185,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "14. Juni 1935",
+    "place": "Paraguay",
+    "title": "Hamaca paraguaya",
+    "also": "Paraguayan Hammock",
+    "by": "Paz Encina · 2006",
+    "about": "Ein altes Bauernpaar wartet im Wald auf den Sohn, der in den Krieg gezogen ist. Der Vater hofft. Die Mutter glaubt nicht mehr an seine Rückkehr.",
+    "history": "Der Chacokrieg zwischen Paraguay und Bolivien endete im Juni 1935. Die Familie ist erfunden. Der sehr ruhige Film ist auf Guaraní gedreht.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Hammock"
+    ],
+    "year": 2006,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f7/Paraguayan_Hammock.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Paraguayan_Hammock.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1935
+  },
+  {
+    "id": 186,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1934–1942",
+    "place": "Rio de Janeiro und Deutschland",
+    "title": "Olga",
+    "by": "Jayme Monjardim · 2004",
+    "about": "Die deutsche Kommunistin Olga Benario begleitet Luís Carlos Prestes nach Brasilien. Der Umsturz scheitert. Die Regierung liefert sie schwanger an die Nationalsozialisten aus.",
+    "history": "Olga Benario wurde 1936 ausgeliefert und 1942 in Bernburg ermordet. Der Film folgt der Biografie von Fernando Morais und setzt stark auf die Liebesgeschichte.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olga_(2004_film)"
+    ],
+    "year": 2004,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fe/Olga_Film_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Olga_Film_Poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa",
+      "eu"
+    ],
+    "when": 1936
   },
   {
     "id": 126,
@@ -2134,7 +3123,33 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Nanjing! Nanjing!"
+    "also": "Nanjing! Nanjing!",
+    "when": 1937
+  },
+  {
+    "id": 187,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1937–1959",
+    "place": "Tibet",
+    "title": "Kundun",
+    "by": "Martin Scorsese · 1997",
+    "about": "Ein kleiner Junge wird als 14. Dalai Lama erkannt. Als Jugendlicher muss er entscheiden, wie er auf den Einmarsch der chinesischen Armee reagiert.",
+    "history": "Das Drehbuch beruht auf Gesprächen mit dem Dalai Lama und gibt seine Sicht wieder. Das alte Tibet erscheint idealisiert. Gedreht wurde in Marokko.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Kundun",
+      "https://en.wikipedia.org/wiki/Kundun"
+    ],
+    "year": 1997,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Kundun_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Kundun_film_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1937
   },
   {
     "id": 64,
@@ -2157,7 +3172,8 @@ globalThis.FILME = [
     "provider": "impawards.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1938
   },
   {
     "id": 65,
@@ -2180,7 +3196,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1939
   },
   {
     "id": 66,
@@ -2204,7 +3221,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1939
+  },
+  {
+    "id": 188,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1939–1954",
+    "place": "Algerien",
+    "title": "Chronik der Jahre der Glut",
+    "also": "Chronique des années de braise",
+    "by": "Mohammed Lakhdar-Hamina · 1975",
+    "about": "Dürre vertreibt den Bauern Ahmed aus seinem Dorf. Krieg, Hunger und Willkür führen ihn Schritt für Schritt in den Widerstand gegen Frankreich.",
+    "history": "Der Film zeigt die Vorgeschichte des Algerienkriegs, der am 1. November 1954 begann. Ahmed ist erfunden. 1975 gewann das Werk die Goldene Palme.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chronicle_of_the_Years_of_Fire"
+    ],
+    "year": 1975,
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chronique_des_annees_de_braise.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Chronique_des_annees_de_braise.jpg",
+    "provider": "Wikimedia Commons",
+    "regions": [
+      "af"
+    ],
+    "when": 1939
   },
   {
     "id": 67,
@@ -2227,7 +3270,32 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1940
+  },
+  {
+    "id": 189,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1941–1945",
+    "place": "Insel Negros · Philippinen",
+    "title": "Oro, Plata, Mata",
+    "by": "Peque Gallaga · 1982",
+    "about": "Zwei reiche Familien feiern, während der Krieg näher rückt. Auf der Flucht vor den Japanern verlieren sie erst ihren Komfort und dann ihre Gewissheiten.",
+    "history": "Die Familien sind erfunden. Der Titel „Gold, Silber, Tod“ greift einen philippinischen Aberglauben beim Bau von Treppen auf. Der Film enthält drastische Gewalt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oro,_Plata,_Mata"
+    ],
+    "year": 1982,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/Oro_Plata_Mata_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Oro_Plata_Mata_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1941
   },
   {
     "id": 68,
@@ -2251,7 +3319,56 @@ globalThis.FILME = [
     "provider": "film.at",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1942
+  },
+  {
+    "id": 190,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1941–1942",
+    "place": "Malaya und Singapur",
+    "title": "Leftenan Adnan",
+    "by": "Aziz M. Osman · 2000",
+    "about": "Adnan bin Saidi tritt in das Malaiische Regiment der britischen Kolonialarmee ein. Beim japanischen Angriff auf Singapur hält er mit seiner Einheit die letzte Stellung.",
+    "history": "Adnan fiel im Februar 1942 bei den Kämpfen um Pasir Panjang. In Malaysia und Singapur wird er als Held geehrt. Die malaysische Armee war an der Produktion beteiligt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leftenan_Adnan"
+    ],
+    "year": 2000,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/Leftenan_Adnan.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Leftenan_Adnan.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1942
+  },
+  {
+    "id": 191,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "um 1942",
+    "place": "Casamance · Senegal",
+    "title": "Emitaï",
+    "by": "Ousmane Sembène · 1971",
+    "about": "Frankreich holt sich aus einem Dorf der Diola erst die jungen Männer und dann den Reis. Die Frauen verstecken die Ernte. Die Ältesten befragen ihre Götter.",
+    "history": "Reisabgaben und Widerstand der Diola im Zweiten Weltkrieg sind belegt. Sembène zeigt, dass sich für das Dorf auch unter de Gaulle wenig ändert.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emita%C3%AF"
+    ],
+    "year": 1971,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Emitai_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Emitai_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1942
   },
   {
     "id": 69,
@@ -2274,7 +3391,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1943
   },
   {
     "id": 127,
@@ -2300,7 +3418,34 @@ globalThis.FILME = [
       "af",
       "eu"
     ],
-    "also": "Days of Glory"
+    "also": "Days of Glory",
+    "when": 1943
+  },
+  {
+    "id": 192,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1943",
+    "place": "Bengalen · Britisch-Indien",
+    "title": "Ferner Donner",
+    "also": "Ashani Sanket",
+    "by": "Satyajit Ray · 1973",
+    "about": "Ein Brahmane und seine Frau leben gut in ihrem Dorf. Dann steigt der Reispreis immer weiter. Der Krieg ist fern und doch kommt der Hunger.",
+    "history": "An der Hungersnot in Bengalen starben 1943 und danach nach Schätzungen etwa drei Millionen Menschen. Kriegswirtschaft und britische Politik trugen dazu bei. Das Dorf ist erfunden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Ferner_Donner",
+      "https://en.wikipedia.org/wiki/Distant_Thunder_(1973_film)"
+    ],
+    "year": 1973,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f0/Dvd_ashani_sanket.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Dvd_ashani_sanket.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1943
   },
   {
     "id": 70,
@@ -2324,7 +3469,32 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "us"
-    ]
+    ],
+    "when": 1944
+  },
+  {
+    "id": 193,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "November und Dezember 1944",
+    "place": "Thiaroye bei Dakar · Senegal",
+    "title": "Camp de Thiaroye",
+    "by": "Ousmane Sembène und Thierno Faty Sow · 1988",
+    "about": "Westafrikanische Soldaten haben für Frankreich gekämpft und kehren aus deutscher Gefangenschaft heim. Im Lager warten sie auf ihren Sold.",
+    "history": "Am 1. Dezember 1944 schossen französische Truppen auf die Heimkehrer. Wie viele starben, ist bis heute umstritten. Einzelne Figuren sind erfunden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Camp_de_Thiaroye"
+    ],
+    "year": 1988,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a0/Camp_de_Thiaroye.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Camp_de_Thiaroye.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1944
   },
   {
     "id": 128,
@@ -2349,7 +3519,8 @@ globalThis.FILME = [
     "regions": [
       "us",
       "oa"
-    ]
+    ],
+    "when": 1945
   },
   {
     "id": 129,
@@ -2373,7 +3544,8 @@ globalThis.FILME = [
     "provider": "amblin.com",
     "regions": [
       "oa"
-    ]
+    ],
+    "when": 1945
   },
   {
     "id": 71,
@@ -2396,7 +3568,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1945
   },
   {
     "id": 72,
@@ -2419,7 +3592,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1945
   },
   {
     "id": 130,
@@ -2444,7 +3618,84 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Kono Sekai no Katasumi ni"
+    "also": "Kono Sekai no Katasumi ni",
+    "when": 1945
+  },
+  {
+    "id": 194,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Juni bis September 1945",
+    "place": "Kōbe · Japan",
+    "title": "Die letzten Glühwürmchen",
+    "by": "Isao Takahata · Studio Ghibli · 1988",
+    "about": "Nach einem Luftangriff sind Seita und seine kleine Schwester Setsuko allein. Sie ziehen in einen verlassenen Schutzraum und finden immer weniger zu essen.",
+    "history": "Vorlage ist eine Erzählung von Akiyuki Nosaka, der im Krieg seine kleine Schwester verlor. Der Film ist animiert und trotzdem nichts für kleine Kinder.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Die_letzten_Gl%C3%BChw%C3%BCrmchen",
+      "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies"
+    ],
+    "year": 1988,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grave_of_the_Fireflies_Japanese_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Grave_of_the_Fireflies_Japanese_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1945
+  },
+  {
+    "id": 195,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "bis 17. August 1945",
+    "place": "Java und Sumatra · Indonesien",
+    "title": "Soekarno",
+    "by": "Hanung Bramantyo · 2013",
+    "about": "Sukarno kämpft gegen die niederländische Kolonialherrschaft, wird verhaftet und verbannt. Unter japanischer Besatzung sucht er einen Weg zur Unabhängigkeit.",
+    "history": "Am 17. August 1945 rief Sukarno mit Mohammad Hatta die Unabhängigkeit aus. Über die Darstellung stritten die Produktion und Sukarnos Tochter Rachmawati öffentlich.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soekarno_(film)"
+    ],
+    "year": 2013,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/Soekarno_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Soekarno_film_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1945
+  },
+  {
+    "id": 196,
+    "chapter": 5,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "ab Juli 1945",
+    "place": "Burma · heutiges Myanmar",
+    "title": "Die Harfe von Burma",
+    "also": "Freunde bis zum letzten",
+    "by": "Kon Ichikawa · 1956",
+    "about": "Der japanische Soldat Mizushima spielt für seine Einheit Harfe. Nach der Kapitulation bleibt er als Mönch zurück, um die unzähligen Toten zu bestatten.",
+    "history": "Vorlage ist ein Jugendroman von Michio Takeyama. Der Film trauert um japanische Soldaten. Das Leid der burmesischen Bevölkerung kommt kaum vor.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Freunde_bis_zum_letzten",
+      "https://en.wikipedia.org/wiki/The_Burmese_Harp_(1956_film)"
+    ],
+    "year": 1956,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Burmese_Harp_Nikkatsu_1956_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Burmese_Harp_Nikkatsu_1956_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se",
+      "oa"
+    ],
+    "when": 1945
   },
   {
     "id": 131,
@@ -2468,7 +3719,85 @@ globalThis.FILME = [
     "provider": "asiasociety.org",
     "regions": [
       "su"
-    ]
+    ],
+    "when": 1946
+  },
+  {
+    "id": 197,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1940er- bis 1970er-Jahre",
+    "place": "China",
+    "title": "Leben!",
+    "also": "To Live",
+    "by": "Zhang Yimou · 1994",
+    "about": "Fugui verspielt das Haus seiner Familie und muss als Schattenspieler neu anfangen. Mit seiner Frau Jiazhen übersteht er Bürgerkrieg, Großen Sprung und Kulturrevolution.",
+    "history": "Die Familie stammt aus einem Roman von Yu Hua. Die politischen Kampagnen sind real. In China durfte der Film nicht regulär im Kino laufen.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Leben!",
+      "https://en.wikipedia.org/wiki/To_Live_(1994_film)"
+    ],
+    "year": 1994,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ef/To_Live_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:To_Live_Poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1946
+  },
+  {
+    "id": 198,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1947",
+    "place": "Lahore · heutiges Pakistan",
+    "title": "Earth",
+    "also": "1947: Earth",
+    "by": "Deepa Mehta · 1998",
+    "about": "Die kleine Lenny beobachtet die Verehrer ihres Kindermädchens. Hindus, Muslime und Sikhs sitzen im Park zusammen, bis die Teilung Indiens ihre Freundschaft zerreißt.",
+    "history": "Bei der Teilung starben Hunderttausende und viele Millionen Menschen flohen. Vorlage ist ein Roman von Bapsi Sidhwa, die als Kind in Lahore lebte.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Earth_(1998_film)"
+    ],
+    "year": 1998,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/1947_Earth_film_poster_Aamir_Khan.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:1947_Earth_film_poster_Aamir_Khan.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1947
+  },
+  {
+    "id": 199,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1945–1949",
+    "place": "Taiwan",
+    "title": "Eine Stadt der Traurigkeit",
+    "also": "Beiqing chengshi",
+    "by": "Hou Hsiao-hsien · 1989",
+    "about": "Japans Herrschaft über Taiwan ist vorbei. Die Familie Lin hofft auf bessere Zeiten. Unter der neuen Regierung verschwindet ein Angehöriger nach dem anderen.",
+    "history": "Der Film war der erste große Spielfilm über die Gewalt nach dem 28. Februar 1947. Das Thema war in Taiwan zuvor tabu. Die Familie Lin ist erfunden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Eine_Stadt_der_Traurigkeit",
+      "https://en.wikipedia.org/wiki/A_City_of_Sadness"
+    ],
+    "year": 1989,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/44/Beiqing-chengshi-taiwanese-movie-poster-md.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Beiqing-chengshi-taiwanese-movie-poster-md.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1947
   },
   {
     "id": 132,
@@ -2492,7 +3821,33 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "wa"
-    ]
+    ],
+    "when": 1948
+  },
+  {
+    "id": 200,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1951 und zehn Jahre später",
+    "place": "Saigon · Vietnam",
+    "title": "Der Duft der grünen Papaya",
+    "by": "Trần Anh Hùng · 1993",
+    "about": "Die zehnjährige Mui kommt als Dienstmädchen in einen Haushalt in Saigon. Sie beobachtet Pflanzen, Tiere und die stille Trauer der Familie.",
+    "history": "Der Krieg bleibt fast ganz außerhalb des Hauses. Die Geschichte ist erfunden. Gedreht wurde im Studio in Frankreich.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Der_Duft_der_gr%C3%BCnen_Papaya",
+      "https://en.wikipedia.org/wiki/The_Scent_of_Green_Papaya"
+    ],
+    "year": 1993,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/GreenPapaya93.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:GreenPapaya93.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1951
   },
   {
     "id": 133,
@@ -2517,7 +3872,34 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "Diarios de motocicleta · The Motorcycle Diaries"
+    "also": "Diarios de motocicleta · The Motorcycle Diaries",
+    "when": 1952
+  },
+  {
+    "id": 201,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1952",
+    "place": "Saigon · Vietnam",
+    "title": "Der stille Amerikaner",
+    "also": "The Quiet American",
+    "by": "Phillip Noyce · 2002",
+    "about": "Ein britischer Reporter und ein junger Amerikaner lieben dieselbe Vietnamesin. Hinter der Hilfsbereitschaft des Amerikaners steckt ein politischer Auftrag.",
+    "history": "Graham Greene berichtete selbst aus Indochina. Sein Roman nimmt die spätere Rolle der USA in Vietnam vorweg. Phuong bleibt vor allem Gegenstand männlicher Wünsche.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Der_stille_Amerikaner_(Film)",
+      "https://en.wikipedia.org/wiki/The_Quiet_American_(2002_film)"
+    ],
+    "year": 2002,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Quiet_american.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Quiet_american.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1952
   },
   {
     "id": 73,
@@ -2540,7 +3922,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1954
+  },
+  {
+    "id": 202,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1954–1957 mit Ausblick bis 1962",
+    "place": "Algier · Algerien",
+    "title": "Schlacht um Algier",
+    "by": "Gillo Pontecorvo · 1966",
+    "about": "In der Altstadt von Algier legt die Befreiungsfront Bomben. Französische Fallschirmjäger jagen ihre Zellen und foltern Gefangene.",
+    "history": "Der Film wirkt wie eine Wochenschau, ist aber vollständig inszeniert. Saadi Yacef, ein früherer Anführer der FLN, produzierte ihn mit und spielt selbst eine Rolle.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schlacht_um_Algier",
+      "https://en.wikipedia.org/wiki/The_Battle_of_Algiers"
+    ],
+    "year": 1966,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/The_Battle_of_Algiers_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Battle_of_Algiers_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1954
   },
   {
     "id": 74,
@@ -2564,7 +3972,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1956
   },
   {
     "id": 75,
@@ -2588,7 +3997,8 @@ globalThis.FILME = [
     "provider": "fbw-filmbewertung.com",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1957
   },
   {
     "id": 134,
@@ -2612,7 +4022,33 @@ globalThis.FILME = [
     "provider": "rottentomatoes.com",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1960
+  },
+  {
+    "id": 203,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1961",
+    "place": "Luanda · Angola",
+    "title": "Sambizanga",
+    "by": "Sarah Maldoror · 1972",
+    "about": "Die Kolonialpolizei verschleppt den Arbeiter Domingos. Seine Frau Maria nimmt ihr Kind und sucht ihn von Gefängnis zu Gefängnis.",
+    "history": "Der Angriff auf das Gefängnis im Februar 1961 gilt als Beginn des angolanischen Unabhängigkeitskriegs. Domingos stammt aus einer Erzählung von José Luandino Vieira.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sambizanga_(film)",
+      "https://www.film-foundation.org/sarah-maldoror-kj"
+    ],
+    "year": 1972,
+    "poster": "https://metadata-static.plex.tv/3/gracenote/385d7738ff28c4a51001dc0add945bd6.jpg",
+    "credit": "https://watch.plex.tv/movie/sambizanga",
+    "provider": "Plex",
+    "regions": [
+      "af"
+    ],
+    "when": 1961
   },
   {
     "id": 76,
@@ -2637,7 +4073,8 @@ globalThis.FILME = [
     "regions": [
       "eu",
       "us"
-    ]
+    ],
+    "when": 1962
   },
   {
     "id": 135,
@@ -2661,7 +4098,33 @@ globalThis.FILME = [
     "provider": "impawards.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1962
+  },
+  {
+    "id": 204,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1940er-Jahre bis 1994",
+    "place": "Südafrika",
+    "title": "Mandela – Der lange Weg zur Freiheit",
+    "by": "Justin Chadwick · 2013",
+    "about": "Aus dem jungen Anwalt Nelson Mandela wird ein Untergrundkämpfer und der berühmteste Gefangene der Welt. Winnie Mandela bleibt draußen und wird immer härter.",
+    "history": "Der Film folgt Mandelas Autobiografie. 27 Jahre Haft und die Verhandlungen werden stark gerafft. Andere Köpfe des Widerstands bleiben Nebenfiguren.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Mandela_%E2%80%93_Der_lange_Weg_zur_Freiheit",
+      "https://en.wikipedia.org/wiki/Mandela:_Long_Walk_to_Freedom"
+    ],
+    "year": 2013,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Mandela_-_Long_Walk_to_Freedom_ZA_poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Mandela_-_Long_Walk_to_Freedom_ZA_poster.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1962
   },
   {
     "id": 77,
@@ -2685,7 +4148,85 @@ globalThis.FILME = [
     "provider": "filmstarts.de",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1965
+  },
+  {
+    "id": 205,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Mitte der 1960er-Jahre",
+    "place": "Dakar und Antibes",
+    "title": "Die Schwarze aus Dakar",
+    "also": "La noire de …",
+    "by": "Ousmane Sembène · 1966",
+    "about": "Diouana folgt ihren französischen Arbeitgebern hoffnungsvoll an die Riviera. Dort darf sie nur noch putzen und kochen und verlässt kaum die Wohnung.",
+    "history": "Eine Zeitungsmeldung regte Sembène zu der Geschichte an. Senegal war seit 1960 unabhängig. Der Film zeigt, wie das koloniale Verhältnis im Alltag weiterlebte.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Die_Schwarze_aus_Dakar",
+      "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)"
+    ],
+    "year": 1966,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6b/La_noire_de%E2%80%A6_%281966%29.png",
+    "credit": "https://en.wikipedia.org/wiki/File:La_noire_de%E2%80%A6_(1966).png",
+    "provider": "Wikipedia",
+    "regions": [
+      "af",
+      "eu"
+    ],
+    "when": 1965
+  },
+  {
+    "id": 206,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1965",
+    "place": "Jakarta · Indonesien",
+    "title": "Ein Jahr in der Hölle",
+    "also": "The Year of Living Dangerously",
+    "by": "Peter Weir · 1982",
+    "about": "Ein australischer Reporter kommt nach Jakarta. Der Fotograf Billy Kwan öffnet ihm Türen, während Sukarnos Herrschaft auf den Umsturz zutreibt.",
+    "history": "Die Figuren sind erfunden. Die Massenmorde an echten und vermeintlichen Kommunisten nach dem Oktober 1965 werden nur angedeutet. Linda Hunt spielt einen Mann chinesisch-australischer Herkunft.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Ein_Jahr_in_der_H%C3%B6lle",
+      "https://en.wikipedia.org/wiki/The_Year_of_Living_Dangerously_(film)"
+    ],
+    "year": 1982,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/Year_of_living_dangerously.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Year_of_living_dangerously.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1965
+  },
+  {
+    "id": 207,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "Ende der 1950er bis 1969",
+    "place": "Jakarta · Indonesien",
+    "title": "Gie",
+    "by": "Riri Riza · 2005",
+    "about": "Der Student Soe Hok Gie schreibt gegen Machtmissbrauch an, zuerst unter Sukarno und dann unter Suharto. Ruhe findet er nur auf den Bergen.",
+    "history": "Grundlage sind Gies veröffentlichte Tagebücher. Er starb im Dezember 1969 kurz vor seinem 27. Geburtstag auf dem Vulkan Semeru. Einige Figuren sind erfunden.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gie"
+    ],
+    "year": 2005,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Gie_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Gie_film_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1966
   },
   {
     "id": 136,
@@ -2709,7 +4250,85 @@ globalThis.FILME = [
     "provider": "filmaffinity.com",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1967
+  },
+  {
+    "id": 208,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1967",
+    "place": "Củ Chi · Vietnam",
+    "title": "Tunnels: Sun in the Dark",
+    "also": "Địa đạo: Mặt trời trong bóng tối",
+    "by": "Bùi Thạc Chuyên · 2025",
+    "about": "Eine Gruppe Partisanen lebt in den Tunneln von Củ Chi. Sie soll ein Lazarett schützen und ahnt nicht, wie wichtig ihr Abschnitt wirklich ist.",
+    "history": "Das Tunnelsystem und die US-Operationen von 1967 sind historisch. Der Regisseur bezeichnet Figuren und Handlung selbst als erfunden, gestützt auf wahre Einzelheiten.",
+    "sources": [
+      "https://vietnamnews.vn/life-style/1693527/official-trailer-poster-of-tunnels-sun-in-the-dark-released.html",
+      "https://www.sggp.org.vn/dao-dien-bui-thac-chuyen-phim-dia-dao-mat-troi-trong-bong-toi-hu-cau-dua-tren-su-that-post791540.html"
+    ],
+    "year": 2025,
+    "poster": "https://upload.wikimedia.org/wikipedia/vi/d/df/Diadao2024.jpg",
+    "credit": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o:_M%E1%BA%B7t_tr%E1%BB%9Di_trong_b%C3%B3ng_t%E1%BB%91i",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1967
+  },
+  {
+    "id": 209,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1960er-Jahre",
+    "place": "Anden und La Paz · Bolivien",
+    "title": "Das Blut des Condors",
+    "also": "Yawar Mallku",
+    "by": "Jorge Sanjinés · 1969",
+    "about": "In einem Quechua-Dorf bekommen die Frauen keine Kinder mehr. Der Dorfvorsteher findet heraus, was eine ausländische Hilfsorganisation in ihrer Klinik tut.",
+    "history": "Das „Fortschrittskorps“ steht für das US-Friedenskorps. Die Vorwürfe heimlicher Sterilisationen lösten eine Untersuchung aus. 1971 musste das Friedenskorps Bolivien verlassen. Belegt sind sie bis heute nicht eindeutig.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Das_Blut_des_Condors",
+      "https://en.wikipedia.org/wiki/Blood_of_the_Condor"
+    ],
+    "year": 1969,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/BloodoftheCondor.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:BloodoftheCondor.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1968
+  },
+  {
+    "id": 210,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1968–1980",
+    "place": "La Guajira · Kolumbien",
+    "title": "Birds of Passage – Das grüne Gold der Wayuu",
+    "also": "Pájaros de verano",
+    "by": "Cristina Gallego und Ciro Guerra · 2018",
+    "about": "Für eine Hochzeit braucht der junge Wayuu Rapayet einen hohen Brautpreis. Er verkauft Marihuana an Amerikaner. Das Geld verändert bald den ganzen Klan.",
+    "history": "Der kolumbianische Marihuanaboom der 1970er ist real. Die Familien sind erfunden. Gesprochen wird überwiegend Wayuunaiki.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birds_of_Passage_(film)"
+    ],
+    "year": 2018,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ea/Birds_of_Passage.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Birds_of_Passage.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1968
   },
   {
     "id": 78,
@@ -2732,7 +4351,84 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 1969
+  },
+  {
+    "id": 211,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "September 1969",
+    "place": "Rio de Janeiro · Brasilien",
+    "title": "Vier Tage im September",
+    "also": "O que é isso, companheiro?",
+    "by": "Bruno Barreto · 1997",
+    "about": "Junge Gegner der Militärdiktatur entführen den US-Botschafter. Sie wollen Gefangene freipressen und merken, dass sie ihre Geisel vielleicht töten müssen.",
+    "history": "Charles Burke Elbrick wurde im September 1969 entführt und gegen 15 Gefangene freigelassen. Vorlage ist das Buch des Beteiligten Fernando Gabeira. Andere Beteiligte widersprachen der Darstellung.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Vier_Tage_im_September",
+      "https://en.wikipedia.org/wiki/Four_Days_in_September"
+    ],
+    "year": 1997,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/c6/OQEIsso.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:OQEIsso.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1969
+  },
+  {
+    "id": 212,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Ende der 1960er bis Anfang der 1980er",
+    "place": "Rio de Janeiro · Brasilien",
+    "title": "City of God",
+    "also": "Cidade de Deus",
+    "by": "Fernando Meirelles und Kátia Lund · 2002",
+    "about": "Buscapé wächst in der Siedlung Cidade de Deus auf und will Fotograf werden. Um ihn herum übernehmen Jugendliche mit Waffen den Drogenhandel.",
+    "history": "Paulo Lins wuchs selbst in dem Viertel auf und verarbeitete Recherchen in seinem Roman. Einige Figuren haben reale Vorbilder. Die Handlung ist verdichtet.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/City_of_God_(Film)",
+      "https://en.wikipedia.org/wiki/City_of_God_(2002_film)"
+    ],
+    "year": 2002,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/CidadedeDeus.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:CidadedeDeus.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1969
+  },
+  {
+    "id": 213,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Ende der 1960er bis 1971",
+    "place": "Ostpakistan · heutiges Bangladesch",
+    "title": "Matir Moina – The Clay Bird",
+    "by": "Tareque Masud · 2002",
+    "about": "Der strenge Vater schickt Anu auf eine Koranschule. Dort findet er einen einzigen Freund. Draußen treibt das Land auf den Unabhängigkeitskrieg zu.",
+    "history": "Tareque Masud verarbeitet seine eigene Kindheit. Bangladesch wurde 1971 nach einem Krieg mit Massenverbrechen der pakistanischen Armee unabhängig.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matir_Moina"
+    ],
+    "year": 2002,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/69/Matir_Moina.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Matir_Moina.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1969
   },
   {
     "id": 137,
@@ -2756,7 +4452,8 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "ka"
-    ]
+    ],
+    "when": 1970
   },
   {
     "id": 79,
@@ -2779,7 +4476,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1971
   },
   {
     "id": 138,
@@ -2804,7 +4502,8 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "I’m Still Here"
+    "also": "I’m Still Here",
+    "when": 1971
   },
   {
     "id": 80,
@@ -2829,7 +4528,8 @@ globalThis.FILME = [
       "eu",
       "wa",
       "us"
-    ]
+    ],
+    "when": 1972
   },
   {
     "id": 81,
@@ -2852,7 +4552,56 @@ globalThis.FILME = [
     "provider": "kinocheck.de",
     "regions": [
       "sa"
-    ]
+    ],
+    "when": 1972
+  },
+  {
+    "id": 214,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Dezember 1972",
+    "place": "Hanoi · Vietnam",
+    "title": "Em bé Hà Nội – Girl from Hanoi",
+    "by": "Hải Ninh · 1974",
+    "about": "Nach den Bombenangriffen sucht ein kleines Mädchen in der zerstörten Stadt nach seiner Familie. Ein Soldat hilft ihm.",
+    "history": "Die US-Luftwaffe bombardierte Hanoi im Dezember 1972. Der Film entstand kurz danach zwischen echten Trümmern. Er ist zugleich ein nordvietnamesischer Propagandafilm.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Girl_from_Hanoi"
+    ],
+    "year": 1974,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4b/Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG",
+    "credit": "https://en.wikipedia.org/wiki/File:Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1972
+  },
+  {
+    "id": 215,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1970er-Jahre · Kriegsrecht ab 1972",
+    "place": "Manila · Philippinen",
+    "title": "Dekada ’70",
+    "by": "Chito S. Roño · 2002",
+    "about": "Amanda kümmert sich um ihren Mann und fünf Söhne. Unter dem Kriegsrecht geraten die Söhne in Gefahr und sie beginnt, eigene Fragen zu stellen.",
+    "history": "Ferdinand Marcos rief 1972 das Kriegsrecht aus. Die Familie Bartolome stammt aus einem Roman von Lualhati Bautista.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dekada_%2770_(film)"
+    ],
+    "year": 2002,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ae/Dekada_%2770%2C_poster%2C_2002.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Dekada_'70%2C_poster%2C_2002.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1972
   },
   {
     "id": 139,
@@ -2876,7 +4625,110 @@ globalThis.FILME = [
     "provider": "imdb.com",
     "regions": [
       "sa"
-    ]
+    ],
+    "when": 1973
+  },
+  {
+    "id": 216,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1973–1977",
+    "place": "Guinea-Bissau",
+    "title": "Mortu Nega – Vom Tod verschmäht",
+    "by": "Flora Gomes · 1988",
+    "about": "Diminga zieht mit einem Versorgungstrupp an die Front, um ihren Mann zu finden. Nach dem Sieg über Portugal beginnt der mühsame Alltag im Frieden.",
+    "history": "Guinea-Bissau erklärte 1973 seine Unabhängigkeit, Portugal erkannte sie 1974 an. Diminga ist erfunden. Es war der erste Spielfilm des unabhängigen Landes.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Mortu_Nega_%E2%80%93_Vom_Tod_verschm%C3%A4ht",
+      "https://en.wikipedia.org/wiki/Mortu_Nega"
+    ],
+    "year": 1988,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/79/Mortu_Nega_%281988%29_Film_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Mortu_Nega_(1988)_Film_Poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1973
+  },
+  {
+    "id": 217,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "September und Oktober 1973",
+    "place": "Santiago · Chile",
+    "title": "Vermißt",
+    "also": "Missing",
+    "by": "Costa-Gavras · 1982",
+    "about": "Nach dem Putsch in Chile verschwindet ein junger US-Amerikaner. Sein konservativer Vater sucht ihn und verliert das Vertrauen in die eigene Botschaft.",
+    "history": "Charles Horman wurde nach dem Putsch vom 11. September 1973 getötet. Wie viel US-Stellen wussten, war lange umstritten. Der Film nennt das Land nicht ausdrücklich beim Namen.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Vermi%C3%9Ft_(Film)",
+      "https://en.wikipedia.org/wiki/Missing_(1982_film)"
+    ],
+    "year": 1982,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/Missing_1982_film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Missing_1982_film.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1973
+  },
+  {
+    "id": 218,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1973–1985",
+    "place": "Uruguay",
+    "title": "La noche de 12 años",
+    "also": "A Twelve-Year Night",
+    "by": "Álvaro Brechner · 2018",
+    "about": "Drei Gefangene der Tupamaros kommen in geheime Isolationshaft. Zwölf Jahre lang dürfen sie kaum sprechen und werden von Kaserne zu Kaserne gebracht.",
+    "history": "José Mujica, Mauricio Rosencof und Eleuterio Fernández Huidobro überlebten die Haft. Mujica war von 2010 bis 2015 Präsident Uruguays.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Twelve-Year_Night"
+    ],
+    "year": 2018,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ad/A_Twelve-Year_Night.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:A_Twelve-Year_Night.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1973
+  },
+  {
+    "id": 219,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1970er-Jahre bis um 1990",
+    "place": "Äthiopien und Deutschland",
+    "title": "Teza – Morgentau",
+    "by": "Haile Gerima · 2008",
+    "about": "Anberber hat in Deutschland studiert und kehrt voller Hoffnung nach Äthiopien zurück. Dort trifft er auf Angst, Verdächtigungen und Krieg.",
+    "history": "Die Militärregierung des Derg herrschte ab 1974 und verfolgte Gegner im „Roten Terror“. Anberber ist erfunden. Der Film springt zwischen den Jahrzehnten.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Morgentau_(2008)",
+      "https://en.wikipedia.org/wiki/Teza_(film)"
+    ],
+    "year": 2008,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Teza_%28film%29_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Teza_(film)_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af",
+      "eu"
+    ],
+    "when": 1974
   },
   {
     "id": 140,
@@ -2901,7 +4753,186 @@ globalThis.FILME = [
     "regions": [
       "se"
     ],
-    "also": "First They Killed My Father"
+    "also": "First They Killed My Father",
+    "when": 1975
+  },
+  {
+    "id": 220,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1973–1979",
+    "place": "Phnom Penh · Kambodscha",
+    "title": "The Killing Fields – Schreiendes Land",
+    "by": "Roland Joffé · 1984",
+    "about": "Als die Roten Khmer Phnom Penh einnehmen, wird der US-Reporter Schanberg ausgeflogen. Sein kambodschanischer Kollege Dith Pran bleibt zurück und muss überleben.",
+    "history": "Beide Journalisten sind reale Personen. Dith Pran wird von Haing S. Ngor gespielt, der selbst die Lager der Roten Khmer überlebt hatte.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/The_Killing_Fields_%E2%80%93_Schreiendes_Land",
+      "https://en.wikipedia.org/wiki/The_Killing_Fields_(film)"
+    ],
+    "year": 1984,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/The_Killing_Fields_film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Killing_Fields_film.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1975
+  },
+  {
+    "id": 221,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1975–1979",
+    "place": "Kambodscha",
+    "title": "Funan",
+    "by": "Denis Do · 2018",
+    "about": "Die Roten Khmer treiben die Menschen aus der Stadt. Chou wird von ihrem kleinen Sohn getrennt und klammert sich im Arbeitslager an die Hoffnung, ihn wiederzufinden.",
+    "history": "Denis Do verarbeitet in dem Animationsfilm Erinnerungen seiner Mutter. Unter den Roten Khmer starben nach Schätzungen 1,5 bis 2 Millionen Menschen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Funan_(film)"
+    ],
+    "year": 2018,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9c/Funan_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Funan_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1975
+  },
+  {
+    "id": 222,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "Oktober bis Dezember 1975",
+    "place": "Osttimor",
+    "title": "Balibo",
+    "by": "Robert Connolly · 2009",
+    "about": "Fünf Fernsehjournalisten verschwinden in einem Grenzort. Der Reporter Roger East sucht nach ihnen, begleitet vom jungen José Ramos-Horta.",
+    "history": "Die Journalisten starben im Oktober 1975 in Balibo. Eine australische Untersuchung sprach 2007 von gezielter Tötung durch indonesische Truppen. Indonesien verbot den Film.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Balibo_(Film)",
+      "https://en.wikipedia.org/wiki/Balibo_(film)",
+      "https://www.asienhaus.de/archiv/asienhaus/publikationen/Filmreihe__Suedostasien_auf_der_Leinwand__Ein_Rueckblick.pdf"
+    ],
+    "year": 2009,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a8/Balibo_%282009_film%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Balibo_(2009_film).jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1975
+  },
+  {
+    "id": 223,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1975 bis nach 1999",
+    "place": "Osttimor",
+    "title": "Beatriz’s War",
+    "also": "A Guerra da Beatriz",
+    "by": "Luigi Acquisto und Bety Reis · 2013",
+    "about": "Beatriz verliert bei einem Massaker ihren Mann. Nach vielen Jahren kehrt einer zurück, der sich für ihn ausgibt. Sie will ihm glauben und zweifelt.",
+    "history": "Es ist der erste Spielfilm aus Osttimor. Die Handlung überträgt die Geschichte von Martin Guerre auf die indonesische Besatzung, die 1999 endete.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/A_Guerra_da_Beatriz",
+      "https://en.wikipedia.org/wiki/Beatriz%27s_War",
+      "https://www.thejakartapost.com/news/2014/12/21/beatriz-s-war-timor-leste-s-first-feature-film.html"
+    ],
+    "year": 2013,
+    "poster": "https://metadata-static.plex.tv/9/gracenote/9db2b26cb07ee487be9b5d3f2a1fc9c6.jpg",
+    "credit": "https://watch.plex.tv/movie/beatrizs-war",
+    "provider": "Plex",
+    "regions": [
+      "se"
+    ],
+    "when": 1975
+  },
+  {
+    "id": 224,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1970er-Jahre und danach",
+    "place": "Rhodesien · heutiges Simbabwe",
+    "title": "Flame",
+    "by": "Ingrid Sinclair · 1996",
+    "about": "Die Freundinnen Florence und Nyasha schließen sich in Mosambik dem Befreiungskampf an. Dort heißen sie Flame und Liberty. Der Feind ist nicht die einzige Gefahr.",
+    "history": "Die Hauptfiguren beruhen auf Berichten von Kämpferinnen. Weil der Film sexuelle Gewalt in den eigenen Reihen zeigt, protestierten Veteranen gegen ihn.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flame_(1996_film)",
+      "https://trigon-film.org/de/filme/flame"
+    ],
+    "year": 1996,
+    "poster": "https://trigon-film.s3.amazonaws.com/production/media/films/flame/flyer_large.jpeg",
+    "credit": "https://trigon-film.org/de/filme/flame",
+    "provider": "trigon-film.org",
+    "regions": [
+      "af"
+    ],
+    "when": 1976
+  },
+  {
+    "id": 225,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1976",
+    "place": "Soweto · Südafrika",
+    "title": "Sarafina!",
+    "by": "Darrell James Roodt · 1992",
+    "about": "Sarafina träumt davon, ein Star zu sein. Ihre Lehrerin macht der Klasse Mut. Dann gehen die Schüler von Soweto gegen das Apartheidregime auf die Straße.",
+    "history": "Der Aufstand von Soweto begann am 16. Juni 1976 mit Protesten gegen Unterricht auf Afrikaans. Sarafina ist erfunden. Der Film beruht auf einem Musical von Mbongeni Ngema.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Sarafina!",
+      "https://en.wikipedia.org/wiki/Sarafina!_(film)"
+    ],
+    "year": 1992,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d2/Sarafina_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Sarafina_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1976
+  },
+  {
+    "id": 226,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Winter 1976",
+    "place": "Chile",
+    "title": "1976",
+    "also": "Chile ’76",
+    "by": "Manuela Martelli · 2022",
+    "about": "Carmen renoviert ihr Ferienhaus am Meer. Ein Priester bittet sie, heimlich einen verletzten jungen Mann zu pflegen. Bald fühlt sie sich beobachtet.",
+    "history": "Pinochets Geheimpolizei ließ in diesen Jahren viele Oppositionelle verschwinden. Carmen ist erfunden. Der Terror zeigt sich vor allem am Rand ihres bürgerlichen Lebens.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1976_(Film)",
+      "https://en.wikipedia.org/wiki/1976_(film)"
+    ],
+    "year": 2022,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/1976_%28film%29_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:1976_(film)_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1976
   },
   {
     "id": 82,
@@ -2924,7 +4955,34 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1977
+  },
+  {
+    "id": 227,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1975–1977",
+    "place": "Südafrika",
+    "title": "Schrei nach Freiheit",
+    "also": "Cry Freedom",
+    "by": "Richard Attenborough · 1987",
+    "about": "Der weiße Journalist Donald Woods lernt den Aktivisten Steve Biko kennen. Nach Bikos Tod in Haft will er die Wahrheit außer Landes bringen.",
+    "history": "Steve Biko starb am 12. September 1977 an den Folgen von Misshandlungen durch die Polizei. Der Film erzählt in der zweiten Hälfte vor allem von der Flucht der Familie Woods.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schrei_nach_Freiheit",
+      "https://en.wikipedia.org/wiki/Cry_Freedom"
+    ],
+    "year": 1987,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Cry_Freedom.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Cry_Freedom.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1977
   },
   {
     "id": 141,
@@ -2949,7 +5007,8 @@ globalThis.FILME = [
     "regions": [
       "wa",
       "eu"
-    ]
+    ],
+    "when": 1978
   },
   {
     "id": 83,
@@ -2973,7 +5032,34 @@ globalThis.FILME = [
     "regions": [
       "wa",
       "us"
-    ]
+    ],
+    "when": 1979
+  },
+  {
+    "id": 228,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "um 1980",
+    "place": "Nordvietnam",
+    "title": "When the Tenth Month Comes",
+    "also": "Bao giờ cho đến tháng Mười",
+    "by": "Đặng Nhật Minh · 1984",
+    "about": "Duyên erfährt, dass ihr Mann im Krieg gefallen ist. Um den kranken Schwiegervater zu schonen, lässt sie einen Lehrer Briefe im Namen des Toten schreiben.",
+    "history": "Die Geschichte ist erfunden. Viele halten sie für einen Film über den Vietnamkrieg. Gemeint ist nach mehreren Quellen der spätere Grenzkrieg mit den Roten Khmer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/When_the_Tenth_Month_Comes",
+      "https://www.bfi.org.uk/sight-and-sound/features/cine-wanderer-traumas-war"
+    ],
+    "year": 1984,
+    "poster": "https://upload.wikimedia.org/wikipedia/vi/c/c6/Bao_gi%E1%BB%9D_cho_%C4%91%E1%BA%BFn_th%C3%A1ng_M%C6%B0%E1%BB%9Di.jpg",
+    "credit": "https://vi.wikipedia.org/wiki/Bao_gi%E1%BB%9D_cho_%C4%91%E1%BA%BFn_th%C3%A1ng_M%C6%B0%E1%BB%9Di",
+    "provider": "Wikipedia",
+    "regions": [
+      "se"
+    ],
+    "when": 1979
   },
   {
     "id": 142,
@@ -2998,7 +5084,34 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Taeksi Unjeonsa"
+    "also": "Taeksi Unjeonsa",
+    "when": 1980
+  },
+  {
+    "id": 229,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1983",
+    "place": "Buenos Aires · Argentinien",
+    "title": "Die offizielle Geschichte",
+    "also": "La historia oficial",
+    "by": "Luis Puenzo · 1985",
+    "about": "Eine Geschichtslehrerin beginnt zu ahnen, woher ihre Adoptivtochter stammt. Ihr Mann hat gute Verbindungen zum Militär und will keine Fragen hören.",
+    "history": "Die Diktatur raubte Hunderten Verschwundenen ihre Kinder. Die Großmütter der Plaza de Mayo suchen sie bis heute. Die Familie im Film ist erfunden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Die_offizielle_Geschichte",
+      "https://en.wikipedia.org/wiki/The_Official_Story"
+    ],
+    "year": 1985,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/La_Historia_Oficial.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:La_Historia_Oficial.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 1983
   },
   {
     "id": 84,
@@ -3022,7 +5135,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1984
   },
   {
     "id": 85,
@@ -3046,7 +5160,8 @@ globalThis.FILME = [
     "provider": "cartelera.elpais.com",
     "regions": [
       "sa"
-    ]
+    ],
+    "when": 1985
   },
   {
     "id": 86,
@@ -3070,7 +5185,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1986
+  },
+  {
+    "id": 230,
+    "chapter": 6,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "Januar bis Juni 1987",
+    "place": "Seoul · Südkorea",
+    "title": "1987: When the Day Comes",
+    "by": "Jang Joon-hwan · 2017",
+    "about": "Ein Student stirbt im Polizeiverhör. Die Behörden wollen die Leiche verschwinden lassen. Ein Staatsanwalt, Journalisten und ein Gefängniswärter bringen die Wahrheit ans Licht.",
+    "history": "Der Tod von Park Jong-chul löste den Juniaufstand aus, der freie Präsidentschaftswahlen erzwang. Viele Figuren sind real, die Studentin Yeon-hee ist erfunden.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/1987_(Film)",
+      "https://en.wikipedia.org/wiki/1987:_When_the_Day_Comes"
+    ],
+    "year": 2017,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/1987_When_the_Day_Comes.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:1987_When_the_Day_Comes.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "oa"
+    ],
+    "when": 1987
   },
   {
     "id": 143,
@@ -3094,7 +5235,8 @@ globalThis.FILME = [
     "provider": "cineplex.de",
     "regions": [
       "sa"
-    ]
+    ],
+    "when": 1988
   },
   {
     "id": 144,
@@ -3118,7 +5260,8 @@ globalThis.FILME = [
     "provider": "kinolorber.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1988
   },
   {
     "id": 87,
@@ -3141,7 +5284,8 @@ globalThis.FILME = [
     "provider": "videobuster.de",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1989
   },
   {
     "id": 88,
@@ -3164,7 +5308,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1989
   },
   {
     "id": 89,
@@ -3188,7 +5333,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1994
   },
   {
     "id": 145,
@@ -3212,7 +5358,8 @@ globalThis.FILME = [
     "provider": "primevideo.com",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 1994
   },
   {
     "id": 90,
@@ -3236,7 +5383,33 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 1995
+  },
+  {
+    "id": 231,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "1994–1995",
+    "place": "Südafrika",
+    "title": "Invictus – Unbezwungen",
+    "by": "Clint Eastwood · 2009",
+    "about": "Nelson Mandela ist Präsident eines gespaltenen Landes. Er setzt auf die Rugby-Weltmeisterschaft und auf eine Mannschaft, die viele Schwarze als Symbol der Apartheid sehen.",
+    "history": "Südafrika gewann die Weltmeisterschaft 1995 im eigenen Land. Vorlage ist ein Buch von John Carlin. Wie weit die Versöhnung reichte, lässt der Film weitgehend offen.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Invictus_%E2%80%93_Unbezwungen",
+      "https://en.wikipedia.org/wiki/Invictus_(film)"
+    ],
+    "year": 2009,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Invictus-poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Invictus-poster.png",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1995
   },
   {
     "id": 146,
@@ -3260,7 +5433,58 @@ globalThis.FILME = [
     "provider": "filmmovement.com",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 1997
+  },
+  {
+    "id": 232,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "unter den Taliban · vor 2001",
+    "place": "Kabul · Afghanistan",
+    "title": "Osama",
+    "by": "Siddiq Barmak · 2003",
+    "about": "Frauen dürfen nicht arbeiten. Eine Familie ohne Männer schneidet deshalb der Tochter die Haare und schickt sie als Jungen namens Osama hinaus.",
+    "history": "Die Geschichte ist erfunden und greift Erlebnisse aus der ersten Taliban-Herrschaft auf. Gedreht wurde mit Laien in Kabul, kurz nach deren Sturz.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Osama_(Film)",
+      "https://en.wikipedia.org/wiki/Osama_(film)"
+    ],
+    "year": 2003,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/da/Osama_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Osama_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "su"
+    ],
+    "when": 1998
+  },
+  {
+    "id": 233,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "1999",
+    "place": "Sierra Leone",
+    "title": "Blood Diamond",
+    "by": "Edward Zwick · 2006",
+    "about": "Der Fischer Solomon Vandy findet als Zwangsarbeiter einen seltenen Diamanten. Ein Schmuggler will den Stein, Solomon will seinen verschleppten Sohn zurück.",
+    "history": "Bürgerkrieg, Kindersoldaten und der Handel mit Konfliktdiamanten sind real. Die Hauptfiguren sind erfunden. Seit 2003 soll das Kimberley-Abkommen den Handel eindämmen.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Blood_Diamond",
+      "https://en.wikipedia.org/wiki/Blood_Diamond"
+    ],
+    "year": 2006,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Blooddiamondposter.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Blooddiamondposter.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 1999
   },
   {
     "id": 147,
@@ -3285,7 +5509,8 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "Even the Rain"
+    "also": "Even the Rain",
+    "when": 2000
   },
   {
     "id": 91,
@@ -3308,7 +5533,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 2001
   },
   {
     "id": 148,
@@ -3333,7 +5559,8 @@ globalThis.FILME = [
     "regions": [
       "af"
     ],
-    "also": "The Boy Who Harnessed the Wind"
+    "also": "The Boy Who Harnessed the Wind",
+    "when": 2001
   },
   {
     "id": 92,
@@ -3356,7 +5583,32 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 2003
+  },
+  {
+    "id": 234,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "2003–2004 mit Rückblenden",
+    "place": "Kenia",
+    "title": "The First Grader",
+    "by": "Justin Chadwick · 2010",
+    "about": "Kenia führt die kostenlose Grundschule ein. Der 84-jährige Kimani Maruge setzt sich zwischen die Kinder und will endlich lesen lernen.",
+    "history": "Kimani Maruge gab es wirklich. Die Rückblenden führen in die 1950er-Jahre, als die Briten den Mau-Mau-Aufstand mit Lagern und Folter niederschlugen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_First_Grader"
+    ],
+    "year": 2010,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/de/The_First_Graderfilm.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_First_Graderfilm.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 2003
   },
   {
     "id": 93,
@@ -3379,7 +5631,34 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 2005
+  },
+  {
+    "id": 235,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "2000er-Jahre",
+    "place": "Lima · Peru",
+    "title": "Eine Perle Ewigkeit",
+    "also": "La teta asustada",
+    "by": "Claudia Llosa · 2009",
+    "about": "Faustas Mutter wurde im Bürgerkrieg vergewaltigt. Die Angst hat sich auf die Tochter übertragen. Um ihre Mutter zu beerdigen, muss Fausta sich hinauswagen.",
+    "history": "Der Konflikt zwischen Staat und Leuchtendem Pfad kostete ab 1980 nach amtlicher Schätzung rund 69.000 Menschen das Leben. Fausta ist erfunden. Der Film gewann 2009 den Goldenen Bären.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Eine_Perle_Ewigkeit",
+      "https://en.wikipedia.org/wiki/The_Milk_of_Sorrow"
+    ],
+    "year": 2009,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/82/The_Milk_Of_Sorrow.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Milk_Of_Sorrow.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "sa"
+    ],
+    "when": 2008
   },
   {
     "id": 149,
@@ -3403,7 +5682,33 @@ globalThis.FILME = [
     "provider": "trigon-film.org",
     "regions": [
       "af"
-    ]
+    ],
+    "when": 2012
+  },
+  {
+    "id": 236,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "r",
+    "period": "2000er-Jahre bis 2012",
+    "place": "Mogadischu, Peking und Mittelmeer",
+    "title": "Samia",
+    "by": "Yasemin Şamdereli mit Deka Mohamed Osman · 2024",
+    "about": "Samia rennt durch die Straßen von Mogadischu und trainiert heimlich weiter. Sie schafft es zu den Olympischen Spielen in Peking. Für London 2012 wagt sie die Flucht.",
+    "history": "Samia Yusuf Omar lief 2008 in Peking für Somalia. Sie ertrank 2012 mit 21 Jahren im Mittelmeer. Der Film beruht auf einem Roman von Giuseppe Catozzella.",
+    "sources": [
+      "https://www.filmportal.de/en/node/1740687",
+      "https://en.wikipedia.org/wiki/Samia_Yusuf_Omar"
+    ],
+    "year": 2024,
+    "poster": "https://de.web.img2.acsta.net/img/85/70/8570fab27e1320195a8b20e63aa7a0f1.jpg",
+    "credit": "https://www.filmstarts.de/kritiken/278597.html",
+    "provider": "Filmstarts",
+    "regions": [
+      "af"
+    ],
+    "when": 2012
   },
   {
     "id": 94,
@@ -3427,7 +5732,8 @@ globalThis.FILME = [
     "regions": [
       "us",
       "oa"
-    ]
+    ],
+    "when": 2013
   },
   {
     "id": 95,
@@ -3452,7 +5758,8 @@ globalThis.FILME = [
       "eu",
       "wa",
       "sa"
-    ]
+    ],
+    "when": 2015
   },
   {
     "id": 96,
@@ -3475,7 +5782,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "se"
-    ]
+    ],
+    "when": 2018
   },
   {
     "id": 97,
@@ -3498,7 +5806,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 2020
   },
   {
     "id": 98,
@@ -3522,7 +5831,8 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "su"
-    ]
+    ],
+    "when": 2021
   },
   {
     "id": 99,
@@ -3547,7 +5857,34 @@ globalThis.FILME = [
     "provider": "MoviePosterDB",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 2022
+  },
+  {
+    "id": 237,
+    "chapter": 7,
+    "short": false,
+    "format": "f",
+    "lens": "z",
+    "period": "Gegenwart · um 2020",
+    "place": "Senegal, Sahara, Libyen und Mittelmeer",
+    "title": "Ich Capitano",
+    "also": "Io capitano",
+    "by": "Matteo Garrone · 2023",
+    "about": "Die Cousins Seydou und Moussa brechen heimlich aus Dakar nach Europa auf. Wüste, Folterlager und Schlepper warten. Am Ende soll Seydou selbst ein Boot steuern.",
+    "history": "Garrone stützt sich auf Berichte von Menschen, die diesen Weg hinter sich haben. Die beiden Cousins sind erfunden. Der Film endet, bevor Europa sie aufnimmt oder abweist.",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Ich_Capitano",
+      "https://en.wikipedia.org/wiki/Io_capitano"
+    ],
+    "year": 2023,
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/61/Io_capitano_2023_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Io_capitano_2023_film_poster.jpg",
+    "provider": "Wikipedia",
+    "regions": [
+      "af"
+    ],
+    "when": 2022
   },
   {
     "id": 150,
@@ -3572,7 +5909,8 @@ globalThis.FILME = [
     "provider": "cowboysindians.com",
     "regions": [
       "us"
-    ]
+    ],
+    "when": 2023
   },
   {
     "id": 100,
@@ -3596,6 +5934,7 @@ globalThis.FILME = [
     "provider": "filmtv.it",
     "regions": [
       "eu"
-    ]
+    ],
+    "when": 2024
   }
 ];

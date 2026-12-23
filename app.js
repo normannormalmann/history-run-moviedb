@@ -10,7 +10,6 @@ const CHAPTERS = [
 ];
 const REGIONS = {
   "us": "USA",
-  "ca": "Kanada",
   "ka": "Mexiko, Mittelamerika & Karibik",
   "sa": "Südamerika",
   "af": "Afrika",
@@ -40,10 +39,39 @@ const PAIRS = [
   [83,141,"Teheran von innen und außen","US-Diplomaten versuchen, den Iran zu verlassen. Marjane wächst dort während der Revolution auf. Achte darauf, wer in den Straßen Teherans jeweils ein Gesicht und eine Stimme bekommt."],
   [89,145,"Ruanda und die Erinnerung","Der erste Film folgt einem Hotelmanager in Kigali. Der zweite kehrt Jahre nach dem Völkermord zu einer Familie zurück, in der Täter und Überlebende miteinander verwandt sind."],
   [137,146,"Zu Hause bei anderen","Cleo in Mexiko-Stadt und Teresa in Singapur kümmern sich um die Kinder ihrer Arbeitgeber. Wie viel Raum bleibt ihnen für das eigene Leben, wenn ihr Arbeitsplatz zugleich ihr Zuhause ist?"],
-  [123,150,"Ein Jahrhundert in Oklahoma","Lily Gladstone spielt eine Frau der Osage und ein Jahrhundert später eine Tante im Gebiet der Seneca-Cayuga. Achte darauf, wessen Suche nach der Wahrheit die Handlung vorantreibt."]
+  [123,150,"Ein Jahrhundert in Oklahoma","Lily Gladstone spielt eine Frau der Osage und ein Jahrhundert später eine Tante im Gebiet der Seneca-Cayuga. Achte darauf, wessen Suche nach der Wahrheit die Handlung vorantreibt."],
+  [178,56,"Der Völkermord in Deutsch-Südwestafrika","Einmal begleitet uns ein zweifelnder Militärveterinär, einmal ein Forscher, der sich schuldig macht. Beide Filme blicken durch deutsche Augen. Wie viel erfährst du über die Herero und Nama selbst?"],
+  [236,237,"Der Weg über das Mittelmeer","Samia will zu den Olympischen Spielen, Seydou will Musik machen. Beide durchqueren die Sahara und Libyen. Was wissen wir sonst über die Menschen, die in den Nachrichten nur als Zahl vorkommen?"],
+  [188,202,"Algerien vor und im Krieg","Der erste Film zeigt, warum Menschen zu den Waffen greifen. Der zweite setzt genau dort ein, wo er aufhört, und stellt die Methoden beider Seiten nebeneinander."],
+  [206,207,"Jakarta 1965","Ein ausländischer Reporter erlebt den Umsturz als Abenteuer. Ein indonesischer Student muss danach in diesem Land leben. Was sieht der eine, das dem anderen entgeht?"],
+  [220,221,"Unter den Roten Khmer","Ein Reporter sucht seinen Kollegen, eine Mutter ihren Sohn. Vergleiche, wie der Spielfilm und der Animationsfilm mit der Gewalt umgehen."],
+  [222,223,"Osttimor unter Besatzung","Erst suchen australische Journalisten nach der Wahrheit. Dann erzählt Osttimor in seinem ersten Spielfilm selbst von Verlust und Rückkehr."],
+  [225,231,"Von Soweto zum Regenbogen","1976 schießt die Polizei auf Schulkinder. Knapp zwanzig Jahre später jubelt das ganze Land einer Mannschaft zu. Was ist dazwischen gelöst worden und was nicht?"],
+  [217,226,"Chile von außen und innen","Ein Vater aus den USA sucht seinen Sohn. Drei Jahre später riskiert eine Chilenin ihr bequemes Leben. Wer kann wegsehen und wie lange?"]
 ];
 // Feste IDs, damit neu eingefügte Titel aus demselben Zeitraum ergänzt werden können.
-const NAP = [40,41,42,43,44,45,46,47,48,49,50,111,112,113];
+const NAP = [166,40,41,42,43,44,45,46,47,48,49,50,111,112,113];
+// Stützpunkte des Zeitstrahls: [Jahr, Position in Prozent]. Dicht besetzte Zeiten bekommen mehr Platz.
+const SCALE = [[-18000,0],[-3300,2],[-1300,4],[-480,7],[0,10],[415,13],[645,15],[1000,19],[1500,27],[1600,32],[1700,36],[1795,42],[1850,49],[1900,57],[1914,61],[1930,65],[1939,69],[1946,75],[1960,80],[1970,85],[1980,90],[1992,93],[2026,100]];
+const AXIS = [[-3000,'3000 v. Chr.'],[0,'Chr. Geburt'],[1000,'1000'],[1500,'1500'],[1600,'1600'],[1700,'1700'],[1800,'1800'],[1850,'1850'],[1900,'1900'],[1930,'1930'],[1946,'1946'],[1970,'1970'],[1990,'1990'],[2026,'heute']];
+function timePos(year) {
+  if(year<=SCALE[0][0]) return 0;
+  const i=SCALE.findIndex(([y])=>year<=y);
+  if(i<0) return 100;
+  const [y0,p0]=SCALE[i-1],[y1,p1]=SCALE[i];
+  return p0+(p1-p0)*(year-y0)/(y1-y0);
+}
+function yearLabel(f) {
+  if(/undatiert/.test(f.period)) return 'undatiert';
+  if(/^Gegenwart/.test(f.period)) return 'heute';
+  if(f.when<=-10000) return 'vor 20.000 J.';
+  const decade=f.period.match(/^(\d{3}0)er/);
+  if(decade && Math.floor(f.when/10)*10===+decade[1]) return decade[1]+'er';
+  const century=f.period.match(/^(etwa )?(\d+\. Jh\.( v\. Chr\.)?)/);
+  if(century) return century[2];
+  const about=/^(um|etwa|Mitte|Ende|spätes|frühes|frühe|vor|unter|\d+\. und)/.test(f.period)?'um ':'';
+  return about+(f.when<0?-f.when+' v. Chr.':f.when<100?f.when+' n. Chr.':about?Math.round(f.when/5)*5:f.when);
+}
 const LENSES = {r:'Reale Ereignisse',z:'Freie Handlung',m:'Stark stilisiert'};
 const fmt = f => f.format === 'f' ? 'Spielfilm' : 'Serie / Mehrteiler';
 const pad = n => String(n).padStart(2,'0');
@@ -53,7 +81,7 @@ function selectCatalog(list, options, seen, saved) {
   const words = normalize(options.search).split(' ').filter(Boolean);
   return list.filter(f =>
     (!options.chapter || f.chapter===options.chapter) &&
-    (options.route==='all' || (options.route==='world' && f.id>100 && f.id<=150) || (options.route==='short' && f.short) || (options.route==='nap' && NAP.includes(f.id))) &&
+    (options.route==='all' || (options.route==='world' && f.id>100) || (options.route==='short' && f.short) || (options.route==='nap' && NAP.includes(f.id))) &&
     regionMatch(f,options.region) &&
     (!options.type || options.type===f.format) && (!options.lens || options.lens===f.lens) &&
     (!options.unseen || !seen.has(f.id)) &&
@@ -68,11 +96,11 @@ function parseProgress(list,raw) {
   return {seen:take(raw.seen), saved:take(raw.saved)};
 }
 if (typeof module !== 'undefined' && module.exports)
-  module.exports = {PAIRS,REGIONS,CHAPTERS,LENSES,keywords,selectCatalog,parseProgress};
+  module.exports = {timePos,yearLabel,PAIRS,REGIONS,CHAPTERS,LENSES,keywords,selectCatalog,parseProgress};
 if (typeof document !== 'undefined') init();
 
 function init(){
-  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,keywords:keywords(f)})), $=id=>document.getElementById(id);
+  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),keywords:keywords(f)})), $=id=>document.getElementById(id);
   const storeKey='filmzeitreise.1', legacy='zeitreise-spielfilme-100-v1';
   const base={chapter:0,route:'all',region:'',shelf:'',type:'',lens:'',search:'',unseen:false};
   let state={...base},seen=new Set(),saved=new Set(),view='grid',images='all',ok=true;
@@ -127,6 +155,7 @@ function init(){
   document.addEventListener('load',e=>{if(e.target.matches?.('.poster img'))ready(e.target)},true);
   function card(f){
     return `<article id="f${f.id}" class="card" data-id="${f.id}">
+      <span class="stamp" aria-hidden="true">${yearLabel(f)}</span>
       <button class="tile" data-action="detail" aria-label="${esc(f.title)} öffnen">${art(f)}
       <span class="caption"><span class="year">${esc(f.period)}</span><span class="cardTitle" role="heading" aria-level="3">${esc(f.title)}</span>
       <span class="small">${f.format==='f'?'Film':'Serie'} · ${f.year} · ${esc(f.place)}</span>
@@ -162,10 +191,74 @@ function init(){
     }).join('');
     $('results').querySelectorAll('img').forEach(img=>{if(img.complete)ready(img)});
     if(view==='grid')alignButtons();
+    drawTimeline();
   }
+  // Zeitstrahl: ein Strich je Titel, goldener Zeiger für die aktuelle Stelle im Katalog.
+  const ticks=(on,extra='')=>list.map(f=>'<i'+(on(f)?' class="on"':'')+' style="left:'+f.x.toFixed(2)+'%"></i>').join('')+extra;
+  let cards=[],here=null,frame=0;
+  function drawTimeline(){
+    cards=[...$('results').querySelectorAll('.card')];
+    $('timeline').hidden=!cards.length;
+    const shown=new Set(visible);
+    $('tlTicks').innerHTML=ticks(f=>shown.has(f));
+    here=null;locate();
+  }
+  function locate(){
+    frame=0;
+    if(!cards.length)return;
+    // Erste Karte, die unter dem Zeitstrahl noch zu mindestens einem Teil sichtbar ist.
+    const edge=$('timeline').getBoundingClientRect().bottom+60;
+    let lo=0,hi=cards.length-1;
+    while(lo<hi){const mid=(lo+hi)>>1;if(cards[mid].getBoundingClientRect().bottom>edge)hi=mid;else lo=mid+1}
+    let last=lo;
+    while(last<cards.length-1 && cards[last+1].getBoundingClientRect().top<innerHeight-120)last++;
+    mark(visible[lo],visible[last]);
+  }
+  function mark(f,to){
+    if(here===f.id+'-'+to.id)return;
+    here=f.id+'-'+to.id;
+    $('tlYear').textContent=yearLabel(f);
+    $('tlEra').textContent=CHAPTERS[f.chapter-1][0];
+    $('tlPointer').style.left=f.x+'%';
+    $('tlRange').style.left=f.x+'%';$('tlRange').style.width=Math.max(0,to.x-f.x)+'%';
+    const track=$('tlTrack');
+    track.setAttribute('aria-valuenow',visible.indexOf(f)+1);
+    track.setAttribute('aria-valuemax',visible.length);
+    track.setAttribute('aria-valuetext',yearLabel(f)+', '+f.title);
+  }
+  function jump(f,smooth){
+    $('f'+f.id).scrollIntoView({block:'start',behavior:smooth?'smooth':'instant'});
+  }
+  const nearest=x=>visible.reduce((a,b)=>Math.abs(b.x-x)<Math.abs(a.x-x)?b:a);
+  const pointed=e=>{const r=$('tlTicks').getBoundingClientRect();return nearest(100*(e.clientX-r.left)/r.width)};
+  $('tlAxis').innerHTML=AXIS.map(([y,label])=>'<span style="left:'+timePos(y).toFixed(2)+'%">'+label+'</span>').join('');
+  $('tlTrack').onpointerdown=e=>{
+    if(e.button||!visible.length)return;
+    e.preventDefault();$('tlTrack').focus({preventScroll:true});$('tlTrack').setPointerCapture(e.pointerId);jump(pointed(e));
+  };
+  $('tlTrack').onpointermove=e=>{
+    if(!visible.length)return;
+    const f=pointed(e),tip=$('tlTip');
+    tip.innerHTML='<b>'+yearLabel(f)+'</b> '+esc(f.title);tip.hidden=false;
+    tip.style.left=Math.min(88,Math.max(12,f.x))+'%';
+    if($('tlTrack').hasPointerCapture(e.pointerId))jump(f);
+  };
+  $('tlTrack').onpointerleave=$('tlTrack').onpointerup=$('tlTrack').onpointercancel=()=>$('tlTip').hidden=true;
+  $('tlTrack').onkeydown=e=>{
+    const step={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:10,PageDown:-10}[e.key];
+    const at=+$('tlTrack').getAttribute('aria-valuenow')-1;
+    let to=e.key==='Home'?0:e.key==='End'?visible.length-1:step?at+step:null;
+    if(to===null)return;
+    e.preventDefault();to=Math.min(visible.length-1,Math.max(0,to));
+    // Karten einer Reihe stehen auf gleicher Höhe. Deshalb bis zur nächsten Reihe weitergehen.
+    if(step)while(to>0&&to<visible.length-1&&Math.abs(cards[to].getBoundingClientRect().top-cards[at].getBoundingClientRect().top)<2)to+=Math.sign(step);
+    jump(visible[to]);
+  };
+  addEventListener('scroll',()=>{frame||=requestAnimationFrame(locate)},{passive:true});
+  addEventListener('resize',()=>{frame||=requestAnimationFrame(locate)});
   function alignButtons(){
     if(view!=='grid')return;
-    document.querySelectorAll('.card .watch').forEach(x=>x.style.top=(x.parentNode.querySelector('.poster').offsetHeight-43)+'px');
+    document.querySelectorAll('.card .watch').forEach(x=>x.style.top=(x.parentNode.querySelector('.tile').offsetTop+x.parentNode.querySelector('.poster').offsetHeight-43)+'px');
   }
   window.addEventListener('resize',alignButtons);
   function reset(overrides={},jump=false){
@@ -228,6 +321,7 @@ function init(){
     open(`<div class="detail">
       <div class="detailArt">${art(f,true)}<div class="credit">${link(f.credit,'Bild · '+f.provider)}<br>© Plakat oder Cover beim jeweiligen Rechteinhaber.</div></div>
       <div class="detailText"><div class="eyebrow">${pad(f.pos)} · ${esc(f.period)}</div>
+      <div class="mini" aria-hidden="true"><div class="ticks">${ticks(x=>x.chapter===f.chapter,'<b style="left:'+f.x+'%"></b>')}</div><span>vor 20.000 J.</span><span>${CHAPTERS[f.chapter-1][0]}</span><span>heute</span></div>
       <h2 id="modalHeading">${esc(f.title)}</h2>
       <div class="small">${f.also?'<i>'+esc(f.also)+'</i><br>':''}${esc(f.place)} · ${fmt(f)}${f.short?' · Kurzroute':''}<br>${esc(f.by)}</div>
       <p>${esc(f.about)}</p>
@@ -278,7 +372,7 @@ function init(){
   const sheet=(title,html)=>open('<div class="sheet"><h2 id="modalHeading">'+title+'</h2>'+html+'</div>');
   function showPairs(current=0){
     active=null;
-    sheet('Doppelabende',`<p>16 Perspektivwechsel für deine Filmzeitreise. Öffne einen der beiden Titel. Am Ende seiner Einordnung kannst du direkt zum anderen wechseln.</p>
+    sheet('Doppelabende',`<p>${PAIRS.length} Perspektivwechsel für deine Filmzeitreise. Öffne einen der beiden Titel. Am Ende seiner Einordnung kannst du direkt zum anderen wechseln.</p>
       <div class="pairs">${PAIRS.map(([a,b,theme,question],i)=>`
         <section class="pair">
           <div class="eyebrow">Doppelabend ${pad(i+1)}</div><h3>${esc(theme)}</h3>
@@ -302,9 +396,10 @@ function init(){
   $('pairMenu').onclick=()=>showPairs();
   $('info').onclick=()=>sheet('Über die Auswahl',`
     <p>Die Route folgt dem historischen Schwerpunkt der Handlung. Lange Biografien und Rückblenden überschneiden sich. Unter dem Titel steht das Erscheinungsjahr der Produktion.</p>
-    <p>Die <b>Weltreise</b> zeigt die 50 neu hinzugekommenen Titel. Der Regionenfilter gilt für die gesamte Auswahl und orientiert sich an Handlungsorten und erzählten Perspektiven. Ein Titel kann zu mehreren Regionen gehören. Entstehungsland und Blickwinkel können voneinander abweichen.</p>
+    <p>Die <b>Weltreise</b> zeigt alle ${list.filter(f=>f.id>100).length} später ergänzten Titel. Ein Schwerpunkt liegt auf Afrika, Asien und Südamerika. Der Regionenfilter gilt für die gesamte Auswahl und orientiert sich an Handlungsorten und erzählten Perspektiven. Ein Titel kann zu mehreren Regionen gehören. Entstehungsland und Blickwinkel können voneinander abweichen.</p>
     <p>Die <b>Kurzroute</b> umfasst die 30 ursprünglichen Empfehlungen mit Stern. Die <b>Doppelabende</b> verbinden jeweils zwei Geschichten zum selben Ereignis oder zu einem gemeinsamen Thema.</p>
-    <p>Die Auswahl besteht aus Spielfilmen und gespielten Serien. Zwei Klassiker ergänzen die Produktionen ab 2000, nämlich „Der mit dem Wolf tanzt“ (1990) und „1492 – Die Eroberung des Paradieses“ (1992). Die beiden undatierten Geschichten aus Nunavut und Aotearoa haben einen ungefähren Platz im Zeitstrahl.</p>
+    <p>Die Auswahl besteht aus Spielfilmen und gespielten Serien. Die meisten Produktionen stammen aus der Zeit ab 2000. Bei Themen und Ländern, zu denen es wenig Neues gibt, sind ältere Klassiker dabei. Die beiden undatierten Geschichten aus Nunavut und Aotearoa haben einen ungefähren Platz im Zeitstrahl.</p>
+    <p>Der <b>Zeitstrahl</b> bleibt beim Scrollen oben stehen. Jeder Strich ist ein Titel. Tippe oder ziehe darauf, um in eine andere Zeit zu springen. Die Skala ist gestaucht, damit die dicht besetzten Jahrzehnte lesbar bleiben.</p>
     <h3>Wie nah an der Geschichte?</h3>
     <p><b>Reale Ereignisse</b> bilden den Kern der Geschichte. Gespräche, Motive und einzelne Figuren können erfunden sein.</p>
     <p><b>Freie Handlung</b> bedeutet, dass eine erfundene Geschichte durch eine Epoche führt. <b>Stark stilisiert</b> kennzeichnet Sagen und besonders großzügige Interpretationen.</p>
@@ -312,7 +407,7 @@ function init(){
     <p>Mit den Pfeiltasten wechselst du zwischen Titeln. Escape schließt das Fenster. Mit / springst du in die Suche.</p>`);
   $('credits').onclick=()=>sheet('Bildnachweise',`
     <p>© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.</p>
-    <p>74 kleine Vorschauen über ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. Die übrigen 76 Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen. Das Panorama wurde für dieses Projekt mit OpenAI erstellt.</p>
+    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} kleine Vorschauen über ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. Die übrigen ${list.filter(f=>f.provider!=='MoviePosterDB').length} Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen. Das Panorama wurde für dieses Projekt mit OpenAI erstellt.</p>
     <table><thead><tr><th>Titel</th><th>Bildquelle</th></tr></thead><tbody>${list.map(f=>'<tr><td>'+pad(f.pos)+' · '+esc(f.title)+'</td><td>'+link(f.credit,f.provider)+'</td></tr>').join('')}</tbody></table>`);
   $('manage').onclick=()=>{
     sheet('Fortschritt &amp; Einstellungen',`
