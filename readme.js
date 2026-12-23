@@ -17,11 +17,14 @@ const block=`${START}\n## Katalog\n\nGezeigt werden nur die Vorschauen von Movie
 const file=path.join(__dirname,'README.md');
 const text=fs.readFileSync(file,'utf8');
 const a=text.indexOf(START),b=text.indexOf(END);
-fs.writeFileSync(file,a<0?text.trimEnd()+'\n\n'+block+'\n':text.slice(0,a)+block+text.slice(b+END.length));
-
+if((a<0)!==(b<0)||b<a)throw Error('README.md: Die Markierungen KATALOG:START und KATALOG:ENDE sind unvollständig oder vertauscht. Es wurde nichts geändert.');
 const proof=path.join(__dirname,'BILDNACHWEISE.md');
 const old=fs.readFileSync(proof,'utf8').replace(/\r\n/g,'\n');
-const head=old.slice(0,old.search(/^\| 1 \|/m));
+const table=old.search(/^\| 1 \|/m);
+if(table<0)throw Error('BILDNACHWEISE.md: Die Tabellenzeile „| 1 |“ fehlt. Es wurde nichts geändert.');
+fs.writeFileSync(file,a<0?text.trimEnd()+'\n\n'+block+'\n':text.slice(0,a)+block+text.slice(b+END.length));
+
+const head=old.slice(0,table);
 const row=(f,i)=>`| ${i+1} | ${f.title.replace(/\|/g,'\\|')} | ${f.year} | [${f.provider}](${f.credit.replace(/\(/g,'%28').replace(/\)/g,'%29')}) |`;
 fs.writeFileSync(proof,head+globalThis.FILME.map(row).join('\n')+'\n');
 console.log('README.md und BILDNACHWEISE.md: '+globalThis.FILME.length+' Titel');

@@ -70,15 +70,21 @@ function yearLabel(f) {
   const century=f.period.match(/^(etwa )?(\d+\. Jh\.( v\. Chr\.)?)/);
   if(century) return century[2];
   const about=/^(um|etwa|Mitte|Ende|spätes|frühes|frühe|vor|unter|\d+\. und)/.test(f.period)?'um ':'';
-  return about+(f.when<0?-f.when+' v. Chr.':f.when<100?f.when+' n. Chr.':about?Math.round(f.when/5)*5:f.when);
+  return about+(f.when<0?-f.when+' v. Chr.':f.when<100?f.when+' n. Chr.':about&&!f.period.includes(f.when)?Math.round(f.when/5)*5:f.when);
 }
 const LENSES = {r:'Reale Ereignisse',z:'Freie Handlung',m:'Stark stilisiert'};
 const fmt = f => f.format === 'f' ? 'Spielfilm' : 'Serie / Mehrteiler';
 const pad = n => String(n).padStart(2,'0');
 const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,' ').trim();
-const keywords = f => normalize([f.title,f.also||'',f.period,f.place,f.by,f.about,f.history,...f.regions.map(r=>REGIONS[r]),regionMatch(f,'as')?'Asien':'',fmt(f),CHAPTERS[f.chapter-1][0]].join(' '));
+// Umlaute sind auch als ae, oe und ue auffindbar.
+const spelled = s => s.toLowerCase().split(/\s+/).filter(w=>/[äöü]/.test(w)).join(' ').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue');
+const searchable = s => normalize(s+' '+spelled(s));
+// Kurze Suchwörter gelten nur am Wortanfang, sonst findet „USA“ auch „zusammen“.
+const hasWord = (text,w) => w.length<4 ? (' '+text).includes(' '+w) : text.includes(w);
+const keywords = f => searchable([f.title,f.also||'',f.period,f.place,f.by,f.about,f.history,...f.regions.map(r=>REGIONS[r]),regionMatch(f,'as')?'Asien':'',fmt(f),CHAPTERS[f.chapter-1][0]].join(' '));
 function selectCatalog(list, options, seen, saved) {
   const words = normalize(options.search).split(' ').filter(Boolean);
+  if(!words.length && options.search.trim()) return [];
   return list.filter(f =>
     (!options.chapter || f.chapter===options.chapter) &&
     (options.route==='all' || (options.route==='world' && f.id>100) || (options.route==='short' && f.short) || (options.route==='nap' && NAP.includes(f.id))) &&
@@ -86,7 +92,7 @@ function selectCatalog(list, options, seen, saved) {
     (!options.type || options.type===f.format) && (!options.lens || options.lens===f.lens) &&
     (!options.unseen || !seen.has(f.id)) &&
     (!options.shelf || (options.shelf==='seen' ? seen : saved).has(f.id)) &&
-    words.every(w => f.keywords.includes(w)));
+    words.every(w => hasWord(f.keywords,w)));
 }
 function parseProgress(list,raw) {
   const ids = new Set(list.map(f=>f.id));
@@ -134,11 +140,25 @@ function init(){
   const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
   const pressed=(e,n)=>e.setAttribute('aria-pressed',String(n));
   const progress=()=>({version:1,seen:[...seen],saved:[...saved],view,images});
+  // Ein anderer Tab kann inzwischen etwas geändert haben. Der gespeicherte Stand gilt, solange Speichern klappt.
+  let stale=false;
+  function sync(){
+    if(!ok)return;
+    try{const raw=localStorage.getItem(storeKey);if(raw)({seen,saved}=parseProgress(list,JSON.parse(raw)))}catch{}
+  }
+  addEventListener('storage',e=>{
+    if(e.key!==storeKey)return;
+    sync();
+    if(!$('modal').open)render();
+    else{stale=true;count();if(active){const y=$('modal').scrollTop;detail(active);keepFocus();$('modal').scrollTop=y}}
+  });
   function persist(){
     try{localStorage.setItem(storeKey,JSON.stringify(progress()));ok=true}
     catch{ok=false;toast('Nur in dieser Sitzung gespeichert. Export über die Einstellungen möglich.')}
   }
   function toast(msg){
+    // Über einem offenen Fenster ist nur sichtbar, was in ihm liegt.
+    ($('modal').open?$('modal'):document.body).append($('toast'));
     $('toast').textContent=msg;$('toast').hidden=false;clearTimeout(timer);
     timer=setTimeout(()=>$('toast').hidden=true,3200);
   }
@@ -159,10 +179,10 @@ function init(){
   function card(f){
     return `<article id="f${f.id}" class="card" data-id="${f.id}">
       <span class="stamp" aria-hidden="true">${yearLabel(f)}</span>
-      <button class="tile" data-action="detail" aria-label="${esc(f.title)} öffnen">${art(f)}
-      <span class="caption"><span class="year">${esc(f.period)}</span><span class="cardTitle" role="heading" aria-level="3">${esc(f.title)}</span>
-      <span class="small">${f.format==='f'?'Film':'Serie'} · ${f.year} · ${esc(f.place)}</span>
-      <span class="description">${esc(f.about)}</span></span></button>
+      <h3 class="cardHead"><button class="tile" data-action="detail" aria-label="${esc(f.title)}" aria-describedby="p${f.id} m${f.id}">${art(f)}
+      <span class="caption"><span class="year" id="p${f.id}">${esc(f.period)}</span><span class="cardTitle">${esc(f.title)}</span>
+      <span class="small" id="m${f.id}">${f.format==='f'?'Film':'Serie'} · ${f.year} · ${esc(f.place)}</span>
+      <span class="description">${esc(f.about)}</span></span></button></h3>
       <button class="bookmark" data-action="save" aria-pressed="${saved.has(f.id)}" aria-label="${esc(f.title)} merken" title="Merkliste">${icon('save')}</button>
       <button class="watch" data-action="seen" aria-pressed="${seen.has(f.id)}" aria-label="${esc(f.title)} als gesehen markieren" title="Gesehen">${icon('check')}</button>
       ${link(f.credit,'Bild · '+f.provider,'origin')}</article>`;
@@ -186,8 +206,10 @@ function init(){
     $('result').textContent=label+(state.region?' · '+REGIONS[state.region]:'')+' · '+visible.length+' Titel';
     $('reset').hidden=Object.keys(base).every(k=>state[k]===base[k]);
     $('empty').hidden=visible.length!==0;
-    $('emptyHeading').textContent=state.shelf==='saved'&&!saved.size?'Deine Merkliste ist leer':'Keine Treffer';
-    $('emptyText').textContent=state.shelf==='saved'&&!saved.size?'Mit dem Lesezeichen am Plakat merkst du dir einen Titel.':'Probiere eine andere Epoche oder setze die Filter zurück.';
+    [$('emptyHeading').textContent,$('emptyText').textContent]=
+      state.shelf==='saved'&&!saved.size?['Deine Merkliste ist leer','Mit dem Lesezeichen am Plakat merkst du dir einen Titel.']:
+      state.shelf==='seen'&&!seen.size?['Noch nichts gesehen','Mit dem Häkchen am Plakat markierst du einen Titel als gesehen.']:
+      ['Keine Treffer','Probiere eine andere Epoche oder setze die Filter zurück.'];
     $('results').innerHTML=CHAPTERS.map(([title,span],idx)=>{
       const films=visible.filter(f=>f.chapter===idx+1);
       return films.length?`<section class="chapter"><div class="chapterHead"><span class="eraNo">${pad(idx+1)}</span><h2>${title}</h2><span class="period">${span}</span></div><div class="tiles">${films.map(card).join('')}</div></section>`:'';
@@ -198,13 +220,13 @@ function init(){
   }
   // Zeitstrahl: ein Strich je Titel, goldener Zeiger für die aktuelle Stelle im Katalog.
   const ticks=(on,extra='')=>list.map(f=>'<i'+(on(f)?' class="on"':'')+' style="left:'+f.x.toFixed(2)+'%"></i>').join('')+extra;
-  let cards=[],here=null,frame=0;
+  let cards=[],here=null,frame=0,target=null;
   function drawTimeline(){
     cards=[...$('results').querySelectorAll('.card')];
     $('timeline').hidden=!cards.length;
     const shown=new Set(visible);
     $('tlTicks').innerHTML=ticks(f=>shown.has(f));
-    here=null;locate();
+    here=target=null;locate();
   }
   function locate(){
     frame=0;
@@ -213,6 +235,13 @@ function init(){
     const edge=$('timeline').getBoundingClientRect().bottom+60;
     let lo=0,hi=cards.length-1;
     while(lo<hi){const mid=(lo+hi)>>1;if(cards[mid].getBoundingClientRect().bottom>edge)hi=mid;else lo=mid+1}
+    // Am Seitenende rücken die letzten Reihen nicht mehr bis oben. Dann zählt das gewählte Ziel, sonst der letzte Titel.
+    if(scrollY+innerHeight<document.documentElement.scrollHeight-2)target=null;
+    else{
+      const goal=visible.indexOf(target);
+      if(goal>=lo&&cards[goal].getBoundingClientRect().top<innerHeight)lo=goal;
+      else if(lo>0)lo=cards.length-1;
+    }
     let last=lo;
     while(last<cards.length-1 && cards[last+1].getBoundingClientRect().top<innerHeight-120)last++;
     mark(visible[lo],visible[last]);
@@ -229,24 +258,41 @@ function init(){
     track.setAttribute('aria-valuemax',visible.length);
     track.setAttribute('aria-valuetext',yearLabel(f)+', '+f.title);
   }
-  function jump(f,smooth){
-    $('f'+f.id).scrollIntoView({block:'start',behavior:smooth?'smooth':'instant'});
+  function jump(f){
+    $('f'+f.id).scrollIntoView({block:'start',behavior:'instant'});
+    target=f;locate();
   }
   const nearest=x=>visible.reduce((a,b)=>Math.abs(b.x-x)<Math.abs(a.x-x)?b:a);
   const pointed=e=>{const r=$('tlTicks').getBoundingClientRect();return nearest(100*(e.clientX-r.left)/r.width)};
   $('tlAxis').innerHTML=AXIS.map(([y,label])=>'<span style="left:'+timePos(y).toFixed(2)+'%">'+label+'</span>').join('');
+  let press=null;
   $('tlTrack').onpointerdown=e=>{
     if(e.button||!visible.length)return;
+    // Auf dem Touchscreen kann hier auch ein Scrollen beginnen. Dort erst beim Ziehen zur Seite oder beim Loslassen springen.
+    press={x:e.clientX,y:e.clientY,drag:e.pointerType!=='touch'};
+    if(!press.drag)return;
     e.preventDefault();$('tlTrack').focus({preventScroll:true});$('tlTrack').setPointerCapture(e.pointerId);jump(pointed(e));
   };
   $('tlTrack').onpointermove=e=>{
     if(!visible.length)return;
+    if(press&&!press.drag){
+      const dx=Math.abs(e.clientX-press.x);
+      if(dx<8||dx<=Math.abs(e.clientY-press.y))return;
+      press.drag=true;
+    }
     const f=pointed(e),tip=$('tlTip');
     tip.innerHTML='<b>'+yearLabel(f)+'</b> '+esc(f.title);tip.hidden=false;
-    tip.style.left=Math.min(88,Math.max(12,f.x))+'%';
-    if($('tlTrack').hasPointerCapture(e.pointerId))jump(f);
+    const width=$('tlTrack').clientWidth,half=tip.offsetWidth/2;
+    tip.style.left=Math.max(half,Math.min(width-half,width*f.x/100))+'px';
+    if(press)jump(f);
   };
-  $('tlTrack').onpointerleave=$('tlTrack').onpointerup=$('tlTrack').onpointercancel=()=>$('tlTip').hidden=true;
+  $('tlTrack').onpointerup=e=>{
+    const tap=press&&!press.drag&&Math.hypot(e.clientX-press.x,e.clientY-press.y)<10;
+    press=null;$('tlTip').hidden=true;
+    if(tap&&visible.length)jump(pointed(e));
+  };
+  $('tlTrack').onpointercancel=()=>{press=null;$('tlTip').hidden=true};
+  $('tlTrack').onpointerleave=()=>$('tlTip').hidden=true;
   $('tlTrack').onkeydown=e=>{
     const step={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1,PageUp:10,PageDown:-10}[e.key];
     const at=+$('tlTrack').getAttribute('aria-valuenow')-1;
@@ -293,12 +339,24 @@ function init(){
     node.querySelector('.tile').focus({preventScroll:true});
   };
   function toggle(f,action){
-    const bucket=action==='save'?saved:seen;
+    sync();
+    const bucket=action==='save'?saved:seen,at=visible.indexOf(f);
     if(bucket.has(f.id))bucket.delete(f.id);else bucket.add(f.id);
     persist();count();
     const card=$('f'+f.id);
     if(card)pressed(card.querySelector('[data-action="'+action+'"]'),bucket.has(f.id));
-    if(!active && (state.shelf||state.unseen))render();
+    if(!active && (state.shelf||state.unseen)){render();focusCard(f,action,at)}
+  }
+  // Verschwindet eine Karte aus der Liste, bekommt die nächste den Fokus.
+  function focusCard(f,action,at){
+    const card=$('f'+f.id)||$('f'+visible[Math.min(at,visible.length-1)]?.id);
+    (card?.querySelector('[data-action="'+action+'"]')||$('all')).focus({preventScroll:true});
+  }
+  // Nach dem Neuaufbau des Fensters ist der angeklickte Knopf weg.
+  function keepFocus(id){
+    if($('inner').contains(document.activeElement)||document.activeElement===$('close'))return;
+    const button=id&&$(id);
+    (button&&!button.disabled?button:$('close')).focus({preventScroll:true});
   }
   function open(content){
     $('inner').innerHTML=content;
@@ -344,7 +402,8 @@ function init(){
       };
       $('pairIndex').onclick=()=>showPairs(f.id);
     }
-    $('prev').onclick=()=>detail(detailList[pos-1]);$('next').onclick=()=>detail(detailList[pos+1]);
+    $('prev').onclick=()=>{detail(detailList[pos-1]);keepFocus('prev')};
+    $('next').onclick=()=>{detail(detailList[pos+1]);keepFocus('next')};
     for(const [id,action] of [['saveOne','save'],['seeOne','seen']])$(id).onclick=()=>{
       const y=$('modal').scrollTop;toggle(f,action);detail(f);$(id).focus({preventScroll:true});$('modal').scrollTop=y
     };
@@ -356,12 +415,18 @@ function init(){
     else toggle(f,b.dataset.action);
   };
   $('close').onclick=()=>$('modal').close();
-  $('modal').onclick=e=>{if(e.target===$('modal')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
+  const outside=e=>{const r=$('modal').getBoundingClientRect();return e.target===$('modal')&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)};
+  let pressedOutside=false;
+  $('modal').onpointerdown=e=>{pressedOutside=outside(e)};
+  // Nur schließen, wenn der Klick auch außerhalb begonnen hat, etwa nicht beim Markieren von Text.
+  $('modal').onclick=e=>{if(pressedOutside&&outside(e))$('modal').close()};
   $('modal').onclose=()=>{
-    const old=focusTarget?.closest('.card')?.id,action=focusTarget?.dataset.action;
-    if(state.shelf||state.unseen)render();active=null;
-    const focus=(old&&$(old)?.querySelector('[data-action="'+action+'"]'))||focusTarget;
-    if(focus?.isConnected)focus.focus({preventScroll:true});
+    document.body.append($('toast'));
+    const old=byId(+focusTarget?.closest('.card')?.dataset.id),action=focusTarget?.dataset.action,at=visible.indexOf(old);
+    if(stale||state.shelf||state.unseen)render();
+    active=null;stale=false;
+    if(old)focusCard(old,action,at);
+    else if(focusTarget?.isConnected)focusTarget.focus({preventScroll:true});
     if(Math.abs(window.scrollY-lastScroll)>3)window.scrollTo({top:lastScroll,behavior:'instant'});
   };
   document.addEventListener('keydown',e=>{
@@ -428,10 +493,11 @@ function init(){
     $('upload').onclick=()=>$('import').click();
     $('import').onchange=async e=>{
       const file=e.target.files[0];if(!file)return;
+      e.target.value='';
       try{
         if(file.size>100000)throw Error('Size');
         const p=parseProgress(list,JSON.parse(await file.text()));
-        seen=new Set([...seen,...p.seen]);saved=new Set([...saved,...p.saved]);persist();render();
+        sync();seen=new Set([...seen,...p.seen]);saved=new Set([...saved,...p.saved]);persist();render();
         $('feedback').textContent=seen.size+' gesehen · '+saved.size+' gemerkt';
       }catch{if($('feedback'))$('feedback').textContent='Diese Datei ist keine gültige Sicherung.'}
     };

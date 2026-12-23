@@ -56,6 +56,20 @@ test('Filter lassen sich kombinieren',()=>{
   assert.equal(pick({search:'zzzzzzzz'}).length,0);
   assert.deepEqual(pick({unseen:true,shelf:'saved'},[3],[3,40]).map(x=>x.id),[40]);
 });
+test('Suche: kurze Wörter am Wortanfang, Umlaute ausgeschrieben, reine Zeichen ohne Treffer',()=>{
+  assert.equal(pick({search:'USA'}).some(f=>f.title==='Alpha'),false);
+  assert.ok(pick({search:'USA'}).length);
+  assert.deepEqual(pick({search:'Aegypten'}).map(f=>f.id),pick({search:'Ägypten'}).map(f=>f.id));
+  assert.ok(pick({search:'Buergerkrieg'}).length);
+  assert.ok(pick({search:'krieg'}).some(f=>/bürgerkrieg/i.test(f.about+f.history)));
+  for(const search of ['!!!','黒'])assert.equal(pick({search}).length,0);
+  assert.equal(pick({search:'  '}).length,237);
+});
+test('Genannte Jahre bleiben in der Beschriftung erhalten',()=>{
+  const label=id=>yearLabel(films.find(f=>f.id===id));
+  assert.deepEqual([12,28,149,191,228].map(label),['um 391','um 1529','um 2012','um 1942','um 1980']);
+  for(const f of films){const m=f.period.match(/^um (\d{3,4})(?!\d)/);if(m)assert.ok(label(f.id).includes(m[1]),f.title)}
+});
 test('Lesen von Sicherungen und alten Fortschritts-IDs',()=>{
   assert.deepEqual([...parseProgress(films,['film-01','film-40','film-999']).seen],[1,40]);
   assert.deepEqual([...parseProgress(films,{seen:[],saved:[1,1,7,999]}).saved],[1,7]);

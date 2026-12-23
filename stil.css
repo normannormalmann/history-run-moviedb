@@ -104,6 +104,7 @@ option{background:var(--panel)}
 .chapterHead .period{order:1;color:var(--sub);font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:32px var(--gap)}
 .card{position:relative;min-width:0}
+.cardHead{font:inherit;letter-spacing:inherit}
 .tile{display:block;text-align:left;width:100%;border-radius:8px}
 .poster{position:relative;display:block;width:100%;aspect-ratio:2/3;border-radius:8px;overflow:hidden;background:#272325;isolation:isolate;box-shadow:0 8px 18px #0003}
 .poster:after{position:absolute;content:'';inset:0;box-shadow:inset 0 0 0 1px #ffffff18;border-radius:inherit;pointer-events:none}
@@ -235,7 +236,7 @@ dialog h2{font-size:clamp(27px,3vw,40px);line-height:1.1;letter-spacing:-.035em;
 #tlPointer:before{content:'';position:absolute;top:-4px;left:50%;width:10px;height:10px;border-radius:50%;background:var(--gold);transform:translateX(-50%)}
 #tlAxis{position:relative;height:18px;margin-top:5px;font-size:11px;color:#a3a3a6;font-variant-numeric:tabular-nums}
 #tlAxis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-#tlTip{position:absolute;top:calc(100% + 14px);transform:translateX(-50%);background:var(--ink);color:var(--base);padding:6px 11px;border-radius:6px;font-size:13px;white-space:nowrap;max-width:300px;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+#tlTip{position:absolute;top:calc(100% + 14px);transform:translateX(-50%);background:var(--ink);color:var(--base);padding:6px 11px;border-radius:6px;font-size:13px;white-space:nowrap;max-width:min(300px,100%);overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .card{scroll-margin-top:112px}
 .grid .card:nth-child(-n+6){scroll-margin-top:172px}
 .stamp{position:relative;display:block;height:34px;font:400 20px/1 var(--serif);letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
@@ -243,9 +244,9 @@ dialog h2{font-size:clamp(27px,3vw,40px);line-height:1.1;letter-spacing:-.035em;
 .stamp:after{content:'';position:absolute;left:0;bottom:4px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
 .grid .card:last-child .stamp:before{right:0}
 .grid .bookmark{top:43px}
-.rows .card{padding-left:150px;border-top:0}
-.rows .card:before{content:'';position:absolute;left:125px;top:0;bottom:0;width:1px;background:#55534f}
-.rows .stamp{position:absolute;left:0;top:50px;width:112px;height:auto;text-align:right}
+.rows .card{padding-left:176px;border-top:0}
+.rows .card:before{content:'';position:absolute;left:151px;top:0;bottom:0;width:1px;background:#55534f}
+.rows .stamp{position:absolute;left:0;top:50px;width:138px;height:auto;text-align:right}
 .rows .stamp:before{display:none}
 .rows .stamp:after{left:auto;right:-17px;bottom:6px}
 .mini{position:relative;padding-top:30px;margin:14px 0 18px;display:flex;justify-content:space-between;font-size:11px;color:var(--sub);border:0}
