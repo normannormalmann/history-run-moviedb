@@ -40,7 +40,8 @@ Your progress and watchlist are stored in your browser. Under **Progress & setti
 | `vorschau.jpg` | Preview image for shared links |
 | `katalog.test.js` | Data and function tests |
 | `build.js` | Creates a single HTML file with all local resources |
-| `.github/workflows/seite.yml` | Tests every change and only publishes if it passes |
+| `.githooks/pre-push` | Stops a push if tests fail. Switch on once: `git config core.hooksPath .githooks` |
+| `.github/workflows/seite.yml` | Tests and publishes with GitHub Actions, manual start only |
 | `readme.js` | Rewrites the catalogue in both README files and the image credits table |
 
 ## Development

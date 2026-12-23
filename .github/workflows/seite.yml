@@ -1,8 +1,9 @@
 name: Testen und veröffentlichen
+# Startet vorerst nur von Hand. Für den automatischen Betrieb:
+# 1. GitHub Actions muss im Konto nutzbar sein.
+# 2. Unter Settings > Pages als Quelle "GitHub Actions" wählen.
+# 3. Hier "push: { branches: [main] }" und "pull_request:" ergänzen.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 permissions:
   contents: read

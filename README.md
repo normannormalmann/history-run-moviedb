@@ -52,7 +52,8 @@ Fortschritt und Merkliste speichert der Browser lokal. Unter **Fortschritt & Ein
 | `vorschau.jpg` | Vorschaubild für geteilte Links |
 | `katalog.test.js` | Daten- und Funktionstests |
 | `build.js` | Erzeugt eine einzelne HTML-Datei mit den lokalen Ressourcen |
-| `.github/workflows/seite.yml` | Testet jede Änderung und veröffentlicht nur bei Erfolg |
+| `.githooks/pre-push` | Stoppt einen Push, wenn Tests fehlschlagen. Einmal einschalten: `git config core.hooksPath .githooks` |
+| `.github/workflows/seite.yml` | Testen und Veröffentlichen über GitHub Actions, startet nur von Hand |
 | `readme.js` | Schreibt den Katalog in beiden README-Dateien und die Tabelle der Bildnachweise neu |
 
 ## Entwicklung
