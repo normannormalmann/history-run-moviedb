@@ -36,7 +36,7 @@ test('Bildnachweise, kleine MPDB-Vorschauen und Quellen sind konsistent',()=>{
   }
 });
 test('Filter lassen sich kombinieren',()=>{
-  assert.equal(pick({route:'nap'}).length,11);
+  assert.deepEqual(pick({route:'nap'}).map(x=>x.id),[40,41,42,111,43,44,45,46,112,47,113,48,49,50]);
   assert.equal(pick({route:'nap',search:'Peterloo'})[0].id,44);
   assert.equal(pick({chapter:1,search:'agypten'}).some(x=>x.id===3),true);
   assert.equal(pick({search:'shogun',chapter:3})[0].id,30);

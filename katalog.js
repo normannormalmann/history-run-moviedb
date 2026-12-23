@@ -933,9 +933,9 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/622702/die-drei-musketiere-milady"
     ],
     "year": 2023,
-    "poster": "https://constantin.film/uploads/2022/12/DDM_Plakat_1080x1350-1024x1280.jpg?v=1670581091",
-    "credit": "https://constantin.film/news/einer-fuer-alle-alle-fuer-einen-constantin-film-co-produktion-die-drei-musketiere-dartagnan-2023-im-kino/",
-    "provider": "constantin.film",
+    "poster": "https://de.web.img2.acsta.net/c_620_826/pictures/23/02/08/11/04/0295087.jpg",
+    "credit": "https://www.filmstarts.de/kritiken/288402.html",
+    "provider": "filmstarts.de",
     "regions": [
       "eu"
     ]
@@ -1045,7 +1045,7 @@ globalThis.FILME = [
     "title": "The Dead Lands",
     "by": "Toa Fraser · 2014",
     "about": "Nach einem Überfall verfolgt der junge Hongi die Täter durch ein gefürchtetes Gebiet. Seine einzige Chance ist ein Bündnis mit einem Krieger, vor dem alle anderen fliehen.",
-    "history": "Die Figuren sprechen Māori. Es greift Überlieferungen und Kampfkunst der Māori auf. Die Einordnung vor der britischen Kolonisierung ist bewusst grob.",
+    "history": "Die Figuren sprechen Māori. Der Film greift Überlieferungen und Kampfkunst der Māori auf. Die Einordnung vor der britischen Kolonisierung ist bewusst grob.",
     "sources": [
       "https://www.nzfilm.co.nz/films/dead-lands",
       "https://whatson.bfi.org.uk/LFF/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=deadlands"
@@ -1222,7 +1222,8 @@ globalThis.FILME = [
     "credit": "https://movieposterdb.com/de/master-and-commander-bis-ans-ende-der-welt",
     "provider": "MoviePosterDB",
     "regions": [
-      "sa"
+      "sa",
+      "eu"
     ]
   },
   {
@@ -1717,7 +1718,7 @@ globalThis.FILME = [
     "history": "Der Hindi-Film erzählt mit Musik und Sport vom Steuerdruck der Kolonialzeit. Das entscheidende Spiel um den Erlass der Abgaben ist erfunden.",
     "sources": [
       "https://www.filmdienst.de/film/details/521691/lagaan-es-war-einmal-in-indien",
-      "https://akpfilms.com/films/lagaan/"
+      "https://indiancinema.sites.uiowa.edu/lagaan"
     ],
     "year": 2001,
     "poster": "https://m.media-amazon.com/images/M/MV5BYTRiMjdhZmItMDc3MC00MTdlLTgyZDktZGQwMTczYzJhNTdiXkEyXkFqcGc%40._V1_.jpg",
@@ -1861,7 +1862,7 @@ globalThis.FILME = [
     "about": "Zweimal bittet ein fremder Forscher Karamakate um Hilfe bei der Suche nach einer seltenen Pflanze. Zwischen den Reisen verändert die Kautschukindustrie das Leben am Fluss.",
     "history": "Die Tagebücher zweier Forscher lieferten Anregungen. Der kolumbianische Film verbindet die Reisen über die erfundene Figur des indigenen Schamanen Karamakate.",
     "sources": [
-      "https://www.mfa-film.de/vod/id/der-schamane-und-die-schlange-eine-reise-auf-dem-amazonas-2/",
+      "https://www.viennale.at/en/films/abrazo-de-la-serpiente",
       "https://trigon-film.s3.amazonaws.com/production/media/films/el-abrazo-de-la-serpiente/Dossier_Medien.pdf#page=3"
     ],
     "year": 2015,
@@ -2076,7 +2077,7 @@ globalThis.FILME = [
     "history": "Die Figuren folgen Volker Kutschers Romanwelt. Reale Ereignisse wie der Berliner Blutmai werden mit einem erfundenen Kriminalfall verwoben.",
     "sources": [
       "https://www.ardmediathek.de/video/Y3JpZDovL2FyZC5kZS9kZmM3MWZjNS1iNzRlLTRhNzktODVhYy1jOTczYjBiZWMyNWRfZ2FuemVTZW5kdW5n?at_campaign=c0040&at_medium=justwatch&at_target=Folge+1+%C2%B7+Staffel+1+%7C+Babylon+Berlin+",
-      "https://www.ardmediathek.de/tv-programm/6aba1d8586d345016c4e1525"
+      "https://www.bundesarchiv.de/babylon-berlin"
     ],
     "year": 2017,
     "poster": "https://posters.movieposterdb.com/24_03/2018/4378376/s_babylon-berlin-movie-poster_a44b6d01.jpg?v=2",
@@ -2321,7 +2322,8 @@ globalThis.FILME = [
     "credit": "https://movieposterdb.com/es/hermanos-de-sangre",
     "provider": "MoviePosterDB",
     "regions": [
-      "eu"
+      "eu",
+      "us"
     ]
   },
   {
@@ -2825,7 +2827,8 @@ globalThis.FILME = [
     "provider": "rottentomatoes.com",
     "regions": [
       "eu",
-      "wa"
+      "wa",
+      "us"
     ]
   },
   {
@@ -2892,9 +2895,9 @@ globalThis.FILME = [
       "https://www.aai.uni-hamburg.de/soa/aktuelles/18-12-11-filmabend.html"
     ],
     "year": 2017,
-    "poster": "https://s.aolcdn.com/hss/storage/midas/76a31b38ce325322964dd9afce58ed2e/205532599/first-they-killed-my-father-poster.jpg",
-    "credit": "https://seraphion.wordpress.com/2017/10/01/movie-review-first-they-killed-my-father-2017/",
-    "provider": "seraphion.wordpress.com",
+    "poster": "https://www.showbizjunkies.com/wp-content/uploads/2017/08/first-they-killed-my-father-poster-405x600.jpg",
+    "credit": "https://www.showbizjunkies.com/tv/first-they-killed-my-father-trailer/",
+    "provider": "showbizjunkies.com",
     "regions": [
       "se"
     ],
@@ -3035,7 +3038,7 @@ globalThis.FILME = [
     "history": "Der Prozess und zentrale Zeugenaussagen sind dokumentiert. Der Spielfilm rückt die Arbeit der Anklage ins Zentrum und verdichtet die Vorbereitung.",
     "sources": [
       "https://calac.rice.edu/node/104",
-      "https://goldenglobes.com/articles/argentina-1985-argentina/"
+      "https://buenosairesherald.com/culture-ideas/film-series/argentina-1985-wins-golden-globe-for-best-picture-in-non-english-language"
     ],
     "year": 2022,
     "poster": "https://cartelera.elpais.com/assets/uploads/2022/09/30030144/C_24970.jpg",
@@ -3177,7 +3180,7 @@ globalThis.FILME = [
     "history": "Das Hotel und die Schutzsuchenden sind historisch. Die herausragende Rolle, die der Film dem Manager zuschreibt, wurde von Überlebenden bestritten.",
     "sources": [
       "https://www.filmdienst.de/film/details/523977/hotel-ruanda",
-      "https://commons.ru.ac.za/vital/access/services/Download/vital%3A72206/SOURCE1#page=89"
+      "https://theconversation.com/hotel-rwanda-a-film-that-proved-to-be-a-double-edged-sword-for-kigali-192253"
     ],
     "year": 2004,
     "poster": "https://posters.movieposterdb.com/05_03/2004/0395169/s_10617_0395169_4510c281.jpg?v=2",
@@ -3276,7 +3279,7 @@ globalThis.FILME = [
       "https://www.fbw-filmbewertung.com/film/und_dann_der_regen"
     ],
     "year": 2010,
-    "poster": "https://static.pragda.com/uploads/2014/12/EventheRain_Poster.jpg",
+    "poster": "https://pragda.com/wp-content/uploads/2014/12/EventheRain_Poster.jpg",
     "credit": "https://pragda.com/film/even-the-rain/",
     "provider": "pragda.com",
     "regions": [

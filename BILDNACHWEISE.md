@@ -49,7 +49,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 36 | The Admiral – Roaring Currents | 2014 | [imdb.com](https://www.imdb.com/title/tt3541262/mediaviewer/rm533750528/) |
 | 37 | Shōgun | 2024 | [MoviePosterDB](https://movieposterdb.com/es/shogun/p/01HHA5Y3M8AE9YPDPEVD785BB3) |
 | 38 | The New World | 2005 | [impawards.com](https://www.impawards.com/2005/new_world_ver9.html) |
-| 39 | Die drei Musketiere – D’Artagnan | 2023 | [constantin.film](https://constantin.film/news/einer-fuer-alle-alle-fuer-einen-constantin-film-co-produktion-die-drei-musketiere-dartagnan-2023-im-kino/) |
+| 39 | Die drei Musketiere – D’Artagnan | 2023 | [filmstarts.de](https://www.filmstarts.de/kritiken/288402.html) |
 | 40 | The Fortress | 2017 | [MoviePosterDB](https://movieposterdb.com/namhansanseong) |
 | 41 | Das Mädchen mit dem Perlenohrring | 2003 | [MoviePosterDB](https://movieposterdb.com/de/das-madchen-mit-einem-perlenohrring) |
 | 42 | Versailles | 2015 | [MoviePosterDB](https://movieposterdb.com/versailles-2015/p/01A5P5GK98W0HQMRAAVZD7PZWE) |
@@ -131,7 +131,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 118 | September 5 – The Day Terror Went Live | 2024 | [rottentomatoes.com](https://www.rottentomatoes.com/m/september_5) |
 | 119 | Die Schneegesellschaft | 2023 | [kinocheck.de](https://kinocheck.de/film/k36/die-schneegesellschaft-2023) |
 | 120 | Machuca, mein Freund | 2004 | [imdb.com](https://www.imdb.com/title/tt0378284/) |
-| 121 | Der weite Weg der Hoffnung | 2017 | [seraphion.wordpress.com](https://seraphion.wordpress.com/2017/10/01/movie-review-first-they-killed-my-father-2017/) |
+| 121 | Der weite Weg der Hoffnung | 2017 | [showbizjunkies.com](https://www.showbizjunkies.com/tv/first-they-killed-my-father-trailer/) |
 | 122 | Der Baader Meinhof Komplex | 2008 | [MoviePosterDB](https://movieposterdb.com/de/der-baader-meinhof-komplex/p/0139YD6ACR20KM5M4H4WAN3GZK) |
 | 123 | Persepolis | 2007 | [imdb.com](https://www.imdb.com/it/title/tt0808417/mediaviewer/rm3420537344/) |
 | 124 | Argo | 2012 | [MoviePosterDB](https://movieposterdb.com/es/argo) |

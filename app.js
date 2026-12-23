@@ -42,6 +42,8 @@ const PAIRS = [
   [137,146,"Zu Hause bei anderen","Cleo in Mexiko-Stadt und Teresa in Singapur kümmern sich um die Kinder ihrer Arbeitgeber. Wie viel Raum bleibt ihnen für das eigene Leben, wenn ihr Arbeitsplatz zugleich ihr Zuhause ist?"],
   [123,150,"Ein Jahrhundert in Oklahoma","Lily Gladstone spielt eine Frau der Osage und ein Jahrhundert später eine Tante im Gebiet der Seneca-Cayuga. Achte darauf, wessen Suche nach der Wahrheit die Handlung vorantreibt."]
 ];
+// Feste IDs, damit neu eingefügte Titel aus demselben Zeitraum ergänzt werden können.
+const NAP = [40,41,42,43,44,45,46,47,48,49,50,111,112,113];
 const LENSES = {r:'Reale Ereignisse',z:'Freie Handlung',m:'Stark stilisiert'};
 const fmt = f => f.format === 'f' ? 'Spielfilm' : 'Serie / Mehrteiler';
 const pad = n => String(n).padStart(2,'0');
@@ -51,7 +53,7 @@ function selectCatalog(list, options, seen, saved) {
   const words = normalize(options.search).split(' ').filter(Boolean);
   return list.filter(f =>
     (!options.chapter || f.chapter===options.chapter) &&
-    (options.route==='all' || (options.route==='world' && f.id>100 && f.id<=150) || (options.route==='short' && f.short) || (options.route==='nap' && f.id>=40 && f.id<=50)) &&
+    (options.route==='all' || (options.route==='world' && f.id>100 && f.id<=150) || (options.route==='short' && f.short) || (options.route==='nap' && NAP.includes(f.id))) &&
     regionMatch(f,options.region) &&
     (!options.type || options.type===f.format) && (!options.lens || options.lens===f.lens) &&
     (!options.unseen || !seen.has(f.id)) &&
