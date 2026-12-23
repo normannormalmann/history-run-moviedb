@@ -2,7 +2,7 @@
 
 [Deutsch](README.md) · English
 
-![A traveller looks across a valley with pyramids, Roman arches and a modern skyline.](panorama.png)
+![A traveller looks across a valley with pyramids, Roman arches and a modern skyline.](panorama.webp)
 
 *Filmzeitreise* means “a journey through time in film”. It runs in chronological order from the Ice Age to the present day. The catalogue contains **210 feature films and 27 series**. Most were made since 2000, with older classics added mainly from Africa, Asia and South America. Documentaries are not included. Each title is placed by the historical focus of its story.
 
@@ -10,7 +10,7 @@
 
 ## Getting started
 
-Open `index.html` in a current browser. The app is a static page and runs straight from the project folder. Images need an internet connection. The website shows the 74 previews from MoviePosterDB and designed title cards for everything else.
+Open `index.html` in a current browser. The app is a static page and runs straight from the project folder. Images need an internet connection. The website starts with designed title cards. **Load posters** adds 74 previews from MoviePosterDB. They only load after you agree, because the provider then sees your IP address.
 
 - **EN** and **DE** at the top right switch the language. On your first visit the browser language decides.
 - The **timeline** stays at the top as you scroll and shows which period you are in. Tap or drag to jump to another time. The arrow keys move row by row.
@@ -36,9 +36,11 @@ Your progress and watchlist are stored in your browser. Under **Progress & setti
 | `app.js` | Filters, eras, views, watchlist, progress and backup |
 | `index.html`, `stil.css` | Page structure and layout for desktop and phone |
 | `karte.js` | World map outlines ([Natural Earth](https://www.naturalearthdata.com/), public domain) and one location per title |
-| `panorama.png`, `blende.svg` | Title image and logo made for this project |
+| `panorama.webp`, `blende.svg` | Title image and logo made for this project, `panorama.png` is the original |
+| `vorschau.jpg` | Preview image for shared links |
 | `katalog.test.js` | Data and function tests |
 | `build.js` | Creates a single HTML file with all local resources |
+| `.github/workflows/seite.yml` | Tests every change and only publishes if it passes |
 | `readme.js` | Rewrites the catalogue in both README files and the image credits table |
 
 ## Development

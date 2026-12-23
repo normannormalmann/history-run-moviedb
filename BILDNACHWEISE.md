@@ -4,7 +4,7 @@ Die 237 Motive sind über externe URLs eingebunden. Das Repository enthält kein
 
 - Für 74 Titel werden die kleinen Vorschauen des [MoviePosterDB-Einbettungsdienstes](https://movieposterdb.com/it/embed/docs) verwendet. Die Bildadressen verwenden die Größe `s_`.
 - Die 163 weiteren Fundstellen stehen in der Tabelle. Für diese Motive liegt im Projekt keine separate Veröffentlichungserlaubnis vor. Die Webseite und die README zeigen sie deshalb nicht. Nur die lokal geöffnete Datei lädt sie.
-- `panorama.png` ist ein für dieses Projekt mit OpenAI generiertes Titelmotiv. Das Bild ist keine Szene aus einem der aufgeführten Filme.
+- `panorama.png` (im Netz als `panorama.webp` und `vorschau.jpg`) ist ein für dieses Projekt mit OpenAI generiertes Titelmotiv. Das Bild ist keine Szene aus einem der aufgeführten Filme.
 - Das Blendensymbol und die Bedienelemente wurden für die Anwendung gezeichnet.
 
 Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. Für einen Start ganz ohne externe Bildanforderungen kann die Anwendung mit dem lokalen Modus als Voreinstellung betrieben werden. Angaben zu Bildern und Quellen stehen im Katalog in den Feldern `poster`, `credit` und `provider`.

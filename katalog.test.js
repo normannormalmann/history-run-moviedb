@@ -114,11 +114,21 @@ test('Jeder Doppelabend verknüpft zwei verschiedene, auffindbare Titel',()=>{
   assert.ok(PAIRS.some(([a,b])=>a===102 && b===147));
   assert.ok(PAIRS.some(([a,b])=>a===115 && b===116));
 });
+test('Bilder und Vorschau sind da und klein genug',()=>{
+  const page=fs.readFileSync(__dirname+'/index.html','utf8'),size=n=>fs.statSync(__dirname+'/'+n).size;
+  assert.ok(size('panorama.webp')<200000);assert.ok(size('vorschau.jpg')<300000);
+  assert.match(page,/og:image" content="https:[^"]+\/vorschau\.jpg"/);
+  assert.doesNotMatch(fs.readFileSync(__dirname+'/stil.css','utf8'),/panorama\.png/);
+});
 // Stellt den Katalog um und muss deshalb zuletzt laufen.
 test('Die englische Fassung ist vollständig',()=>{
   const page=fs.readFileSync(__dirname+'/index.html','utf8').replace(/<script>[^]*?<\/script>/g,'').replace(/^[^]*<body/,'<body').replace(/<noscript>.*?<\/noscript>/,'').replace(/&amp;/g,'&');
   const texts=[...page.matchAll(/>([^<>]+)</g),...page.matchAll(/(?:aria-label|title|placeholder)="([^"]+)"/g)].map(m=>m[1].trim().replace(/\s+/g,' ')).filter(s=>/\p{L}{2}/u.test(s));
   const same=['Filmzeitreise','EN','English version'];
+  // Der Seitenkopf wird schon vor englisch.js übersetzt. Beide Fassungen müssen gleich sein.
+  const head=JSON.parse(fs.readFileSync(__dirname+'/index.html','utf8').match(/const words=(\{[^]*?\});/)[1]);
+  assert.ok(Object.keys(head).length>9);
+  for(const [de,en] of Object.entries(head)){assert.equal(ENGLISCH_TEXT[de],en);assert.ok(texts.includes(de),de)}
   assert.deepEqual([...new Set(texts)].filter(s=>!same.includes(s)&&!ENGLISCH_TEXT[s]),[]);
   assert.deepEqual(Object.keys(ENGLISCH).map(Number),films.map(f=>f.id).sort((a,b)=>a-b));
   assert.equal(ENGLISCH_PAARE.length,PAIRS.length);

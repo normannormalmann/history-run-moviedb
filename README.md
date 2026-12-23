@@ -2,7 +2,7 @@
 
 Deutsch · [English](README.en.md)
 
-![Ein Reisender blickt über ein Tal mit Pyramiden, römischen Bögen und einer modernen Skyline.](panorama.png)
+![Ein Reisender blickt über ein Tal mit Pyramiden, römischen Bögen und einer modernen Skyline.](panorama.webp)
 
 Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enthält **210 Spielfilme und 27 Serien oder Mehrteiler**. Die meisten Produktionen stammen aus der Zeit ab 2000. Dazu kommen ältere Klassiker, vor allem aus Afrika, Asien und Südamerika. Dokumentarfilme sind ausgenommen. Als zeitlicher Anker dient jeweils der Schwerpunkt der Handlung.
 
@@ -10,7 +10,7 @@ Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enth
 
 ## Start
 
-Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt die 74 Vorschauen von MoviePosterDB und sonst gestaltete Titelkarten. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
+Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt zuerst gestaltete Titelkarten. Mit **Plakate laden** kommen 74 Vorschauen von MoviePosterDB dazu. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
 
 - **EN** oben rechts stellt die Seite auf Englisch um, **DE** zurück auf Deutsch. Beim ersten Besuch entscheidet die Sprache des Browsers.
 - Der **Zeitstrahl** bleibt beim Scrollen oben stehen und zeigt, in welcher Zeit du gerade bist. Ein Tippen oder Ziehen springt in eine andere Zeit. Mit den Pfeiltasten geht es Reihe für Reihe weiter.
@@ -48,9 +48,11 @@ Fortschritt und Merkliste speichert der Browser lokal. Unter **Fortschritt & Ein
 | `app.js` | Filter, Epochen, Ansichten, Merkliste, Fortschritt und Datensicherung |
 | `index.html`, `stil.css` | Seitenstruktur und Layout für Desktop und Smartphone |
 | `karte.js` | Umrisse der Weltkarte ([Natural Earth](https://www.naturalearthdata.com/), gemeinfrei) und ein Schauplatz je Titel |
-| `panorama.png`, `blende.svg` | Eigenes Titelmotiv und Markenzeichen |
+| `panorama.webp`, `blende.svg` | Titelmotiv und Markenzeichen, `panorama.png` ist das Original |
+| `vorschau.jpg` | Vorschaubild für geteilte Links |
 | `katalog.test.js` | Daten- und Funktionstests |
 | `build.js` | Erzeugt eine einzelne HTML-Datei mit den lokalen Ressourcen |
+| `.github/workflows/seite.yml` | Testet jede Änderung und veröffentlicht nur bei Erfolg |
 | `readme.js` | Schreibt den Katalog in beiden README-Dateien und die Tabelle der Bildnachweise neu |
 
 ## Entwicklung
@@ -68,7 +70,7 @@ Die erzeugte Datei liegt unter `dist/Filmzeitreise.html`. Das Titelpanorama ist 
 
 [Alle 237 Bildnachweise](BILDNACHWEISE.md) sind auch in der Anwendung verlinkt. © Filmplakate und Seriencover bei den jeweiligen Rechteinhabern. Quellenhinweise ersetzen keine Veröffentlichungserlaubnis. Für 74 Titel kommt die [Vorschau-Einbettung von MoviePosterDB](https://movieposterdb.com/it/embed/docs) zum Einsatz. Bei den übrigen 163 Motiven ist eine öffentliche Nutzung nicht geklärt. Webseite und README zeigen sie deshalb nicht.
 
-Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Die Bildauswahl lässt sich unter **Fortschritt & Einstellungen** einschränken. Für eine Fassung ganz ohne externe Bildanfragen setze in `app.js` vor dem Erstellen der Karten die Variable `images` auf `'none'` und deaktiviere die Übernahme der Bildauswahl aus dem lokalen Speicher. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
+Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Auf der Webseite laden Plakate deshalb erst nach Zustimmung. Die Wahl speichert der Browser lokal. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Unter **Fortschritt & Einstellungen** lässt sie sich jederzeit ändern. Die lokale Datei lädt alle Motive ohne Rückfrage. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
 
 <!-- KATALOG:START -->
 ## Katalog

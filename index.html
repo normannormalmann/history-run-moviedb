@@ -6,21 +6,38 @@
   <meta name="theme-color" content="#101113">
   <meta name="description" content="Die Geschichte der Welt in 237 Spielfilmen und Serien. Mit historischen Einordnungen, Filmplakaten und einer persönlichen Merkliste.">
   <title>Filmzeitreise — Geschichte im Heimkino</title>
+  <link rel="canonical" href="https://normannormalmann.github.io/history-run-moviedb/">
+  <link rel="alternate" hreflang="de" href="https://normannormalmann.github.io/history-run-moviedb/?lang=de">
+  <link rel="alternate" hreflang="en" href="https://normannormalmann.github.io/history-run-moviedb/?lang=en">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Filmzeitreise">
+  <meta property="og:url" content="https://normannormalmann.github.io/history-run-moviedb/">
+  <meta property="og:title" content="Filmzeitreise — Geschichte im Heimkino · History on your screen">
+  <meta property="og:description" content="Die Geschichte der Welt in 237 Spielfilmen und Serien. The history of the world in 237 films and series.">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://normannormalmann.github.io/history-run-moviedb/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ein Reisender blickt über ein Tal mit Pyramiden, römischen Bögen und einer modernen Skyline.">
+  <meta name="twitter:card" content="summary_large_image">
   <script>
     // Sprache: Adresse (?lang=en), dann letzte Wahl, dann Browsersprache.
     (()=>{
       const known=s=>s==='de'||s==='en',key='filmzeitreise.sprache';
       let lang=new URLSearchParams(location.search).get('lang');
       try{if(known(lang))localStorage.setItem(key,lang);else lang=localStorage.getItem(key)}catch{}
+      document.documentElement.classList.add('js');
       document.documentElement.lang=known(lang)?lang:/^de/i.test(navigator.language)?'de':'en';
     })();
   </script>
   <link rel="icon" href="blende.svg" type="image/svg+xml">
+  <link rel="preload" href="panorama.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="stil.css">
   <script defer src="katalog.js"></script>
   <script defer src="englisch.js"></script>
   <script defer src="karte.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js" onerror="document.documentElement.classList.add('failed')"></script>
 </head>
 <body id="oben">
 <header>
@@ -48,6 +65,31 @@
     <button id="pairMenu" aria-haspopup="dialog"><span data-icon="pair"></span> 24 Doppelabende entdecken <span data-icon="forward"></span></button>
   </div>
 </section>
+<p id="failed" class="wrap" role="alert">Der Katalog konnte nicht geladen werden. Bitte lade die Seite neu.</p>
+<script>
+  // Der Seitenkopf erscheint sofort in der richtigen Sprache. Den Rest übersetzt app.js. Die Texte stehen auch in englisch.js.
+  (()=>{
+    if(document.documentElement.lang!=='en')return;
+    const words={
+      "Merkliste":"Watchlist",
+      "gesehen":"watched",
+      "7 Epochen":"7 eras",
+      "237 Titel":"237 titles",
+      "Geschichte":"History",
+      "im Heimkino.":"on your screen.",
+      "Von der letzten Eiszeit bis heute. 210 Spielfilme und 27 Serien oder Mehrteiler führen dich um die Welt.":"From the last Ice Age to today. 210 feature films and 27 series take you around the world.",
+      "Reise beginnen":"Start the journey",
+      "Weltreise · 137":"World tour · 137",
+      "24 Doppelabende entdecken":"Discover 24 double bills",
+      "Der Katalog konnte nicht geladen werden. Bitte lade die Seite neu.":"The catalogue could not be loaded. Please reload the page."
+    };
+    const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),done=globalThis.KOPF=[];
+    while(walk.nextNode()){
+      const node=walk.currentNode,key=node.data.trim();
+      if(words[key]&&node.parentNode.nodeName!=='SCRIPT'){done.push([node,node.data]);node.data=node.data.replace(key,()=>words[key])}
+    }
+  })();
+</script>
 <main id="programm" class="wrap">
   <section class="chooser" aria-label="Programm filtern">
     <div class="rail" id="eras" role="group" aria-label="Epochen"></div>
@@ -61,6 +103,7 @@
       <div class="views" role="group" aria-label="Ansicht"><button id="grid" data-icon="grid" aria-label="Plakate" aria-pressed="true" title="Plakate"></button><button id="rows" data-icon="rows" aria-label="Zeitstrahl" aria-pressed="false" title="Zeitstrahl"></button><button id="mapView" data-icon="globe" aria-label="Weltkarte" aria-pressed="false" title="Weltkarte"></button></div>
     </div>
     <div class="summary"><span id="result" role="status"></span><button class="link" id="reset" hidden>Alles zurücksetzen</button><button class="link" id="lucky" type="button">Was schauen wir heute?</button><button class="link" id="info" type="button">Über die Auswahl</button></div>
+    <div id="posters" class="small" hidden><span>74 Plakate kommen von MoviePosterDB. Beim Laden erfährt der Anbieter deine IP-Adresse.</span> <button class="link" id="loadPosters" type="button">Plakate laden</button></div>
   </section>
   <div id="timeline" hidden>
     <div class="now"><strong id="tlYear"></strong><span id="tlEra"></span></div>

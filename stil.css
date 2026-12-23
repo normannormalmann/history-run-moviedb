@@ -1,4 +1,4 @@
-:root{--panorama:url("panorama.png");color-scheme:dark;--base:#101113;--panel:#1a1b1f;--gold:#edbd82;--ink:#f7f3eb;--sub:#afafae;--hair:#303134;--serif:Georgia,'Times New Roman',serif;--gap:clamp(16px,1.65vw,27px)}
+:root{--panorama:url("panorama.webp");color-scheme:dark;--base:#101113;--panel:#1a1b1f;--gold:#edbd82;--ink:#f7f3eb;--sub:#afafae;--hair:#303134;--serif:Georgia,'Times New Roman',serif;--gap:clamp(16px,1.65vw,27px)}
 *{box-sizing:border-box}
 html{background:var(--base);scroll-behavior:smooth;scroll-padding-top:18px}
 body{margin:0;color:var(--ink);font:16px/1.5 'Segoe UI',system-ui,sans-serif}
@@ -127,11 +127,12 @@ option{background:var(--panel)}
 .watch[aria-pressed=true]{background:#c9e6d6;color:#0c3120;border-color:transparent}
 .tagNo{left:12px;bottom:12px;color:#fff;font-size:13px;letter-spacing:.08em;font-weight:650;text-shadow:0 1px 4px #000}
 .spark{left:11px;top:13px;color:#ffdd9e;filter:drop-shadow(0 1px 4px #000)}
-.caption{display:block;margin-top:13px}
+.caption{display:flex;flex-direction:column;margin-top:13px}
+.caption .year{order:-1}
 .year{display:block;letter-spacing:.065em;line-height:1.3;overflow-wrap:anywhere}
 .card .cardTitle{display:block;margin:5px 0;font-size:clamp(16px,1.2vw,19px);font-weight:620;letter-spacing:-.025em;line-height:1.28;text-wrap:pretty;overflow-wrap:anywhere}
 .small{font-size:13px;color:var(--sub);line-height:1.5}
-.origin{display:inline-block;margin-top:6px;max-width:100%;overflow-wrap:anywhere;font-size:11px;color:#999a9d;text-decoration:none}
+.origin{display:inline-block;margin-top:2px;padding:4px 0;min-height:24px;max-width:100%;overflow-wrap:anywhere;font-size:11px;color:#999a9d;text-decoration:none}
 .description{display:none}
 .rows .tiles{display:block}
 .rows .card{padding:16px 0;border-top:1px solid var(--hair)}
@@ -298,7 +299,21 @@ dialog h2{font-size:clamp(27px,3vw,40px);line-height:1.1;letter-spacing:-.035em;
 @media(max-width:620px){#mapBox{height:46dvh;margin-top:10px}.mapHead{display:block;margin:14px 0 18px}.mapSteps{margin-top:12px}.mapSteps .glass{flex:1;justify-content:center}.search{margin-right:122px!important}}
 @media print{#map{display:none!important}}
 #lucky{color:var(--gold)}
-/* Englische Fassung erst zeigen, wenn die Texte ausgetauscht sind. */
-html[lang=en]:not(.ready) body{visibility:hidden}
+/* Der Seitenkopf steht sofort da, der Katalog erscheint erst fertig aufgebaut. So springt beim Laden nichts. */
+html.js:not(.ready) :is(#programm,body>footer){visibility:hidden}
+html.js:not(.ready) #programm{min-height:100vh}
+span[data-icon]:empty{width:20px;height:20px}
+#pairMenu span[data-icon]:empty{width:17px;height:17px}
+#failed{display:none;padding:40px 0;font-size:18px}
+html.failed #failed{display:block}
+html.failed :is(#programm,body>footer){display:none}
+#posters{padding:6px 0 2px}
+#loadPosters{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.link{min-height:32px}
+.footerActions>*{display:inline-flex;align-items:center;min-height:44px}
+.links a,.credit a,.sheet td a{display:inline-block;padding:3px 0;min-height:24px}
 #language{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:32px;font-weight:650;text-decoration:none;text-shadow:0 1px 5px #000}
 #language:hover{color:var(--gold)}
+
+/* Am Handy steht der Schalter „Ungesehen“ neben der Trefferzahl, die Links darunter nutzen die volle Breite. */
+@media(max-width:620px){.summary{width:100%;pointer-events:none}.summary .link{pointer-events:auto}.summary #result{padding-right:126px;min-height:34px}}
