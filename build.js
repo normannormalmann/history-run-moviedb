@@ -4,10 +4,11 @@ const path=require('node:path');
 const read=name=>fs.readFileSync(path.join(__dirname,name),'utf8');
 const data=(name,mime)=>'data:'+mime+';base64,'+fs.readFileSync(path.join(__dirname,name)).toString('base64');
 const css=read('stil.css').replace('panorama.png',data('panorama.png','image/png'));
-const code=['katalog.js','karte.js','app.js'].map(name=>read(name).replace(/<\/script/gi,'<\\/script')).join('\n');
+const code=['katalog.js','englisch.js','karte.js','app.js'].map(name=>read(name).replace(/<\/script/gi,'<\\/script')).join('\n');
 const html=read('index.html').replaceAll('blende.svg',data('blende.svg','image/svg+xml'))
   .replace('<link rel="stylesheet" href="stil.css">',()=>'<style>'+css+'</style>')
   .replace('<script defer src="katalog.js"></script>','')
+  .replace('<script defer src="englisch.js"></script>','')
   .replace('<script defer src="karte.js"></script>','')
   .replace('<script defer src="app.js"></script>','')
   .replace('</body>',()=>'<script>'+code+'</script></body>');

@@ -298,3 +298,7 @@ dialog h2{font-size:clamp(27px,3vw,40px);line-height:1.1;letter-spacing:-.035em;
 @media(max-width:620px){#mapBox{height:46dvh;margin-top:10px}.mapHead{display:block;margin:14px 0 18px}.mapSteps{margin-top:12px}.mapSteps .glass{flex:1;justify-content:center}.search{margin-right:122px!important}}
 @media print{#map{display:none!important}}
 #lucky{color:var(--gold)}
+/* Englische Fassung erst zeigen, wenn die Texte ausgetauscht sind. */
+html[lang=en]:not(.ready) body{visibility:hidden}
+#language{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:32px;font-weight:650;text-decoration:none;text-shadow:0 1px 5px #000}
+#language:hover{color:var(--gold)}

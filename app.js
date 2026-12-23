@@ -1,4 +1,7 @@
 'use strict';
+// Sprache der Seite. t() wählt zwischen den beiden Fassungen, längere Texte stehen in englisch.js.
+let LANG='de';
+const t=(de,en)=>LANG==='en'?en:de;
 const CHAPTERS = [
   ['Frühzeit & Antike', 'Vor rund 20.000 Jahren – 415'],
   ['Mittelalter', '645 – um 1500'],
@@ -54,6 +57,20 @@ const NAP = [166,40,41,42,43,44,45,46,47,48,49,50,111,112,113];
 // Stützpunkte des Zeitstrahls: [Jahr, Position in Prozent]. Dicht besetzte Zeiten bekommen mehr Platz.
 const SCALE = [[-18000,0],[-3300,2],[-1300,4],[-480,7],[0,10],[415,13],[645,15],[1000,19],[1500,27],[1600,32],[1700,36],[1795,42],[1850,49],[1900,57],[1914,61],[1930,65],[1939,69],[1946,75],[1960,80],[1970,85],[1980,90],[1992,93],[2026,100]];
 const AXIS = [[-3000,'3000 v. Chr.'],[0,'Chr. Geburt'],[1000,'1000'],[1500,'1500'],[1600,'1600'],[1700,'1700'],[1800,'1800'],[1850,'1850'],[1900,'1900'],[1930,'1930'],[1946,'1946'],[1970,'1970'],[1990,'1990'],[2026,'heute']];
+// Stellt Katalog und feste Begriffe auf Englisch um. Zurück geht es nur durch Neuladen.
+function english() {
+  if(LANG==='en') return;
+  LANG='en';
+  const word=s=>globalThis.ENGLISCH_TEXT[s]||s;
+  for(const row of CHAPTERS) row.forEach((s,i)=>{row[i]=word(s)});
+  for(const row of AXIS) row[1]=word(row[1]);
+  for(const names of [REGIONS,LENSES]) for(const key in names) names[key]=word(names[key]);
+  PAIRS.forEach((pair,i)=>pair.splice(2,2,...globalThis.ENGLISCH_PAARE[i]));
+  globalThis.FILME=globalThis.FILME.map(f=>{
+    const [title,by,period,place,about,history,also]=globalThis.ENGLISCH[f.id];
+    return {...f,title,by,period,place,about,history,also,german:{title:f.title,period:f.period}};
+  });
+}
 function timePos(year) {
   if(year<=SCALE[0][0]) return 0;
   const i=SCALE.findIndex(([y])=>year<=y);
@@ -62,18 +79,20 @@ function timePos(year) {
   return p0+(p1-p0)*(year-y0)/(y1-y0);
 }
 function yearLabel(f) {
-  if(/undatiert/.test(f.period)) return 'undatiert';
-  if(/^Gegenwart/.test(f.period)) return 'heute';
-  if(f.when<=-10000) return 'vor 20.000 J.';
-  const decade=f.period.match(/^(\d{3}0)er/);
-  if(decade && Math.floor(f.when/10)*10===+decade[1]) return decade[1]+'er';
-  const century=f.period.match(/^(etwa )?(\d+\. Jh\.( v\. Chr\.)?)/);
-  if(century) return century[2];
-  const about=/^(um|etwa|Mitte|Ende|spätes|frühes|frühe|vor|unter|\d+\. und)/.test(f.period)?'um ':'';
-  return about+(f.when<0?-f.when+' v. Chr.':f.when<100?f.when+' n. Chr.':about&&!f.period.includes(f.when)?Math.round(f.when/5)*5:f.when);
+  // Die Regeln lesen immer die deutsche Zeitangabe.
+  const period=f.german?.period||f.period;
+  if(/undatiert/.test(period)) return t('undatiert','undated');
+  if(/^Gegenwart/.test(period)) return t('heute','today');
+  if(f.when<=-10000) return t('vor 20.000 J.','20,000 y. ago');
+  const decade=period.match(/^(\d{3}0)er/);
+  if(decade && Math.floor(f.when/10)*10===+decade[1]) return decade[1]+t('er','s');
+  const century=period.match(/^(etwa )?(\d+\. Jh\.( v\. Chr\.)?)/);
+  if(century) return t(century[2],f.period.match(/\d+(st|nd|rd|th) c\.( BC)?/)?.[0]);
+  const about=/^(um|etwa|Mitte|Ende|spätes|frühes|frühe|vor|unter|\d+\. und)/.test(period)?t('um ','c. '):'';
+  return about+(f.when<0?-f.when+t(' v. Chr.',' BC'):f.when<100?t(f.when+' n. Chr.','AD '+f.when):about&&!period.includes(f.when)?Math.round(f.when/5)*5:f.when);
 }
 const LENSES = {r:'Reale Ereignisse',z:'Freie Handlung',m:'Stark stilisiert'};
-const fmt = f => f.format === 'f' ? 'Spielfilm' : 'Serie / Mehrteiler';
+const fmt = f => f.format === 'f' ? t('Spielfilm','Feature film') : t('Serie / Mehrteiler','Series');
 const pad = n => String(n).padStart(2,'0');
 const normalize = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,' ').trim();
 // Umlaute sind auch als ae, oe und ue auffindbar.
@@ -81,7 +100,7 @@ const spelled = s => s.toLowerCase().split(/\s+/).filter(w=>/[äöü]/.test(w)).
 const searchable = s => normalize(s+' '+spelled(s));
 // Kurze Suchwörter gelten nur am Wortanfang, sonst findet „USA“ auch „zusammen“.
 const hasWord = (text,w) => w.length<4 ? (' '+text).includes(' '+w) : text.includes(w);
-const keywords = f => searchable([f.title,f.also||'',f.period,f.place,f.by,f.about,f.history,...f.regions.map(r=>REGIONS[r]),regionMatch(f,'as')?'Asien':'',fmt(f),CHAPTERS[f.chapter-1][0]].join(' '));
+const keywords = f => searchable([f.title,f.also||'',f.period,f.place,f.by,f.about,f.history,...f.regions.map(r=>REGIONS[r]),regionMatch(f,'as')?t('Asien','Asia'):'',fmt(f),CHAPTERS[f.chapter-1][0]].join(' '));
 function selectCatalog(list, options, seen, saved) {
   const words = normalize(options.search).split(' ').filter(Boolean);
   if(!words.length && options.search.trim()) return [];
@@ -102,11 +121,29 @@ function parseProgress(list,raw) {
   return {seen:take(raw.seen), saved:take(raw.saved)};
 }
 if (typeof module !== 'undefined' && module.exports)
-  module.exports = {timePos,yearLabel,PAIRS,REGIONS,CHAPTERS,LENSES,keywords,selectCatalog,parseProgress};
+  module.exports = {english,timePos,yearLabel,PAIRS,REGIONS,CHAPTERS,LENSES,keywords,selectCatalog,parseProgress};
 if (typeof document !== 'undefined') init();
 
+// Übersetzt Beschriftungen und feste Texte aus index.html.
+function translatePage(){
+  const word=s=>globalThis.ENGLISCH_TEXT[s.trim().replace(/\s+/g,' ')];
+  const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  while(walk.nextNode()){
+    const node=walk.currentNode,to=word(node.data);
+    if(to)node.data=node.data.replace(/\S(.*\S)?/s,()=>to);
+  }
+  for(const name of ['aria-label','title','placeholder'])document.querySelectorAll('['+name+']').forEach(el=>{
+    const to=word(el.getAttribute(name));if(to)el.setAttribute(name,to);
+  });
+  document.title='Filmzeitreise — History on your screen';
+  document.querySelector('meta[name=description]').content='The history of the world in 237 films and series. With historical context, posters and a personal watchlist.';
+}
 function init(){
-  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),xy:project(...ORTE[f.id]),keywords:keywords(f)})), $=id=>document.getElementById(id);
+  // Die Sprache steht seit dem kurzen Skript im Kopf von index.html fest.
+  if(document.documentElement.lang==='en'){english();translatePage()}
+  document.documentElement.classList.add('ready');
+  // Der Titel in der jeweils anderen Sprache ist ebenfalls auffindbar.
+  const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),xy:project(...ORTE[f.id]),keywords:keywords(f)+' '+searchable(f.german?.title||globalThis.ENGLISCH[f.id][0])})), $=id=>document.getElementById(id);
   // Im Netz erscheinen nur die Vorschauen von MoviePosterDB; alle Motive zeigt nur die lokale Datei.
   const local=location.protocol==='file:';
   const SITE='https://normannormalmann.github.io/history-run-moviedb/';
@@ -139,6 +176,7 @@ function init(){
   document.querySelectorAll('[data-icon]').forEach(x=>x.innerHTML=icon(x.dataset.icon));
   const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
+  const titles=n=>t('Titel',n===1?'title':'titles');
   const pressed=(e,n)=>e.setAttribute('aria-pressed',String(n));
   const progress=()=>({version:1,seen:[...seen],saved:[...saved],view,images});
   // Ein anderer Tab kann inzwischen etwas geändert haben. Der gespeicherte Stand gilt, solange Speichern klappt.
@@ -155,7 +193,7 @@ function init(){
   });
   function persist(){
     try{localStorage.setItem(storeKey,JSON.stringify(progress()));ok=true}
-    catch{ok=false;toast('Nur in dieser Sitzung gespeichert. Export über die Einstellungen möglich.')}
+    catch{ok=false;toast(t('Nur in dieser Sitzung gespeichert. Export über die Einstellungen möglich.','Saved for this session only. You can export from the settings.'))}
   }
   function toast(msg){
     // Über einem offenen Fenster ist nur sichtbar, was in ihm liegt.
@@ -167,8 +205,8 @@ function init(){
     const show=images==='all'||(images==='mpdb'&&f.provider==='MoviePosterDB');
     return '<span class="poster'+(detail?' contain':'')+'" style="--crop:'+(34+f.id*17%63)+'%">'+
       '<span class="fallback" aria-hidden="true"><small>'+pad(f.pos)+' / '+list.length+'</small><i></i><strong>'+esc(f.title)+'</strong><small>'+f.year+'</small></span>'+
-      (show?'<img loading="'+(detail?'eager':'lazy')+'" decoding="async" src="'+esc(f.poster)+'" alt="'+esc('Plakat oder Cover zu '+f.title)+'">':'')+
-      (detail?'':'<span class="vignette"></span><span class="tagNo">'+pad(f.pos)+'</span>'+(f.short?'<span class="spark" title="Kurzroute">'+icon('spark')+'</span>':''))+'</span>';
+      (show?'<img loading="'+(detail?'eager':'lazy')+'" decoding="async" src="'+esc(f.poster)+'" alt="'+esc(t('Plakat oder Cover zu ','Poster or cover for ')+f.title)+'">':'')+
+      (detail?'':'<span class="vignette"></span><span class="tagNo">'+pad(f.pos)+'</span>'+(f.short?'<span class="spark" title="'+t('Kurzroute','Short route')+'">'+icon('spark')+'</span>':''))+'</span>';
   }
   function ready(img){
     if(img.naturalWidth>0){
@@ -182,18 +220,18 @@ function init(){
       <span class="stamp" aria-hidden="true">${yearLabel(f)}</span>
       <h3 class="cardHead"><button class="tile" data-action="detail" aria-label="${esc(f.title)}" aria-describedby="p${f.id} m${f.id}">${art(f)}
       <span class="caption"><span class="year" id="p${f.id}">${esc(f.period)}</span><span class="cardTitle">${esc(f.title)}</span>
-      <span class="small" id="m${f.id}">${f.format==='f'?'Film':'Serie'} · ${f.year} · ${esc(f.place)}</span>
+      <span class="small" id="m${f.id}">${f.format==='f'?'Film':t('Serie','Series')} · ${f.year} · ${esc(f.place)}</span>
       <span class="description">${esc(f.about)}</span></span></button></h3>
-      <button class="bookmark" data-action="save" aria-pressed="${saved.has(f.id)}" aria-label="${esc(f.title)} merken" title="Merkliste">${icon('save')}</button>
-      <button class="watch" data-action="seen" aria-pressed="${seen.has(f.id)}" aria-label="${esc(f.title)} als gesehen markieren" title="Gesehen">${icon('check')}</button>
-      ${link(f.credit,'Bild · '+f.provider,'origin')}</article>`;
+      <button class="bookmark" data-action="save" aria-pressed="${saved.has(f.id)}" aria-label="${esc(t(f.title+' merken','Add '+f.title+' to watchlist'))}" title="${t('Merkliste','Watchlist')}">${icon('save')}</button>
+      <button class="watch" data-action="seen" aria-pressed="${seen.has(f.id)}" aria-label="${esc(t(f.title+' als gesehen markieren','Mark '+f.title+' as watched'))}" title="${t('Gesehen','Watched')}">${icon('check')}</button>
+      ${link(f.credit,t('Bild','Image')+' · '+f.provider,'origin')}</article>`;
   }
   function count(){
     $('total').textContent=seen.size;$('marked').textContent=saved.size;
     $('arc').style.strokeDasharray=(100*seen.size/list.length)+' 100';
-    $('startText').textContent=seen.size===list.length?'Alle gesehen':seen.size?'Weitersehen':'Reise beginnen';
+    $('startText').textContent=seen.size===list.length?t('Alle gesehen','All watched'):seen.size?t('Weitersehen','Continue'):t('Reise beginnen','Start the journey');
     pressed($('shelf'),state.shelf==='saved');pressed($('seenList'),state.shelf==='seen');
-    $('seenList').setAttribute('aria-label',seen.size+' von '+list.length+' gesehen. Gesehene Titel öffnen');
+    $('seenList').setAttribute('aria-label',t(seen.size+' von '+list.length+' gesehen. Gesehene Titel öffnen',seen.size+' of '+list.length+' watched. Open watched titles'));
   }
   function render(){
     visible=selectCatalog(list,state,seen,saved);
@@ -203,14 +241,14 @@ function init(){
     pressed($('grid'),view==='grid');pressed($('rows'),view==='rows');pressed($('mapView'),view==='map');
     $('results').className=view==='rows'?'rows':'grid';
     $('eras').querySelectorAll('button').forEach((el,i)=>pressed(el,i===state.chapter));
-    const label=state.shelf==='seen'?'Gesehen':state.shelf==='saved'?'Merkliste':state.route==='world'?'Weltreise':state.route==='short'?'Kurzroute':state.route==='nap'?'Napoleon bis 1848':'Chronologisch';
-    $('result').textContent=label+(state.region?' · '+REGIONS[state.region]:'')+' · '+visible.length+' Titel';
+    const label=state.shelf==='seen'?t('Gesehen','Watched'):state.shelf==='saved'?t('Merkliste','Watchlist'):state.route==='world'?t('Weltreise','World tour'):state.route==='short'?t('Kurzroute','Short route'):state.route==='nap'?t('Napoleon bis 1848','Napoleon to 1848'):t('Chronologisch','Chronological');
+    $('result').textContent=label+(state.region?' · '+REGIONS[state.region]:'')+' · '+visible.length+' '+titles(visible.length);
     $('reset').hidden=Object.keys(base).every(k=>state[k]===base[k]);
     $('empty').hidden=visible.length!==0;
     [$('emptyHeading').textContent,$('emptyText').textContent]=
-      state.shelf==='saved'&&!saved.size?['Deine Merkliste ist leer','Mit dem Lesezeichen am Plakat merkst du dir einen Titel.']:
-      state.shelf==='seen'&&!seen.size?['Noch nichts gesehen','Mit dem Häkchen am Plakat markierst du einen Titel als gesehen.']:
-      ['Keine Treffer','Probiere eine andere Epoche oder setze die Filter zurück.'];
+      state.shelf==='saved'&&!saved.size?[t('Deine Merkliste ist leer','Your watchlist is empty'),t('Mit dem Lesezeichen am Plakat merkst du dir einen Titel.','Use the bookmark on a poster to save a title.')]:
+      state.shelf==='seen'&&!seen.size?[t('Noch nichts gesehen','Nothing watched yet'),t('Mit dem Häkchen am Plakat markierst du einen Titel als gesehen.','Use the tick on a poster to mark a title as watched.')]:
+      [t('Keine Treffer','No matches'),t('Probiere eine andere Epoche oder setze die Filter zurück.','Try another era or reset the filters.')];
     $('results').innerHTML=view==='map'?'':CHAPTERS.map(([title,span],idx)=>{
       const films=visible.filter(f=>f.chapter===idx+1);
       return films.length?`<section class="chapter"><div class="chapterHead"><span class="eraNo">${pad(idx+1)}</span><h2>${title}</h2><span class="period">${span}</span></div><div class="tiles">${films.map(card).join('')}</div></section>`:'';
@@ -378,7 +416,7 @@ function init(){
     }).join('');
     $('mapLabel').innerHTML='<b>'+yearLabel(f)+'</b> '+esc(f.title);
     $('mapPlace').textContent=f.place;
-    $('mapInfo').textContent=group?group.length+' Titel an dieser Stelle':films.length>1?'Dieser Titel und die nächsten '+(films.length-1):'Letzter Titel der Auswahl';
+    $('mapInfo').textContent=group?group.length+t(' Titel an dieser Stelle',' titles at this spot'):films.length>1?t('Dieser Titel und die nächsten ','This title and the next ')+(films.length-1):t('Letzter Titel der Auswahl','Last title in the selection');
     $('mapPrev').disabled=i<1;$('mapNext').disabled=i===visible.length-1;
     mark(f,group?f:films[films.length-1]);
     clearTimeout(paint);
@@ -421,7 +459,7 @@ function init(){
     tip.hidden=!films.length||(films.length===1&&films[0]===spot);
     $('mapSvg').style.cursor=films.length?'pointer':'';
     if(tip.hidden)return;
-    tip.innerHTML=films.length>1?'<b>'+films.length+' Titel</b> '+esc(films[0].place):'<b>'+yearLabel(films[0])+'</b> '+esc(films[0].title);
+    tip.innerHTML=films.length>1?'<b>'+films.length+' '+titles(films.length)+'</b> '+esc(films[0].place):'<b>'+yearLabel(films[0])+'</b> '+esc(films[0].title);
     pin(tip,onScreen(films[0]));
   };
   $('mapSvg').onpointerup=e=>{
@@ -440,7 +478,7 @@ function init(){
     $('eras').scrollLeft=0;
     if(jump)$('programm').scrollIntoView();
   }
-  $('eras').innerHTML=['Alle Epochen',...CHAPTERS.map(a=>a[0])].map((s,i)=>'<button data-ch="'+i+'">'+s+'<small>'+list.filter(x=>!i||x.chapter===i).length+'</small></button>').join('');
+  $('eras').innerHTML=[t('Alle Epochen','All eras'),...CHAPTERS.map(a=>a[0])].map((s,i)=>'<button data-ch="'+i+'">'+s+'<small>'+list.filter(x=>!i||x.chapter===i).length+'</small></button>').join('');
   $('eras').onclick=e=>{
     const b=e.target.closest('button');if(!b)return;
     state.chapter=+b.dataset.ch;if(state.route==='nap')state.route='all';
@@ -462,7 +500,7 @@ function init(){
   };
   $('lucky').onclick=()=>{
     const fresh=visible.filter(f=>!seen.has(f.id)),pool=fresh.length?fresh:visible;
-    if(!pool.length){toast('Für diese Filter gibt es keinen Titel.');return}
+    if(!pool.length){toast(t('Für diese Filter gibt es keinen Titel.','There is no title for these filters.'));return}
     detailList=[...visible];detail(pool[Math.floor(Math.random()*pool.length)]);
   };
   $('reset').onclick=$('all').onclick=()=>reset({},true);
@@ -510,10 +548,10 @@ function init(){
     const pair=PAIRS.find(([a,b])=>a===f.id||b===f.id);
     if(!pair)return '';
     const [a,b,theme,question]=pair, other=byId(a===f.id?b:a);
-    return `<aside class="counter"><div class="eyebrow">Perspektivwechsel</div>
+    return `<aside class="counter"><div class="eyebrow">${t('Perspektivwechsel','Change of perspective')}</div>
       <h3>${esc(theme)}</h3><p>${esc(question)}</p>
       <button id="companion" data-to="${other.id}">${esc(other.title)} ${icon('forward')}</button>
-      <button id="pairIndex">Alle Doppelabende</button></aside>`;
+      <button id="pairIndex">${t('Alle Doppelabende','All double bills')}</button></aside>`;
   }
   // Jeder Titel hat eine eigene Adresse. Die Zurück-Taste schließt das Fenster.
   const address=f=>'#film-'+f.id;
@@ -527,35 +565,41 @@ function init(){
     else if($('modal').open)$('modal').close();
   }
   addEventListener('popstate',follow);
+  // Ohne Sprachangabe, damit die Seite beim Empfänger in dessen Sprache erscheint.
   async function share(f){
-    const url=(local?SITE:location.href.split('#')[0])+address(f);
+    const url=(local?SITE:location.origin+location.pathname)+address(f);
     try{
       if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title:f.title,url});
-      else{await navigator.clipboard.writeText(url);toast('Link kopiert.')}
+      else{await navigator.clipboard.writeText(url);toast(t('Link kopiert.','Link copied.'))}
     }catch(e){if(e.name!=='AbortError')toast(url)}
+  }
+  function streams(f){
+    const find=encodeURIComponent(f.title),[speech,land='']=navigator.language.split('-');
+    if(LANG==='de'||speech==='de')return 'https://www.justwatch.com/de/Suche?q='+find;
+    return 'https://www.justwatch.com/'+({GB:'uk',IE:'ie',CA:'ca',AU:'au',NZ:'nz',IN:'in',ZA:'za'}[land.toUpperCase()]||'us')+'/search?q='+find;
   }
   function detail(f){
     active=f;remember(f);
     const pos=detailList.indexOf(f);
     open(`<div class="detail">
-      <div class="detailArt">${art(f,true)}<div class="credit">${link(f.credit,'Bild · '+f.provider)}<br>© Plakat oder Cover beim jeweiligen Rechteinhaber.</div></div>
+      <div class="detailArt">${art(f,true)}<div class="credit">${link(f.credit,t('Bild','Image')+' · '+f.provider)}<br>${t('© Plakat oder Cover beim jeweiligen Rechteinhaber.','© Poster or cover: respective rights holder.')}</div></div>
       <div class="detailText"><div class="eyebrow">${pad(f.pos)} · ${esc(f.period)}</div>
-      <div class="mini" aria-hidden="true"><div class="ticks">${ticks(x=>x.chapter===f.chapter,'<b style="left:'+f.x+'%"></b>')}</div><span>vor 20.000 J.</span><span>${CHAPTERS[f.chapter-1][0]}</span><span>heute</span></div>
+      <div class="mini" aria-hidden="true"><div class="ticks">${ticks(x=>x.chapter===f.chapter,'<b style="left:'+f.x+'%"></b>')}</div><span>${t('vor 20.000 J.','20,000 y. ago')}</span><span>${CHAPTERS[f.chapter-1][0]}</span><span>${t('heute','today')}</span></div>
       <h2 id="modalHeading">${esc(f.title)}</h2>
-      <div class="small">${f.also?'<i>'+esc(f.also)+'</i><br>':''}${esc(f.place)} · ${fmt(f)}${f.short?' · Kurzroute':''}<br>${esc(f.by)}</div>
+      <div class="small">${f.also?'<i>'+esc(f.also)+'</i><br>':''}${esc(f.place)} · ${fmt(f)}${f.short?' · '+t('Kurzroute','Short route'):''}<br>${esc(f.by)}</div>
       <p>${esc(f.about)}</p>
       <div class="actions">
-        <button class="glass ${saved.has(f.id)?'saved':''}" id="saveOne" aria-pressed="${saved.has(f.id)}">${icon('save')}${saved.has(f.id)?'Gemerkt':'Merken'}</button>
-        <button class="glass" id="seeOne" aria-pressed="${seen.has(f.id)}">${icon('check')}${seen.has(f.id)?'Gesehen':'Als gesehen markieren'}</button>
+        <button class="glass ${saved.has(f.id)?'saved':''}" id="saveOne" aria-pressed="${saved.has(f.id)}">${icon('save')}${saved.has(f.id)?t('Gemerkt','Saved'):t('Merken','Save')}</button>
+        <button class="glass" id="seeOne" aria-pressed="${seen.has(f.id)}">${icon('check')}${seen.has(f.id)?t('Gesehen','Watched'):t('Als gesehen markieren','Mark as watched')}</button>
       </div>
       <div class="actions where">
-        ${link('https://www.justwatch.com/de/Suche?q='+encodeURIComponent(f.title),'Wo läuft das? JustWatch')}
-        ${link('https://www.youtube.com/results?search_query='+encodeURIComponent((f.also||f.title)+' '+f.year),'YouTube')}
-        <button id="share">Link teilen</button>
+        ${link(streams(f),t('Wo läuft das? JustWatch','Where to watch? JustWatch'))}
+        ${link('https://www.youtube.com/results?search_query='+encodeURIComponent(t(f.also||f.title,f.title)+' '+f.year),'YouTube')}
+        <button id="share">${t('Link teilen','Share link')}</button>
       </div>
       <div class="note"><strong>${LENSES[f.lens]}</strong><p>${esc(f.history)}</p></div>
       <div class="links">${f.sources.map((s,i)=>link(s,(i+1)+' · '+new URL(s).hostname.replace(/^www\./,''))).join('')}</div>${pairLink(f)}</div></div>
-      <div class="pager"><button id="prev" ${pos<1?'disabled':''}>${icon('back')}Zurück</button><span class="small">${pos+1} / ${detailList.length}</span><button id="next" ${pos===detailList.length-1?'disabled':''}>Weiter ${icon('forward')}</button></div>`);
+      <div class="pager"><button id="prev" ${pos<1?'disabled':''}>${icon('back')}${t('Zurück','Back')}</button><span class="small">${pos+1} / ${detailList.length}</span><button id="next" ${pos===detailList.length-1?'disabled':''}>${t('Weiter','Next')} ${icon('forward')}</button></div>`);
     $('share').onclick=()=>share(f);
     if($('companion')){
       $('companion').onclick=e=>{
@@ -606,10 +650,10 @@ function init(){
   const sheet=(title,html)=>open('<div class="sheet"><h2 id="modalHeading">'+title+'</h2>'+html+'</div>');
   function showPairs(current=0){
     active=null;
-    sheet('Doppelabende',`<p>${PAIRS.length} Perspektivwechsel für deine Filmzeitreise. Öffne einen der beiden Titel. Am Ende seiner Einordnung kannst du direkt zum anderen wechseln.</p>
+    sheet(t('Doppelabende','Double bills'),`<p>${PAIRS.length} ${t('Perspektivwechsel für deine Filmzeitreise. Öffne einen der beiden Titel. Am Ende seiner Einordnung kannst du direkt zum anderen wechseln.','changes of perspective for your journey. Open either title. At the end of its page you can switch straight to the other one.')}</p>
       <div class="pairs">${PAIRS.map(([a,b,theme,question],i)=>`
         <section class="pair">
-          <div class="eyebrow">Doppelabend ${pad(i+1)}</div><h3>${esc(theme)}</h3>
+          <div class="eyebrow">${t('Doppelabend','Double bill')} ${pad(i+1)}</div><h3>${esc(theme)}</h3>
           <p>${esc(question)}</p>
           <div>${[a,b].map(id=>{
             const f=byId(id);
@@ -628,7 +672,19 @@ function init(){
     }
   }
   $('pairMenu').onclick=()=>showPairs();
-  $('info').onclick=()=>sheet('Über die Auswahl',`
+  $('info').onclick=()=>LANG==='en'?sheet('About the selection',`
+    <p>The route follows the historical focus of each story. Long biographies and flashbacks overlap. The year below a title is the year of release.</p>
+    <p>The <b>world tour</b> shows all ${list.filter(f=>f.id>100).length} titles added later, with a focus on Africa, Asia and South America. The region filter covers the whole selection and looks at settings and the perspectives being told. A title can belong to several regions. Country of production and point of view may differ.</p>
+    <p>The <b>short route</b> contains the 30 original recommendations, marked with a star. Each <b>double bill</b> links two stories about the same event or a shared theme.</p>
+    <p>The selection consists of feature films and scripted series. Most were made since 2000. Older classics are included for subjects and countries with few recent titles. The two undated stories from Nunavut and Aotearoa have an approximate place on the timeline.</p>
+    <p>The <b>timeline</b> stays at the top as you scroll. Each line is a title. Tap or drag to jump to another time. The scale is compressed so that the crowded decades stay readable.</p>
+    <h3>How close to history?</h3>
+    <p><b>Real events</b> form the core of the story. Conversations, motives and individual characters may be invented.</p>
+    <p><b>Fictional story</b> means that an invented plot leads through a period. <b>Highly stylised</b> marks legends and especially free interpretations.</p>
+    <p>Open a title for historical context, sources and the image credit. The notes may give away plot points. Many of the linked sources are in German. Some works contain explicit violence or sexual violence.</p>
+    <p>The <b>world map</b> shows each title at one important location. If a story is set in several places or the place is only roughly known, the dot marks a typical spot. Modern borders are left out because they would be wrong for most eras. The outlines come from Natural Earth.</p>
+    <p>“Where to watch?” opens a search on JustWatch, with current offers to stream, rent and buy. Some older films are on YouTube, but not every upload is legal.</p>
+    <p>Use the arrow keys to move between titles. Escape closes the window. Press / to jump to the search.</p>`):sheet('Über die Auswahl',`
     <p>Die Route folgt dem historischen Schwerpunkt der Handlung. Lange Biografien und Rückblenden überschneiden sich. Unter dem Titel steht das Erscheinungsjahr der Produktion.</p>
     <p>Die <b>Weltreise</b> zeigt alle ${list.filter(f=>f.id>100).length} später ergänzten Titel. Ein Schwerpunkt liegt auf Afrika, Asien und Südamerika. Der Regionenfilter gilt für die gesamte Auswahl und orientiert sich an Handlungsorten und erzählten Perspektiven. Ein Titel kann zu mehreren Regionen gehören. Entstehungsland und Blickwinkel können voneinander abweichen.</p>
     <p>Die <b>Kurzroute</b> umfasst die 30 ursprünglichen Empfehlungen mit Stern. Die <b>Doppelabende</b> verbinden jeweils zwei Geschichten zum selben Ereignis oder zu einem gemeinsamen Thema.</p>
@@ -641,18 +697,18 @@ function init(){
     <p>Die <b>Weltkarte</b> zeigt jeden Titel an einem wichtigen Schauplatz. Spielt eine Geschichte an mehreren Orten oder ist der Ort nur grob bekannt, steht der Punkt an einer typischen Stelle. Heutige Staatsgrenzen fehlen, weil sie für die meisten Epochen falsch wären. Die Umrisse stammen von Natural Earth.</p>
     <p>„Wo läuft das?“ öffnet die Suche von JustWatch. Dort stehen aktuelle Angebote zum Streamen, Leihen und Kaufen. Auf YouTube liegen manche älteren Filme, aber nicht jeder Upload ist rechtmäßig.</p>
     <p>Mit den Pfeiltasten wechselst du zwischen Titeln. Escape schließt das Fenster. Mit / springst du in die Suche.</p>`);
-  $('credits').onclick=()=>sheet('Bildnachweise',`
-    <p>© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.</p>
-    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} kleine Vorschauen über ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. Die übrigen ${list.filter(f=>f.provider!=='MoviePosterDB').length} ${local?'Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen.':'Titel erscheinen hier als gestaltete Titelkarte. Der Link führt zu einer Fundstelle des Plakats.'} Das Panorama wurde für dieses Projekt mit OpenAI erstellt.</p>
-    <table><thead><tr><th>Titel</th><th>Bildquelle</th></tr></thead><tbody>${list.map(f=>'<tr><td>'+pad(f.pos)+' · '+esc(f.title)+'</td><td>'+link(f.credit,f.provider)+'</td></tr>').join('')}</tbody></table>`);
+  $('credits').onclick=()=>sheet(t('Bildnachweise','Image credits'),`
+    <p>${t('© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.','© Posters, covers and promotional images belong to their respective rights holders. The links lead to where the images were found. The sources named are not necessarily the rights holders.')}</p>
+    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} ${t('kleine Vorschauen über','small previews via')} ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. ${t('Die übrigen','The other')} ${list.filter(f=>f.provider!=='MoviePosterDB').length} ${local?t('Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen.','images come from the external sites linked below. Permission to republish these images has not been established.'):t('Titel erscheinen hier als gestaltete Titelkarte. Der Link führt zu einer Fundstelle des Plakats.','titles appear here as designed title cards. The link leads to a place where the poster can be found.')} ${t('Das Panorama wurde für dieses Projekt mit OpenAI erstellt.','The panorama was created for this project with OpenAI.')}</p>
+    <table><thead><tr><th>${t('Titel','Title')}</th><th>${t('Bildquelle','Image source')}</th></tr></thead><tbody>${list.map(f=>'<tr><td>'+pad(f.pos)+' · '+esc(f.title)+'</td><td>'+link(f.credit,f.provider)+'</td></tr>').join('')}</tbody></table>`);
   $('manage').onclick=()=>{
-    sheet('Fortschritt &amp; Einstellungen',`
-      <p>${ok?'Dein Fortschritt bleibt in diesem Browser, soweit lokaler Speicher verfügbar ist.':'Speichern ist momentan nur für diese Sitzung möglich.'} Über eine Sicherung kannst du deine Liste auf einen anderen Rechner mitnehmen.</p>
-      <div class="actions"><button id="download" class="primary">Sicherung speichern</button><button id="upload" class="glass">Sicherung einlesen</button><input id="import" type="file" accept=".json,application/json" hidden></div>
-      <p id="feedback" role="status">Beim Einlesen werden beide Listen zusammengeführt.</p>
-      <h3>Externe Bildquellen</h3>
-      <p>Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Ohne externe Bilder erscheinen gestaltete Titelkarten.</p>
-      <label class="choice"><select aria-label="Bildquellen" id="images">${local?'<option value="all">Alle externen Motive</option>':''}<option value="mpdb">Nur MoviePosterDB</option><option value="none">Nur lokale Titelkarten</option></select></label>`);
+    sheet(t('Fortschritt &amp; Einstellungen','Progress &amp; settings'),`
+      <p>${ok?t('Dein Fortschritt bleibt in diesem Browser, soweit lokaler Speicher verfügbar ist.','Your progress stays in this browser as long as local storage is available.'):t('Speichern ist momentan nur für diese Sitzung möglich.','Saving is currently possible for this session only.')} ${t('Über eine Sicherung kannst du deine Liste auf einen anderen Rechner mitnehmen.','With a backup you can take your list to another computer.')}</p>
+      <div class="actions"><button id="download" class="primary">${t('Sicherung speichern','Save backup')}</button><button id="upload" class="glass">${t('Sicherung einlesen','Load backup')}</button><input id="import" type="file" accept=".json,application/json" hidden></div>
+      <p id="feedback" role="status">${t('Beim Einlesen werden beide Listen zusammengeführt.','Loading a backup merges both lists.')}</p>
+      <h3>${t('Externe Bildquellen','External image sources')}</h3>
+      <p>${t('Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Ohne externe Bilder erscheinen gestaltete Titelkarten.','When posters load, the image server receives connection data such as your IP address. Without external images you see designed title cards.')}</p>
+      <label class="choice"><select aria-label="${t('Bildquellen','Image sources')}" id="images">${local?'<option value="all">'+t('Alle externen Motive','All external images')+'</option>':''}<option value="mpdb">${t('Nur MoviePosterDB','MoviePosterDB only')}</option><option value="none">${t('Nur lokale Titelkarten','Local title cards only')}</option></select></label>`);
     $('images').value=images;
     $('images').onchange=e=>{images=e.target.value;persist();render()};
     $('download').onclick=()=>{
@@ -666,10 +722,22 @@ function init(){
         if(file.size>100000)throw Error('Size');
         const p=parseProgress(list,JSON.parse(await file.text()));
         sync();seen=new Set([...seen,...p.seen]);saved=new Set([...saved,...p.saved]);persist();render();
-        $('feedback').textContent=seen.size+' gesehen · '+saved.size+' gemerkt';
-      }catch{if($('feedback'))$('feedback').textContent='Diese Datei ist keine gültige Sicherung.'}
+        $('feedback').textContent=seen.size+t(' gesehen · ',' watched · ')+saved.size+t(' gemerkt',' saved');
+      }catch{if($('feedback'))$('feedback').textContent=t('Diese Datei ist keine gültige Sicherung.','This file is not a valid backup.')}
     };
   };
+  // Beim Sprachwechsel lädt die Seite neu. Filter und Stelle auf der Karte bleiben erhalten, die Suche ist sprachabhängig.
+  const SWITCH='filmzeitreise.wechsel';
+  Object.assign($('language'),t({href:'?lang=en',textContent:'EN',lang:'en',title:'English version'},{href:'?lang=de',textContent:'DE',lang:'de',title:'Deutsche Fassung'}));
+  $('language').setAttribute('aria-label',$('language').title);
+  $('language').onclick=()=>{
+    try{sessionStorage.setItem(SWITCH,JSON.stringify({state:{...state,search:''},spot:spot?.id}))}catch{}
+  };
+  try{
+    const kept=JSON.parse(sessionStorage.getItem(SWITCH));
+    sessionStorage.removeItem(SWITCH);
+    if(kept){state={...base,...kept.state};spot=byId(kept.spot)||null}
+  }catch{}
   render();
   // Direkt aufgerufener Titel: Beim Schließen bleibt die Seite offen.
   if(/^#film-/.test(location.hash)){try{history.replaceState({film:'direct'},'')}catch{}follow()}

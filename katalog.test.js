@@ -1,8 +1,10 @@
 'use strict';
+const fs=require('node:fs');
 const test=require('node:test');
 const assert=require('node:assert/strict');
 require('./katalog.js');
-const {timePos,yearLabel,CHAPTERS,LENSES,REGIONS,PAIRS,keywords,selectCatalog,parseProgress}=require('./app.js');
+require('./englisch.js');
+const {english,timePos,yearLabel,CHAPTERS,LENSES,REGIONS,PAIRS,keywords,selectCatalog,parseProgress}=require('./app.js');
 const {project,ORTE,LAND}=require('./karte.js');
 const films=globalThis.FILME.map(f=>({...f,keywords:keywords(f)}));
 const pick=(extra={},seen=[],saved=[])=>selectCatalog(films,{search:'',route:'all',...extra},new Set(seen),new Set(saved));
@@ -111,4 +113,32 @@ test('Jeder Doppelabend verknüpft zwei verschiedene, auffindbare Titel',()=>{
   }
   assert.ok(PAIRS.some(([a,b])=>a===102 && b===147));
   assert.ok(PAIRS.some(([a,b])=>a===115 && b===116));
+});
+// Stellt den Katalog um und muss deshalb zuletzt laufen.
+test('Die englische Fassung ist vollständig',()=>{
+  const page=fs.readFileSync(__dirname+'/index.html','utf8').replace(/<script>[^]*?<\/script>/g,'').replace(/^[^]*<body/,'<body').replace(/<noscript>.*?<\/noscript>/,'').replace(/&amp;/g,'&');
+  const texts=[...page.matchAll(/>([^<>]+)</g),...page.matchAll(/(?:aria-label|title|placeholder)="([^"]+)"/g)].map(m=>m[1].trim().replace(/\s+/g,' ')).filter(s=>/\p{L}{2}/u.test(s));
+  const same=['Filmzeitreise','EN','English version'];
+  assert.deepEqual([...new Set(texts)].filter(s=>!same.includes(s)&&!ENGLISCH_TEXT[s]),[]);
+  assert.deepEqual(Object.keys(ENGLISCH).map(Number),films.map(f=>f.id).sort((a,b)=>a-b));
+  assert.equal(ENGLISCH_PAARE.length,PAIRS.length);
+  english();
+  const list=globalThis.FILME;
+  assert.equal(new Set(list.map(f=>f.title)).size,237);
+  const german=/[„]|\b(der|und|ist|nicht|eine|Jh|heutiges|Staffel|Folgen|mit)\b/;
+  for(const [i,f] of list.entries()){
+    for(const key of ['title','by','period','place','about','history'])assert.ok(f[key]?.trim(),f.id+' '+key);
+    for(const key of ['by','period','place','about','history'])assert.doesNotMatch(f[key],german,f.id+' '+key);
+    assert.equal(f.by.match(/\d{4}/)[0],films[i].by.match(/\d{4}/)[0],f.title);
+    // Jahreszahlen dürfen beim Übersetzen nicht verloren gehen.
+    for(const key of ['period','about','history'])assert.deepEqual((f[key].match(/\d{4}/g)||[]).sort(),(films[i][key].match(/\d{4}/g)||[]).sort(),f.id+' '+key);
+  }
+  for(const [,,theme,question] of PAIRS)assert.doesNotMatch(theme+question,german);
+  assert.doesNotMatch([...CHAPTERS.flat(),...Object.values(REGIONS),...Object.values(LENSES)].join(' '),/[äöü]|\bum\b/);
+  const label=id=>String(yearLabel(list.find(f=>f.id===id)));
+  assert.deepEqual([1,5,9,17,31,101,178,237,12,3,162].map(label),['20,000 y. ago','480 BC','AD 9','11th c.','1620s','undated','1904','today','c. 391','14th c. BC','c. '+Math.round(films.find(f=>f.id===162).when/5)*5]);
+  for(const f of list)assert.doesNotMatch(label(f.id),/undefined|Jh|Chr|um |er$/);
+  const english_=list.map(f=>({...f,keywords:keywords(f)}));
+  const found=search=>selectCatalog(english_,{search,route:'all'},new Set(),new Set()).map(f=>f.id);
+  assert.ok(found('Downfall').includes(71));assert.ok(found('Southeast Asia').includes(118));
 });

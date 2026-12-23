@@ -1,5 +1,7 @@
 # Filmzeitreise
 
+Deutsch · [English](README.en.md)
+
 ![Ein Reisender blickt über ein Tal mit Pyramiden, römischen Bögen und einer modernen Skyline.](panorama.png)
 
 Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enthält **210 Spielfilme und 27 Serien oder Mehrteiler**. Die meisten Produktionen stammen aus der Zeit ab 2000. Dazu kommen ältere Klassiker, vor allem aus Afrika, Asien und Südamerika. Dokumentarfilme sind ausgenommen. Als zeitlicher Anker dient jeweils der Schwerpunkt der Handlung.
@@ -10,6 +12,7 @@ Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enth
 
 Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt die 74 Vorschauen von MoviePosterDB und sonst gestaltete Titelkarten. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
 
+- **EN** oben rechts stellt die Seite auf Englisch um, **DE** zurück auf Deutsch. Beim ersten Besuch entscheidet die Sprache des Browsers.
 - Der **Zeitstrahl** bleibt beim Scrollen oben stehen und zeigt, in welcher Zeit du gerade bist. Ein Tippen oder Ziehen springt in eine andere Zeit. Mit den Pfeiltasten geht es Reihe für Reihe weiter.
 - Die **Weltkarte** (Globus neben der Ansichtsauswahl) zeigt jeden Titel an einem wichtigen Schauplatz. Beim Ziehen am Zeitstrahl wandert die Reise über die Karte. Mit einem Regionenfilter zoomt sie auf das Gebiet.
 - **Was schauen wir heute?** öffnet einen zufälligen ungesehenen Titel, passend zu den gesetzten Filtern.
@@ -41,13 +44,14 @@ Fortschritt und Merkliste speichert der Browser lokal. Unter **Fortschritt & Ein
 | Datei | Aufgabe |
 | --- | --- |
 | `katalog.js` | Titel, historische Anmerkungen, Quellen, Bildadressen und feste IDs |
+| `englisch.js` | Englische Titel, Texte und Beschriftungen |
 | `app.js` | Filter, Epochen, Ansichten, Merkliste, Fortschritt und Datensicherung |
 | `index.html`, `stil.css` | Seitenstruktur und Layout für Desktop und Smartphone |
 | `karte.js` | Umrisse der Weltkarte ([Natural Earth](https://www.naturalearthdata.com/), gemeinfrei) und ein Schauplatz je Titel |
 | `panorama.png`, `blende.svg` | Eigenes Titelmotiv und Markenzeichen |
 | `katalog.test.js` | Daten- und Funktionstests |
 | `build.js` | Erzeugt eine einzelne HTML-Datei mit den lokalen Ressourcen |
-| `readme.js` | Schreibt den Katalog in dieser README und die Tabelle der Bildnachweise neu |
+| `readme.js` | Schreibt den Katalog in beiden README-Dateien und die Tabelle der Bildnachweise neu |
 
 ## Entwicklung
 
