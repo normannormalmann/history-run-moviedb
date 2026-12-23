@@ -267,3 +267,8 @@ dialog h2{font-size:clamp(27px,3vw,40px);line-height:1.1;letter-spacing:-.035em;
  .rows .bookmark{top:40px}.rows .watch{top:82px}
 }
 @media print{#timeline{display:none!important}.stamp{color:#141414}}
+/* Nur die erste Reihe eines Kapitels braucht Platz für die Überschrift. */
+@media(max-width:1210px){.grid .card:nth-child(n+6){scroll-margin-top:112px}}
+@media(max-width:1020px){.grid .card:nth-child(n+5){scroll-margin-top:112px}}
+@media(max-width:800px){.grid .card:nth-child(n+4){scroll-margin-top:112px}}
+@media(max-width:620px){.grid .card:nth-child(n+3){scroll-margin-top:112px}}
