@@ -437,7 +437,8 @@ globalThis.FILME = [
     "lens": "m",
     "period": "Inuit-Legende · undatiert",
     "place": "Igloolik, Nunavut · Kanada",
-    "title": "Atanarjuat – The Fast Runner",
+    "title": "Atanarjuat – Die Legende vom schnellen Läufer",
+    "also": "Atanarjuat: The Fast Runner",
     "by": "Zacharias Kunuk · 2001",
     "about": "Ein Streit um eine Heirat entzweit eine kleine Gemeinschaft. Atanarjuat flieht über das Eis. Bei seiner Rückkehr steht die Frage im Raum, ob die Rache je enden kann.",
     "history": "Zacharias Kunuk und sein Inuit-Team erzählen auf Inuktitut eine in Igloolik überlieferte Legende. Der Platz in der Zeitreise ist eine Annäherung. Ein bestimmtes Jahr ist nicht überliefert.",
@@ -451,7 +452,6 @@ globalThis.FILME = [
     "credit": "https://www.imdb.com/title/tt0285441/reviews/",
     "provider": "imdb.com",
     "regions": [],
-    "also": "Atanarjuat – Die Legende vom schnellen Läufer",
     "when": 1000
   },
   {
@@ -786,7 +786,8 @@ globalThis.FILME = [
     "lens": "m",
     "period": "1516",
     "place": "Algier · heutiges Algerien",
-    "title": "Die letzte Königin – La dernière reine",
+    "title": "The Last Queen",
+    "also": "La dernière reine",
     "by": "Adila Bendimerad und Damien Ounouri · 2022",
     "about": "Algier ruft den Korsaren Arudsch zu Hilfe. Als er selbst nach der Macht greift, muss Königin Zaphira entscheiden, wie sie ihren Sohn und ihre Stellung schützen kann.",
     "history": "Das algerische Regieduo verbindet die Machtkämpfe um Algier mit der sagenhaften Zaphira. Schon die Überlieferung der Königin lässt viel Spielraum.",
@@ -801,7 +802,6 @@ globalThis.FILME = [
     "regions": [
       "af"
     ],
-    "also": "The Last Queen",
     "when": 1516
   },
   {
@@ -935,7 +935,7 @@ globalThis.FILME = [
     "lens": "z",
     "period": "Mitte des 16. Jh.",
     "place": "Küste des heutigen Brasilien",
-    "title": "Wie schmackhaft war mein kleiner Franzose",
+    "title": "Mein kleiner Franzose war sehr lecker",
     "also": "Como era gostoso o meu francês",
     "by": "Nelson Pereira dos Santos · 1971",
     "about": "Ein Franzose gerät in die Gefangenschaft der Tupinambá. Er lebt monatelang mit ihnen, bekommt eine Frau und weiß doch, dass er am Ende verspeist werden soll.",
@@ -1035,7 +1035,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "1597",
     "place": "Meerenge von Myeongnyang · Korea",
-    "title": "The Admiral – Roaring Currents",
+    "title": "Der Admiral – Roaring Currents",
+    "also": "Myeongnyang",
     "by": "Kim Han-min · 2014",
     "about": "Eine winzige koreanische Flotte erwartet einen übermächtigen japanischen Gegner. Admiral Yi Sun-sin setzt auf die Strömung und muss zuerst die eigenen Männer zum Bleiben bewegen.",
     "history": "Die Seeschlacht von Myeongnyang ist historisch. Der südkoreanische Film stellt Yis Führung in den Mittelpunkt und steigert den Kampf zum Heldenepos.",
@@ -1050,7 +1051,6 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Myeongnyang",
     "when": 1597
   },
   {
@@ -1706,7 +1706,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "ab 1810",
     "place": "Venezuela und nördliches Südamerika",
-    "title": "Libertador – The Liberator",
+    "title": "The Liberator",
+    "also": "Libertador",
     "by": "Alberto Arvelo · 2013",
     "about": "Simón Bolívar lässt sein privilegiertes Leben hinter sich und führt Armeen gegen die spanische Kolonialmacht. Die Frage, was die Länder danach zusammenhalten soll, zerreißt sein Bündnis.",
     "history": "Die venezolanisch-spanische Produktion folgt Bolívars Vision. Viele regionale Bewegungen und Mitstreiter treten hinter der Figur des Befreiers zurück.",
@@ -2256,7 +2257,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "1881",
     "place": "Theben · Ägypten",
-    "title": "Al-Mummia – The Night of Counting the Years",
+    "title": "Al-Mummia",
+    "also": "The Night of Counting the Years",
     "by": "Shadi Abdel Salam · 1969",
     "about": "Nach dem Tod seines Vaters erfährt Wanis, wovon sein Stamm lebt. Die Familie verkauft Schätze aus einem geheimen Versteck mit Pharaonenmumien.",
     "history": "Die Familie Abd el-Rassul und das 1881 geborgene Mumienversteck bei Deir el-Bahari sind belegt. Wanis und sein Gewissenskonflikt sind gestaltet.",
@@ -2579,7 +2581,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "1901",
     "place": "Feuerland · Chile und Argentinien",
-    "title": "Die Siedler – Los colonos",
+    "title": "Colonos",
+    "also": "Los colonos · Die Siedler",
     "by": "Felipe Gálvez · 2023",
     "about": "Drei Männer sollen für einen Schafzüchter einen Weg zum Atlantik finden. Der Schütze Segundo erlebt, was es für die Selk’nam bedeutet, wenn ihr Land zur Weide erklärt wird.",
     "history": "Der chilenische Western folgt zunächst den Männern im Dienst des Großgrundbesitzers. Die Expedition ist fiktional. Die systematische Verfolgung der Selk’nam ist historisch belegt.",
@@ -2594,7 +2597,6 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "The Settlers",
     "when": 1901
   },
   {
@@ -2907,7 +2909,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "1922",
     "place": "Vietnam · Französisch-Indochina",
-    "title": "The Rebel – Dòng máu anh hùng",
+    "title": "The Rebel",
+    "also": "Dòng máu anh hùng",
     "by": "Charlie Nguyễn · 2007",
     "about": "Ein vietnamesischer Agent jagt für die französische Kolonialverwaltung Widerstandskämpfer. Als er die Tochter eines ihrer Anführer kennenlernt, gerät seine Loyalität ins Wanken.",
     "history": "Das vietnamesische Martial-Arts-Kino macht aus dem antikolonialen Widerstand eine Spionagegeschichte. Die Kämpfe und der Seitenwechsel des Agenten sind erfunden.",
@@ -3033,7 +3036,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "1931",
     "place": "Westaustralien",
-    "title": "Long Walk Home – Rabbit-Proof Fence",
+    "title": "Long Walk Home",
+    "also": "Rabbit-Proof Fence",
     "by": "Phillip Noyce · 2002",
     "about": "Die Behörden nehmen Molly, Daisy und Gracie ihren Familien weg. Die Mädchen fliehen und orientieren sich auf dem Weg nach Hause an einem endlosen Kaninchenzaun.",
     "history": "Mollys Tochter Doris Pilkington Garimara schrieb die Familiengeschichte auf. Der Film verdichtet die Flucht. Die drei Mädchen gehören zu den „Stolen Generations“, indigenen Kindern, die australische Behörden ihren Familien entrissen.",
@@ -3108,7 +3112,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "Dezember 1937",
     "place": "Nanjing · China",
-    "title": "City of Life and Death – Nanking! Nanking!",
+    "title": "City of Life and Death",
+    "also": "Nanjing! Nanjing!",
     "by": "Lu Chuan · 2009",
     "about": "Nach dem Einmarsch der japanischen Armee suchen Zivilisten Schutz in einer internationalen Zone. Die Kamera folgt Menschen in den Straßen, einer Lehrerin und einem japanischen Soldaten.",
     "history": "Lu Chuan inszeniert das Massaker von Nanjing in Schwarz-Weiß. Die wechselnden Figuren führen durch ein reales Kriegsverbrechen. Der Film zeigt auch sexualisierte Gewalt.",
@@ -3123,7 +3128,6 @@ globalThis.FILME = [
     "regions": [
       "oa"
     ],
-    "also": "Nanjing! Nanjing!",
     "when": 1937
   },
   {
@@ -3354,7 +3358,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "um 1942",
     "place": "Casamance · Senegal",
-    "title": "Emitaï",
+    "title": "Emitaï – Gott des Donners",
+    "also": "Emitaï",
     "by": "Ousmane Sembène · 1971",
     "about": "Frankreich holt sich aus einem Dorf der Diola erst die jungen Männer und dann den Reis. Die Frauen verstecken die Ernte. Die Ältesten befragen ihre Götter.",
     "history": "Reisabgaben und Widerstand der Diola im Zweiten Weltkrieg sind belegt. Sembène zeigt, dass sich für das Dorf auch unter de Gaulle wenig ändert.",
@@ -3402,7 +3407,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "1943–1945",
     "place": "Nordafrika, Italien und Frankreich",
-    "title": "Tage des Ruhms – Indigènes",
+    "title": "Tage des Ruhms",
+    "also": "Indigènes",
     "by": "Rachid Bouchareb · 2006",
     "about": "Vier Männer aus Nordafrika kämpfen für ein Frankreich, das sie noch nie betreten haben. Schon bei der Verteilung des Essens erfahren sie, wie wenig die Armee sie als gleichwertig betrachtet.",
     "history": "Die Figuren sind erfunden. Ihr Weg erinnert an die Soldaten aus Frankreichs Kolonien, die an der Befreiung Europas beteiligt waren und in der Armee diskriminiert wurden.",
@@ -3418,7 +3424,6 @@ globalThis.FILME = [
       "af",
       "eu"
     ],
-    "also": "Days of Glory",
     "when": 1943
   },
   {
@@ -3480,7 +3485,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "November und Dezember 1944",
     "place": "Thiaroye bei Dakar · Senegal",
-    "title": "Camp de Thiaroye",
+    "title": "Camp der Verlorenen",
+    "also": "Camp de Thiaroye",
     "by": "Ousmane Sembène und Thierno Faty Sow · 1988",
     "about": "Westafrikanische Soldaten haben für Frankreich gekämpft und kehren aus deutscher Gefangenschaft heim. Im Lager warten sie auf ihren Sold.",
     "history": "Am 1. Dezember 1944 schossen französische Truppen auf die Heimkehrer. Wie viele starben, ist bis heute umstritten. Einzelne Figuren sind erfunden.",
@@ -4414,7 +4420,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "Ende der 1960er bis 1971",
     "place": "Ostpakistan · heutiges Bangladesch",
-    "title": "Matir Moina – The Clay Bird",
+    "title": "The Clay Bird",
+    "also": "Matir Moina",
     "by": "Tareque Masud · 2002",
     "about": "Der strenge Vater schickt Anu auf eine Koranschule. Dort findet er einen einzigen Freund. Draußen treibt das Land auf den Unabhängigkeitskrieg zu.",
     "history": "Tareque Masud verarbeitet seine eigene Kindheit. Bangladesch wurde 1971 nach einem Krieg mit Massenverbrechen der pakistanischen Armee unabhängig.",
@@ -4487,7 +4494,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "ab 1971",
     "place": "Rio de Janeiro · Brasilien",
-    "title": "Für immer hier – Ainda Estou Aqui",
+    "title": "Für immer hier",
+    "also": "Ainda Estou Aqui",
     "by": "Walter Salles · 2024",
     "about": "Eines Tages holen Männer Rubens Paiva aus dem Haus der Familie ab. Seine Frau Eunice versorgt fünf Kinder und fordert über Jahre eine Antwort auf die Frage, was mit ihrem Mann geschah.",
     "history": "Der Film basiert auf den Erinnerungen des Sohnes Marcelo Rubens Paiva. Er zeigt die brasilianische Militärdiktatur über das erzwungene Verschwinden eines Menschen und die Folgen für seine Familie.",
@@ -4502,7 +4510,6 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "I’m Still Here",
     "when": 1971
   },
   {
@@ -4563,7 +4570,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "Dezember 1972",
     "place": "Hanoi · Vietnam",
-    "title": "Em bé Hà Nội – Girl from Hanoi",
+    "title": "Das Mädchen aus Hanoi",
+    "also": "Em bé Hà Nội",
     "by": "Hải Ninh · 1974",
     "about": "Nach den Bombenangriffen sucht ein kleines Mädchen in der zerstörten Stadt nach seiner Familie. Ein Soldat hilft ihm.",
     "history": "Die US-Luftwaffe bombardierte Hanoi im Dezember 1972. Der Film entstand kurz danach zwischen echten Trümmern. Er ist zugleich ein nordvietnamesischer Propagandafilm.",
@@ -4712,7 +4720,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "1970er-Jahre bis um 1990",
     "place": "Äthiopien und Deutschland",
-    "title": "Teza – Morgentau",
+    "title": "Morgentau",
+    "also": "Teza",
     "by": "Haile Gerima · 2008",
     "about": "Anberber hat in Deutschland studiert und kehrt voller Hoffnung nach Äthiopien zurück. Dort trifft er auf Angst, Verdächtigungen und Krieg.",
     "history": "Die Militärregierung des Derg herrschte ab 1974 und verfolgte Gegner im „Roten Terror“. Anberber ist erfunden. Der Film springt zwischen den Jahrzehnten.",
@@ -5146,7 +5155,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "1985",
     "place": "Argentinien",
-    "title": "Argentina, 1985",
+    "title": "Argentinien, 1985 – Nie wieder",
+    "also": "Argentina, 1985",
     "by": "Santiago Mitre · 2022",
     "about": "Ein junges Team bringt frühere Militärmachthaber vor Gericht. Welche Beweise braucht es, damit aus vielen Berichten ein Verfahren gegen eine Führungsspitze wird?",
     "history": "Der Prozess und zentrale Zeugenaussagen sind dokumentiert. Der Spielfilm rückt die Arbeit der Anklage ins Zentrum und verdichtet die Vorbereitung.",
@@ -5344,7 +5354,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "1994 und zehn Jahre später",
     "place": "Ruanda und Tansania",
-    "title": "Sometimes in April – Jedes Jahr im April",
+    "title": "Als das Morden begann",
+    "also": "Sometimes in April",
     "by": "Raoul Peck · 2005",
     "about": "Zwei Brüder stehen während des Völkermords an den Tutsi in Ruanda auf verschiedenen Seiten. Jahre später muss einer von ihnen entscheiden, ob er dem anderen im Gefängnis begegnen will.",
     "history": "Peck verbindet eine fiktive Familiengeschichte mit der Rolle des Radios bei der Aufstachelung zum Mord und der späteren juristischen Aufarbeitung. Der Film enthält drastische Gewaltszenen.",
@@ -5494,7 +5505,8 @@ globalThis.FILME = [
     "lens": "z",
     "period": "April 2000 · Film im Film ab 1492",
     "place": "Cochabamba · Bolivien",
-    "title": "Und dann der Regen – También la lluvia",
+    "title": "Und dann der Regen",
+    "also": "También la lluvia",
     "by": "Icíar Bollaín · 2010",
     "about": "Ein spanisches Filmteam dreht in Bolivien über Kolumbus. Daniel spielt einen indigenen Anführer und kämpft nach Drehschluss gegen die Privatisierung des Wassers. Der Produzent fürchtet um seinen Drehplan.",
     "history": "Der Wasserkrieg in Cochabamba ist belegt. Das Filmteam ist erfunden. Der Dreh in den Anden über die Kolonisierung der Karibik macht sichtbar, wie austauschbar dem Team die Orte und ihre Bewohner erscheinen.",
@@ -5509,7 +5521,6 @@ globalThis.FILME = [
     "regions": [
       "sa"
     ],
-    "also": "Even the Rain",
     "when": 2000
   },
   {
@@ -5594,7 +5605,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "2003–2004 mit Rückblenden",
     "place": "Kenia",
-    "title": "The First Grader",
+    "title": "Der älteste Schüler der Welt",
+    "also": "The First Grader",
     "by": "Justin Chadwick · 2010",
     "about": "Kenia führt die kostenlose Grundschule ein. Der 84-jährige Kimani Maruge setzt sich zwischen die Kinder und will endlich lesen lernen.",
     "history": "Kimani Maruge gab es wirklich. Die Rückblenden führen in die 1950er-Jahre, als die Briten den Mau-Mau-Aufstand mit Lagern und Folter niederschlugen.",
@@ -5842,7 +5854,8 @@ globalThis.FILME = [
     "lens": "r",
     "period": "Frühjahr 2022",
     "place": "Ukraine",
-    "title": "Butscha Unbroken (Bucha)",
+    "title": "Butscha Unbroken",
+    "also": "Bucha",
     "by": "Stanislav Tiunov · 2024",
     "about": "Ein Mann fährt immer wieder in russisch besetzte Orte bei Kyjiw, um Menschen herauszubringen. Der Film konzentriert sich auf die Entscheidungen an den Kontrollpunkten.",
     "history": "Die Evakuierungsfahrten von Konstantin Gudauskas bilden die Grundlage. Der ukrainische Spielfilm entstand mit Unterstützung des ukrainischen Militärnachrichtendienstes.",

@@ -28,7 +28,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 15 | Vikings | 2013 | [MoviePosterDB](https://movieposterdb.com/de/vikings) |
 | 16 | The Last Kingdom | 2015 | [MoviePosterDB](https://movieposterdb.com/de/the-last-kingdom/p/019TVEJBN04QD3GXB8GKNMF8T4) |
 | 17 | The Northman | 2022 | [MoviePosterDB](https://movieposterdb.com/the-northman/p/01GX1PDYKRT6XQJC2EAXS8HETK) |
-| 18 | Atanarjuat – The Fast Runner | 2001 | [imdb.com](https://www.imdb.com/title/tt0285441/reviews/) |
+| 18 | Atanarjuat – Die Legende vom schnellen Läufer | 2001 | [imdb.com](https://www.imdb.com/title/tt0285441/reviews/) |
 | 19 | Der Medicus | 2013 | [MoviePosterDB](https://movieposterdb.com/the-physician/p/017ZC4K4X0E2HXPS15Y8Q9BPEH) |
 | 20 | Die Säulen der Erde | 2010 | [MoviePosterDB](https://movieposterdb.com/it/i-pilastri-della-terra) |
 | 21 | Königreich der Himmel | 2005 | [MoviePosterDB](https://movieposterdb.com/kingdom-of-heaven/p/013XJJ1WM060E2RQ2VJDGDYV0D) |
@@ -42,17 +42,17 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 29 | Die Medici – Herrscher von Florenz | 2016 | [imdb.com](https://www.imdb.com/title/tt5057130/mediaviewer/rm2057274625/) |
 | 30 | 1492 – Die Eroberung des Paradieses | 1992 | [rottentomatoes.com](https://www.rottentomatoes.com/m/1492_conquest_of_paradise) |
 | 31 | Apocalypto | 2006 | [MoviePosterDB](https://movieposterdb.com/de/apocalypto) |
-| 32 | Die letzte Königin – La dernière reine | 2022 | [imdb.com](https://www.imdb.com/title/tt18039808/) |
+| 32 | The Last Queen | 2022 | [imdb.com](https://www.imdb.com/title/tt18039808/) |
 | 33 | Luther | 2003 | [MoviePosterDB](https://movieposterdb.com/es/lutero/p/011BTHKWFRQNX0FA842B4Z5F0B) |
 | 34 | Hernán | 2019 | [primevideo.com](https://www.primevideo.com/detail/Hern%C3%A1n/0O738B0LJ4BGEI3LQD3EGSS262) |
 | 35 | Urumi | 2011 | [imdb.com](https://www.imdb.com/title/tt1745863/) |
 | 36 | Wölfe – Wolf Hall | 2015 | [imdb.com](https://www.imdb.com/title/tt3556920/) |
 | 37 | The Legend of Suriyothai | 2001 | [imdb.com](https://www.imdb.com/title/tt0290879/) |
-| 38 | Wie schmackhaft war mein kleiner Franzose | 1971 | [Wikipedia](https://en.wikipedia.org/wiki/File:Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg) |
+| 38 | Mein kleiner Franzose war sehr lecker | 1971 | [Wikipedia](https://en.wikipedia.org/wiki/File:Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg) |
 | 39 | Aguirre, der Zorn Gottes | 1972 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Aguirre%2C_The_Wrath_of_God_%28New_Yorker_Films%2C_1977%29.jpg) |
 | 40 | Jodhaa Akbar | 2008 | [MoviePosterDB](https://movieposterdb.com/jodhaa-akbar) |
 | 41 | Die sieben Samurai | 1954 | [Wikipedia](https://en.wikipedia.org/wiki/File:Seven_Samurai_Poster.png) |
-| 42 | The Admiral – Roaring Currents | 2014 | [imdb.com](https://www.imdb.com/title/tt3541262/mediaviewer/rm533750528/) |
+| 42 | Der Admiral – Roaring Currents | 2014 | [imdb.com](https://www.imdb.com/title/tt3541262/mediaviewer/rm533750528/) |
 | 43 | Shōgun | 2024 | [MoviePosterDB](https://movieposterdb.com/es/shogun/p/01HHA5Y3M8AE9YPDPEVD785BB3) |
 | 44 | Mughal-e-Azam | 1960 | [Wikipedia](https://en.wikipedia.org/wiki/File:Mughal-e-Azam.jpg) |
 | 45 | The New World | 2005 | [impawards.com](https://www.impawards.com/2005/new_world_ver9.html) |
@@ -79,7 +79,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 66 | Adieu Bonaparte | 1985 | [Wikipedia](https://en.wikipedia.org/wiki/File:Adieu_Bonaparte.jpg) |
 | 67 | Master and Commander – Bis ans Ende der Welt | 2003 | [MoviePosterDB](https://movieposterdb.com/de/master-and-commander-bis-ans-ende-der-welt) |
 | 68 | Krieg und Frieden | 2016 | [MoviePosterDB](https://movieposterdb.com/it/war-peace) |
-| 69 | Libertador – The Liberator | 2013 | [cohenmedia.net](https://cohenmedia.net/product/the-liberator) |
+| 69 | The Liberator | 2013 | [cohenmedia.net](https://cohenmedia.net/product/the-liberator) |
 | 70 | Taboo | 2017 | [MoviePosterDB](https://movieposterdb.com/fr/taboo-tt3647998) |
 | 71 | Peterloo | 2018 | [imdb.com](https://www.imdb.com/title/tt4614612/) |
 | 72 | Der Graf von Monte Christo | 2024 | [imdb.com](https://www.imdb.com/title/tt26446278/mediaviewer/rm638877441/) |
@@ -101,7 +101,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 88 | GomBurZa | 2023 | [Wikipedia](https://en.wikipedia.org/wiki/File:Gomburza_2023_MMFF.jpg) |
 | 89 | Last Samurai | 2003 | [MoviePosterDB](https://movieposterdb.com/the-last-samurai) |
 | 90 | Begrabt mein Herz am Wounded Knee | 2007 | [moviemeter.nl](https://www.moviemeter.nl/film/42698) |
-| 91 | Al-Mummia – The Night of Counting the Years | 1969 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Night_of_Counting_the_Years_%281969%29.jpg) |
+| 91 | Al-Mummia | 1969 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Night_of_Counting_the_Years_%281969%29.jpg) |
 | 92 | Charité | 2017 | [thalia.de](https://www.thalia.de/shop/home/artikeldetails/A1043949501) |
 | 93 | Lagaan – Es war einmal in Indien | 2001 | [imdb.com](https://www.imdb.com/title/tt0169102/mediaviewer/rm865733120) |
 | 94 | Der vermessene Mensch | 2023 | [Wikipedia](https://en.wikipedia.org/wiki/File:Measures_of_Men_film.jpg) |
@@ -114,7 +114,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 101 | Goyo: The Boy General | 2018 | [Wikipedia](https://en.wikipedia.org/wiki/File:Goyo_Ang_Batang_Heneral_poster.jpg) |
 | 102 | Kartini | 2017 | [detik.com](https://www.detik.com/pop/movie/d-7302864/5-judul-film-yang-bisa-kamu-tonton-di-hari-kartini) |
 | 103 | Fitzcarraldo | 1982 | [Wikipedia](https://en.wikipedia.org/wiki/File:Fitzcarraldo.jpg) |
-| 104 | Die Siedler – Los colonos | 2023 | [rottentomatoes.com](https://www.rottentomatoes.com/m/the_settlers_2023) |
+| 104 | Colonos | 2023 | [rottentomatoes.com](https://www.rottentomatoes.com/m/the_settlers_2023) |
 | 105 | Morenga | 1985 | [Wikipedia](https://en.wikipedia.org/wiki/File:Morenga_%28film%29_Poster.png) |
 | 106 | Der letzte Kaiser | 1987 | [Wikipedia](https://en.wikipedia.org/wiki/File:The_Last_Emperor_filmposter.jpg) |
 | 107 | Der Schamane und die Schlange | 2015 | [trigon-film.org](https://trigon-film.org/en/films/el-abrazo-de-la-serpiente/) |
@@ -127,15 +127,15 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 114 | Peaky Blinders – Gangs of Birmingham | 2013 | [MoviePosterDB](https://movieposterdb.com/de/peaky-blinders-gangs-of-birmingham) |
 | 115 | Killers of the Flower Moon | 2023 | [rottentomatoes.com](https://www.rottentomatoes.com/m/killers_of_the_flower_moon) |
 | 116 | Aufstand in Patagonien | 1974 | [Wikipedia](https://en.wikipedia.org/wiki/File:La_Patagonia_rebelde_%28film_poster%29.jpg) |
-| 117 | The Rebel – Dòng máu anh hùng | 2007 | [senscritique.com](https://www.senscritique.com/film/the_rebel/467360) |
+| 117 | The Rebel | 2007 | [senscritique.com](https://www.senscritique.com/film/the_rebel/467360) |
 | 118 | Lebewohl, meine Konkubine | 1993 | [Wikipedia](https://en.wikipedia.org/wiki/File:Farewell_My_Concubine_poster.jpg) |
 | 119 | Babylon Berlin | 2017 | [MoviePosterDB](https://movieposterdb.com/babylon-berlin) |
 | 120 | Omar Mukhtar – Löwe der Wüste | 1981 | [Wikipedia](https://en.wikipedia.org/wiki/File:Lion_of_the_Desert_poster.jpg) |
 | 121 | Indochine | 1992 | [Wikipedia](https://en.wikipedia.org/wiki/File:Indochine-movie-poster-1992-french.jpg) |
-| 122 | Long Walk Home – Rabbit-Proof Fence | 2002 | [nfsa.gov.au](https://www.nfsa.gov.au/collection/item/american-one-sheet-poster-rabbit-proof-fence) |
+| 122 | Long Walk Home | 2002 | [nfsa.gov.au](https://www.nfsa.gov.au/collection/item/american-one-sheet-poster-rabbit-proof-fence) |
 | 123 | Hamaca paraguaya | 2006 | [Wikipedia](https://en.wikipedia.org/wiki/File:Paraguayan_Hammock.jpg) |
 | 124 | Olga | 2004 | [Wikipedia](https://en.wikipedia.org/wiki/File:Olga_Film_Poster.jpg) |
-| 125 | City of Life and Death – Nanking! Nanking! | 2009 | [kinolorber.com](https://kinolorber.com/product/city-of-life-and-death-itunes) |
+| 125 | City of Life and Death | 2009 | [kinolorber.com](https://kinolorber.com/product/city-of-life-and-death-itunes) |
 | 126 | Kundun | 1997 | [Wikipedia](https://en.wikipedia.org/wiki/File:Kundun_film_poster.jpg) |
 | 127 | München – Im Angesicht des Krieges | 2021 | [impawards.com](https://www.impawards.com/intl/uk/2022/munich_the_edge_of_war_xxlg.html) |
 | 128 | The King’s Speech – Die Rede des Königs | 2010 | [MoviePosterDB](https://movieposterdb.com/fr/le-discours-dun-roi) |
@@ -145,12 +145,12 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 132 | Oro, Plata, Mata | 1982 | [Wikipedia](https://en.wikipedia.org/wiki/File:Oro_Plata_Mata_poster.jpg) |
 | 133 | Die Wannseekonferenz | 2022 | [film.at](https://www.film.at/die-wannseekonferenz) |
 | 134 | Leftenan Adnan | 2000 | [Wikipedia](https://en.wikipedia.org/wiki/File:Leftenan_Adnan.jpg) |
-| 135 | Emitaï | 1971 | [Wikipedia](https://en.wikipedia.org/wiki/File:Emitai_poster.jpg) |
+| 135 | Emitaï – Gott des Donners | 1971 | [Wikipedia](https://en.wikipedia.org/wiki/File:Emitai_poster.jpg) |
 | 136 | Sophie Scholl – Die letzten Tage | 2005 | [MoviePosterDB](https://movieposterdb.com/sophie-scholl-die-letzten-tage) |
-| 137 | Tage des Ruhms – Indigènes | 2006 | [cofinova.com](https://www.cofinova.com/nos-films-et-series/indig%C3%A8nes/) |
+| 137 | Tage des Ruhms | 2006 | [cofinova.com](https://www.cofinova.com/nos-films-et-series/indig%C3%A8nes/) |
 | 138 | Ferner Donner | 1973 | [Wikipedia](https://en.wikipedia.org/wiki/File:Dvd_ashani_sanket.jpg) |
 | 139 | Band of Brothers – Wir waren wie Brüder | 2001 | [MoviePosterDB](https://movieposterdb.com/es/hermanos-de-sangre) |
-| 140 | Camp de Thiaroye | 1988 | [Wikipedia](https://en.wikipedia.org/wiki/File:Camp_de_Thiaroye.jpg) |
+| 140 | Camp der Verlorenen | 1988 | [Wikipedia](https://en.wikipedia.org/wiki/File:Camp_de_Thiaroye.jpg) |
 | 141 | Flags of Our Fathers | 2006 | [imdb.com](https://www.imdb.com/title/tt0418689/mediaviewer/rm1501581825/) |
 | 142 | Letters from Iwo Jima | 2006 | [amblin.com](https://amblin.com/movie/letters-from-iwo-jima/) |
 | 143 | Der Untergang | 2004 | [MoviePosterDB](https://movieposterdb.com/der-untergang/p/0104ASFM6G89M5YJN2547A6GBB) |
@@ -187,19 +187,19 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 174 | Aufbruch zum Mond | 2018 | [MoviePosterDB](https://movieposterdb.com/first-man) |
 | 175 | Vier Tage im September | 1997 | [Wikipedia](https://en.wikipedia.org/wiki/File:OQEIsso.jpg) |
 | 176 | City of God | 2002 | [Wikipedia](https://en.wikipedia.org/wiki/File:CidadedeDeus.jpg) |
-| 177 | Matir Moina – The Clay Bird | 2002 | [Wikipedia](https://en.wikipedia.org/wiki/File:Matir_Moina.jpg) |
+| 177 | The Clay Bird | 2002 | [Wikipedia](https://en.wikipedia.org/wiki/File:Matir_Moina.jpg) |
 | 178 | Roma | 2018 | [imdb.com](https://www.imdb.com/title/tt6155172/mediaviewer/rm2207478272) |
 | 179 | Der letzte König von Schottland | 2006 | [MoviePosterDB](https://movieposterdb.com/es/el-ultimo-rey-de-escocia) |
-| 180 | Für immer hier – Ainda Estou Aqui | 2024 | [playhousecinema.ca](https://playhousecinema.ca/movie/im-still-here) |
+| 180 | Für immer hier | 2024 | [playhousecinema.ca](https://playhousecinema.ca/movie/im-still-here) |
 | 181 | September 5 – The Day Terror Went Live | 2024 | [rottentomatoes.com](https://www.rottentomatoes.com/m/september_5) |
 | 182 | Die Schneegesellschaft | 2023 | [kinocheck.de](https://kinocheck.de/film/k36/die-schneegesellschaft-2023) |
-| 183 | Em bé Hà Nội – Girl from Hanoi | 1974 | [Wikipedia](https://en.wikipedia.org/wiki/File:Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG) |
+| 183 | Das Mädchen aus Hanoi | 1974 | [Wikipedia](https://en.wikipedia.org/wiki/File:Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG) |
 | 184 | Dekada ’70 | 2002 | [Wikipedia](https://en.wikipedia.org/wiki/File:Dekada_'70%2C_poster%2C_2002.jpg) |
 | 185 | Machuca, mein Freund | 2004 | [imdb.com](https://www.imdb.com/title/tt0378284/) |
 | 186 | Mortu Nega – Vom Tod verschmäht | 1988 | [Wikipedia](https://en.wikipedia.org/wiki/File:Mortu_Nega_%281988%29_Film_Poster.jpg) |
 | 187 | Vermißt | 1982 | [Wikipedia](https://en.wikipedia.org/wiki/File:Missing_1982_film.jpg) |
 | 188 | La noche de 12 años | 2018 | [Wikipedia](https://en.wikipedia.org/wiki/File:A_Twelve-Year_Night.jpg) |
-| 189 | Teza – Morgentau | 2008 | [Wikipedia](https://en.wikipedia.org/wiki/File:Teza_%28film%29_poster.jpg) |
+| 189 | Morgentau | 2008 | [Wikipedia](https://en.wikipedia.org/wiki/File:Teza_%28film%29_poster.jpg) |
 | 190 | Der weite Weg der Hoffnung | 2017 | [showbizjunkies.com](https://www.showbizjunkies.com/tv/first-they-killed-my-father-trailer/) |
 | 191 | The Killing Fields – Schreiendes Land | 1984 | [Wikipedia](https://en.wikipedia.org/wiki/File:The_Killing_Fields_film.jpg) |
 | 192 | Funan | 2018 | [Wikipedia](https://en.wikipedia.org/wiki/File:Funan_poster.jpg) |
@@ -216,7 +216,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 203 | A Taxi Driver | 2017 | [imdb.com](https://www.imdb.com/title/tt6878038/mediaviewer/rm528623872) |
 | 204 | Die offizielle Geschichte | 1985 | [Wikipedia](https://en.wikipedia.org/wiki/File:La_Historia_Oficial.jpg) |
 | 205 | Das Leben der Anderen | 2006 | [MoviePosterDB](https://movieposterdb.com/fr/la-vie-des-autres/p/012PFGJ4Q83TD3M3F9VS0EH0BB) |
-| 206 | Argentina, 1985 | 2022 | [cartelera.elpais.com](https://cartelera.elpais.com/pelicula/argentina-1985/) |
+| 206 | Argentinien, 1985 – Nie wieder | 2022 | [cartelera.elpais.com](https://cartelera.elpais.com/pelicula/argentina-1985/) |
 | 207 | Chernobyl | 2019 | [MoviePosterDB](https://movieposterdb.com/chernobyl-2019/p/01G8YQ42D0DDFR5NZ7HKTGE9BA) |
 | 208 | 1987: When the Day Comes | 2017 | [Wikipedia](https://en.wikipedia.org/wiki/File:1987_When_the_Day_Comes.jpg) |
 | 209 | No! | 2012 | [cineplex.de](https://www.cineplex.de/nuernberg/film/no-44DE0000012FWBXJYB) |
@@ -224,17 +224,17 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 211 | Bornholmer Straße | 2014 | [videobuster.de](https://www.videobuster.de/dvd-bluray-verleih/197735/bornholmer-strasse) |
 | 212 | Good Bye, Lenin! | 2003 | [MoviePosterDB](https://movieposterdb.com/de/good-bye-lenin) |
 | 213 | Hotel Ruanda | 2004 | [MoviePosterDB](https://movieposterdb.com/hotel-rwanda/p/010BQ2183GAVRD1AC59YWJGWZB) |
-| 214 | Sometimes in April – Jedes Jahr im April | 2005 | [primevideo.com](https://www.primevideo.com/detail/Sometimes-in-April/0SZMST4S07PEG5POQCL10W1WNP) |
+| 214 | Als das Morden begann | 2005 | [primevideo.com](https://www.primevideo.com/detail/Sometimes-in-April/0SZMST4S07PEG5POQCL10W1WNP) |
 | 215 | Quo vadis, Aida? | 2020 | [MoviePosterDB](https://movieposterdb.com/quo-vadis-aida/p/01FRF97NC0WK3W56D15RB8NMD2) |
 | 216 | Invictus – Unbezwungen | 2009 | [Wikipedia](https://en.wikipedia.org/wiki/File:Invictus-poster.png) |
 | 217 | Ilo Ilo | 2013 | [filmmovement.com](https://filmmovement.com/product/ilo-ilo) |
 | 218 | Osama | 2003 | [Wikipedia](https://en.wikipedia.org/wiki/File:Osama_poster.jpg) |
 | 219 | Blood Diamond | 2006 | [Wikipedia](https://en.wikipedia.org/wiki/File:Blooddiamondposter.jpg) |
-| 220 | Und dann der Regen – También la lluvia | 2010 | [pragda.com](https://pragda.com/film/even-the-rain/) |
+| 220 | Und dann der Regen | 2010 | [pragda.com](https://pragda.com/film/even-the-rain/) |
 | 221 | Flug 93 | 2006 | [MoviePosterDB](https://movieposterdb.com/united-93) |
 | 222 | Der Junge, der den Wind einfing | 2019 | [imdb.com](https://www.imdb.com/title/tt7533152/) |
 | 223 | The Social Network | 2010 | [MoviePosterDB](https://movieposterdb.com/the-social-network) |
-| 224 | The First Grader | 2010 | [Wikipedia](https://en.wikipedia.org/wiki/File:The_First_Graderfilm.jpg) |
+| 224 | Der älteste Schüler der Welt | 2010 | [Wikipedia](https://en.wikipedia.org/wiki/File:The_First_Graderfilm.jpg) |
 | 225 | The Big Short | 2015 | [MoviePosterDB](https://movieposterdb.com/de/the-big-short) |
 | 226 | Eine Perle Ewigkeit | 2009 | [Wikipedia](https://en.wikipedia.org/wiki/File:The_Milk_Of_Sorrow.jpg) |
 | 227 | Timbuktu | 2014 | [trigon-film.org](https://www.trigon-film.org/en/shop/Posters_One_Sheet/Timbuktu) |
@@ -244,7 +244,7 @@ Die Option „Nur lokale Titelkarten“ schaltet die Bildquellen im Browser ab. 
 | 231 | Dreizehn Leben | 2022 | [MoviePosterDB](https://movieposterdb.com/thirteen-lives/p/01GAP4BCH813XYM2FNK16NHSR1) |
 | 232 | Help | 2021 | [MoviePosterDB](https://movieposterdb.com/fr/help-2021/p/01G4AVNMHGMCGH8J2Z0CS7FBA2) |
 | 233 | Kabul – Flucht aus der Hölle | 2025 | [MoviePosterDB](https://movieposterdb.com/de/kabul/p/01M5X5FGBWW6922Q4AZQ0PH3M1) |
-| 234 | Butscha Unbroken (Bucha) | 2024 | [MoviePosterDB](https://movieposterdb.com/fr/bucha/p/01M3BXHSAG5ECJMRF3VWS01GBJ) |
+| 234 | Butscha Unbroken | 2024 | [MoviePosterDB](https://movieposterdb.com/fr/bucha/p/01M3BXHSAG5ECJMRF3VWS01GBJ) |
 | 235 | Ich Capitano | 2023 | [Wikipedia](https://en.wikipedia.org/wiki/File:Io_capitano_2023_film_poster.jpg) |
 | 236 | Fancy Dance | 2023 | [cowboysindians.com](https://www.cowboysindians.com/2024/04/lily-gladstone-ready-to-fancy-dance/) |
 | 237 | Adolescence | 2025 | [filmtv.it](https://www.filmtv.it/articoli/1635/adolescence-serie-netflix-trama-cast-spiegazione-foto/) |

@@ -103,7 +103,7 @@ Around 20,000 years ago – 415 · 13 titles
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/it/i-pilastri-della-terra"><img src="https://posters.movieposterdb.com/10_11/2010/1453159/s_1453159_72987be8.jpg?v=2" width="140" alt="Poster for The Pillars of the Earth"></a><br><b>The Pillars of the Earth</b><br><sub>12th c.<br>Series · 2010</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/kingdom-of-heaven/p/013XJJ1WM060E2RQ2VJDGDYV0D"><img src="https://posters.movieposterdb.com/09_02/2005/320661/s_320661_7819a0c2.jpg?v=2" width="140" alt="Poster for Kingdom of Heaven"></a><br><b>Kingdom of Heaven</b> ★<br><sub>1184–1187<br>Film · 2005</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/mongol"><img src="https://posters.movieposterdb.com/08_08/2007/416044/s_416044_16732104.jpg?v=2" width="140" alt="Poster for Mongol"></a><br><b>Mongol</b><br><sub>late 12th c. to 1206<br>Film · 2007</sub></td>
-<td align="center" valign="top" width="20%"><b>Keïta! The Heritage of the Griot</b><br><sub>13th c. · framed in the 1990s<br>Film · 1995</sub></td>
+<td align="center" valign="top" width="20%"><b>Keïta: The Heritage of the Griot</b><br><sub>13th c. · framed in the 1990s<br>Film · 1995</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Yeelen</b><br><sub>probably 13th c. · not precisely dated<br>Film · 1987</sub></td>
@@ -179,7 +179,7 @@ Around 20,000 years ago – 415 · 13 titles
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/napoleon-2002"><img src="https://posters.movieposterdb.com/05_10/2002/0253839/s_61261_0253839_4ac48582.jpg?v=2" width="140" alt="Poster for Napoleon"></a><br><b>Napoleon</b> ★<br><sub>1795–1815, with epilogue<br>Series · 2002</sub></td>
+<td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/napoleon-2002"><img src="https://posters.movieposterdb.com/05_10/2002/0253839/s_61261_0253839_4ac48582.jpg?v=2" width="140" alt="Poster for Napoléon"></a><br><b>Napoléon</b> ★<br><sub>1795–1815, with epilogue<br>Series · 2002</sub></td>
 <td align="center" valign="top" width="20%"><b>Adieu Bonaparte</b><br><sub>1798–1799<br>Film · 1985</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/master-and-commander-bis-ans-ende-der-welt"><img src="https://posters.movieposterdb.com/06_05/2003/0311113/s_114869_0311113_bdd9cdb3.jpg?v=2" width="140" alt="Poster for Master and Commander: The Far Side of the World"></a><br><b>Master and Commander: The Far Side of the World</b><br><sub>1805<br>Film · 2003</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/it/war-peace"><img src="https://posters.movieposterdb.com/16_01/2016/3910804/s_3910804_2a3cb7f7.jpg?v=2" width="140" alt="Poster for War &amp; Peace"></a><br><b>War &amp; Peace</b><br><sub>1805–1812 and beyond<br>Series · 2016</sub></td>
@@ -266,7 +266,7 @@ Around 20,000 years ago – 415 · 13 titles
 <td align="center" valign="top" width="20%"><b>Lion of the Desert</b><br><sub>1929–1931<br>Film · 1981</sub></td>
 <td align="center" valign="top" width="20%"><b>Indochine</b><br><sub>1930–1954<br>Film · 1992</sub></td>
 <td align="center" valign="top" width="20%"><b>Rabbit-Proof Fence</b><br><sub>1931<br>Film · 2002</sub></td>
-<td align="center" valign="top" width="20%"><b>Hamaca paraguaya</b><br><sub>14 June 1935<br>Film · 2006</sub></td>
+<td align="center" valign="top" width="20%"><b>Paraguayan Hammock</b><br><sub>14 June 1935<br>Film · 2006</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Olga</b><br><sub>1934–1942<br>Film · 2004</sub></td>
@@ -357,7 +357,7 @@ Around 20,000 years ago – 415 · 13 titles
 <td align="center" valign="top" width="20%"><b>I’m Still Here</b><br><sub>from 1971<br>Film · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>September 5</b><br><sub>5 September 1972<br>Film · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>Society of the Snow</b><br><sub>October to December 1972<br>Film · 2023</sub></td>
-<td align="center" valign="top" width="20%"><b>Girl from Hanoi</b><br><sub>December 1972<br>Film · 1974</sub></td>
+<td align="center" valign="top" width="20%"><b>The Little Girl of Hanoi</b><br><sub>December 1972<br>Film · 1974</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Dekada ’70</b><br><sub>1970s · martial law from 1972<br>Film · 2002</sub></td>
@@ -397,7 +397,7 @@ Around 20,000 years ago – 415 · 13 titles
 <tr>
 <td align="center" valign="top" width="20%"><b>No</b><br><sub>1988<br>Film · 2012</sub></td>
 <td align="center" valign="top" width="20%"><b>The Lady</b><br><sub>from 1988<br>Film · 2011</sub></td>
-<td align="center" valign="top" width="20%"><b>Bornholmer Straße</b><br><sub>9 November 1989<br>Film · 2014</sub></td>
+<td align="center" valign="top" width="20%"><b>Open the Wall</b><br><sub>9 November 1989<br>Film · 2014</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/good-bye-lenin"><img src="https://posters.movieposterdb.com/05_07/2003/0301357/s_29118_0301357_7d470b1d.jpg?v=2" width="140" alt="Poster for Good Bye, Lenin!"></a><br><b>Good Bye, Lenin!</b> ★<br><sub>1989–1990<br>Film · 2003</sub></td>
 </tr>
 </table>

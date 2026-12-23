@@ -111,7 +111,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/vikings"><img src="https://posters.movieposterdb.com/14_05/2013/2306299/s_2306299_fb7d96ff.jpg?v=2" width="140" alt="Plakat zu Vikings"></a><br><b>Vikings</b><br><sub>ab 793<br>Serie · 2013</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/the-last-kingdom/p/019TVEJBN04QD3GXB8GKNMF8T4"><img src="https://posters.movieposterdb.com/15_07/2015/4179452/s_4179452_80ee4fd1.jpg?v=2" width="140" alt="Plakat zu The Last Kingdom"></a><br><b>The Last Kingdom</b> ★<br><sub>9. Jh., bis 878<br>Serie · 2015</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/the-northman/p/01GX1PDYKRT6XQJC2EAXS8HETK"><img src="https://posters.movieposterdb.com/23_04/2022/11138512/s_the-northman-movie-poster_8a2c67a2.jpg?v=2" width="140" alt="Plakat zu The Northman"></a><br><b>The Northman</b><br><sub>um 900<br>Film · 2022</sub></td>
-<td align="center" valign="top" width="20%"><b>Atanarjuat – The Fast Runner</b><br><sub>Inuit-Legende · undatiert<br>Film · 2001</sub></td>
+<td align="center" valign="top" width="20%"><b>Atanarjuat – Die Legende vom schnellen Läufer</b><br><sub>Inuit-Legende · undatiert<br>Film · 2001</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/the-physician/p/017ZC4K4X0E2HXPS15Y8Q9BPEH"><img src="https://posters.movieposterdb.com/13_07/2013/2101473/s_2101473_00c4b14c.jpg?v=2" width="140" alt="Plakat zu Der Medicus"></a><br><b>Der Medicus</b><br><sub>11. Jh.<br>Film · 2013</sub></td>
@@ -140,7 +140,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><b>Die letzte Königin – La dernière reine</b><br><sub>1516<br>Film · 2022</sub></td>
+<td align="center" valign="top" width="20%"><b>The Last Queen</b><br><sub>1516<br>Film · 2022</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/es/lutero/p/011BTHKWFRQNX0FA842B4Z5F0B"><img src="https://posters.movieposterdb.com/06_05/2003/0309820/s_110360_0309820_a4ab6f95.jpg?v=2" width="140" alt="Plakat zu Luther"></a><br><b>Luther</b><br><sub>Schwerpunkt 1517–1521<br>Film · 2003</sub></td>
 <td align="center" valign="top" width="20%"><b>Hernán</b><br><sub>1519–1521<br>Serie · 2019</sub></td>
 <td align="center" valign="top" width="20%"><b>Urumi</b><br><sub>1502–1524 · Schwerpunkt 1524<br>Film · 2011</sub></td>
@@ -148,13 +148,13 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>The Legend of Suriyothai</b><br><sub>Schwerpunkt 1548<br>Film · 2001</sub></td>
-<td align="center" valign="top" width="20%"><b>Wie schmackhaft war mein kleiner Franzose</b><br><sub>Mitte des 16. Jh.<br>Film · 1971</sub></td>
+<td align="center" valign="top" width="20%"><b>Mein kleiner Franzose war sehr lecker</b><br><sub>Mitte des 16. Jh.<br>Film · 1971</sub></td>
 <td align="center" valign="top" width="20%"><b>Aguirre, der Zorn Gottes</b><br><sub>1560–1561<br>Film · 1972</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/jodhaa-akbar"><img src="https://posters.movieposterdb.com/08_11/2007/449994/s_449994_cf2b012e.jpg?v=2" width="140" alt="Plakat zu Jodhaa Akbar"></a><br><b>Jodhaa Akbar</b><br><sub>16. Jh., ab den 1560ern<br>Film · 2008</sub></td>
 <td align="center" valign="top" width="20%"><b>Die sieben Samurai</b><br><sub>Ende des 16. Jh.<br>Film · 1954</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><b>The Admiral – Roaring Currents</b><br><sub>1597<br>Film · 2014</sub></td>
+<td align="center" valign="top" width="20%"><b>Der Admiral – Roaring Currents</b><br><sub>1597<br>Film · 2014</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/es/shogun/p/01HHA5Y3M8AE9YPDPEVD785BB3"><img src="https://posters.movieposterdb.com/23_12/2023/2788316/s_shogun-movie-poster_0c0e7812.jpg?v=2" width="140" alt="Plakat zu Shōgun"></a><br><b>Shōgun</b> ★<br><sub>um 1600<br>Serie · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>Mughal-e-Azam</b><br><sub>um 1600<br>Film · 1960</sub></td>
 <td align="center" valign="top" width="20%"><b>The New World</b><br><sub>ab 1607<br>Film · 2005</sub></td>
@@ -198,7 +198,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <td align="center" valign="top" width="20%"><b>Adieu Bonaparte</b><br><sub>1798–1799<br>Film · 1985</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/master-and-commander-bis-ans-ende-der-welt"><img src="https://posters.movieposterdb.com/06_05/2003/0311113/s_114869_0311113_bdd9cdb3.jpg?v=2" width="140" alt="Plakat zu Master and Commander – Bis ans Ende der Welt"></a><br><b>Master and Commander – Bis ans Ende der Welt</b><br><sub>1805<br>Film · 2003</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/it/war-peace"><img src="https://posters.movieposterdb.com/16_01/2016/3910804/s_3910804_2a3cb7f7.jpg?v=2" width="140" alt="Plakat zu Krieg und Frieden"></a><br><b>Krieg und Frieden</b><br><sub>1805–1812 mit Ausblick<br>Serie · 2016</sub></td>
-<td align="center" valign="top" width="20%"><b>Libertador – The Liberator</b><br><sub>ab 1810<br>Film · 2013</sub></td>
+<td align="center" valign="top" width="20%"><b>The Liberator</b><br><sub>ab 1810<br>Film · 2013</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/taboo-tt3647998"><img src="https://posters.movieposterdb.com/26_06/2017/3647998/s_taboo-movie-poster_5007b871.jpg?v=2" width="140" alt="Plakat zu Taboo"></a><br><b>Taboo</b><br><sub>1814<br>Serie · 2017</sub></td>
@@ -230,7 +230,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Begrabt mein Herz am Wounded Knee</b><br><sub>1876–1890<br>Film · 2007</sub></td>
-<td align="center" valign="top" width="20%"><b>Al-Mummia – The Night of Counting the Years</b><br><sub>1881<br>Film · 1969</sub></td>
+<td align="center" valign="top" width="20%"><b>Al-Mummia</b><br><sub>1881<br>Film · 1969</sub></td>
 <td align="center" valign="top" width="20%"><b>Charité</b><br><sub>ab 1888<br>Serie · 2017</sub></td>
 <td align="center" valign="top" width="20%"><b>Lagaan – Es war einmal in Indien</b><br><sub>1893<br>Film · 2001</sub></td>
 <td align="center" valign="top" width="20%"><b>Der vermessene Mensch</b><br><sub>1896 bis Anfang des 20. Jh.<br>Film · 2023</sub></td>
@@ -256,7 +256,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><b>Die Siedler – Los colonos</b><br><sub>1901<br>Film · 2023</sub></td>
+<td align="center" valign="top" width="20%"><b>Colonos</b><br><sub>1901<br>Film · 2023</sub></td>
 <td align="center" valign="top" width="20%"><b>Morenga</b><br><sub>1904–1907<br>Film · 1985</sub></td>
 <td align="center" valign="top" width="20%"><b>Der letzte Kaiser</b><br><sub>1908–1967<br>Film · 1987</sub></td>
 <td align="center" valign="top" width="20%"><b>Der Schamane und die Schlange</b><br><sub>1909 und 1940<br>Film · 2015</sub></td>
@@ -273,19 +273,19 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/peaky-blinders-gangs-of-birmingham"><img src="https://posters.movieposterdb.com/14_08/2013/2442560/s_2442560_57ca968f.jpg?v=2" width="140" alt="Plakat zu Peaky Blinders – Gangs of Birmingham"></a><br><b>Peaky Blinders – Gangs of Birmingham</b><br><sub>1919<br>Serie · 2013</sub></td>
 <td align="center" valign="top" width="20%"><b>Killers of the Flower Moon</b><br><sub>frühe 1920er-Jahre<br>Film · 2023</sub></td>
 <td align="center" valign="top" width="20%"><b>Aufstand in Patagonien</b><br><sub>1920–1922<br>Film · 1974</sub></td>
-<td align="center" valign="top" width="20%"><b>The Rebel – Dòng máu anh hùng</b><br><sub>1922<br>Film · 2007</sub></td>
+<td align="center" valign="top" width="20%"><b>The Rebel</b><br><sub>1922<br>Film · 2007</sub></td>
 <td align="center" valign="top" width="20%"><b>Lebewohl, meine Konkubine</b><br><sub>1924–1977<br>Film · 1993</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/babylon-berlin"><img src="https://posters.movieposterdb.com/24_03/2018/4378376/s_babylon-berlin-movie-poster_a44b6d01.jpg?v=2" width="140" alt="Plakat zu Babylon Berlin"></a><br><b>Babylon Berlin</b> ★<br><sub>Frühjahr 1929<br>Serie · 2017</sub></td>
 <td align="center" valign="top" width="20%"><b>Omar Mukhtar – Löwe der Wüste</b><br><sub>1929–1931<br>Film · 1981</sub></td>
 <td align="center" valign="top" width="20%"><b>Indochine</b><br><sub>1930–1954<br>Film · 1992</sub></td>
-<td align="center" valign="top" width="20%"><b>Long Walk Home – Rabbit-Proof Fence</b><br><sub>1931<br>Film · 2002</sub></td>
+<td align="center" valign="top" width="20%"><b>Long Walk Home</b><br><sub>1931<br>Film · 2002</sub></td>
 <td align="center" valign="top" width="20%"><b>Hamaca paraguaya</b><br><sub>14. Juni 1935<br>Film · 2006</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Olga</b><br><sub>1934–1942<br>Film · 2004</sub></td>
-<td align="center" valign="top" width="20%"><b>City of Life and Death – Nanking! Nanking!</b><br><sub>Dezember 1937<br>Film · 2009</sub></td>
+<td align="center" valign="top" width="20%"><b>City of Life and Death</b><br><sub>Dezember 1937<br>Film · 2009</sub></td>
 <td align="center" valign="top" width="20%"><b>Kundun</b><br><sub>1937–1959<br>Film · 1997</sub></td>
 <td align="center" valign="top" width="20%"><b>München – Im Angesicht des Krieges</b><br><sub>September 1938<br>Film · 2021</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/le-discours-dun-roi"><img src="https://posters.movieposterdb.com/10_12/2010/1504320/s_1504320_65b7a052.jpg?v=2" width="140" alt="Plakat zu The King’s Speech – Die Rede des Königs"></a><br><b>The King’s Speech – Die Rede des Königs</b><br><sub>Schwerpunkt 1939<br>Film · 2010</sub></td>
@@ -299,14 +299,14 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Leftenan Adnan</b><br><sub>1941–1942<br>Film · 2000</sub></td>
-<td align="center" valign="top" width="20%"><b>Emitaï</b><br><sub>um 1942<br>Film · 1971</sub></td>
+<td align="center" valign="top" width="20%"><b>Emitaï – Gott des Donners</b><br><sub>um 1942<br>Film · 1971</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/sophie-scholl-die-letzten-tage"><img src="https://posters.movieposterdb.com/09_02/2005/426578/s_426578_f1fe5ca2.jpg?v=2" width="140" alt="Plakat zu Sophie Scholl – Die letzten Tage"></a><br><b>Sophie Scholl – Die letzten Tage</b><br><sub>Februar 1943<br>Film · 2005</sub></td>
-<td align="center" valign="top" width="20%"><b>Tage des Ruhms – Indigènes</b><br><sub>1943–1945<br>Film · 2006</sub></td>
+<td align="center" valign="top" width="20%"><b>Tage des Ruhms</b><br><sub>1943–1945<br>Film · 2006</sub></td>
 <td align="center" valign="top" width="20%"><b>Ferner Donner</b><br><sub>1943<br>Film · 1973</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/es/hermanos-de-sangre"><img src="https://posters.movieposterdb.com/05_08/2001/0185906/s_47934_0185906_e530b563.jpg?v=2" width="140" alt="Plakat zu Band of Brothers – Wir waren wie Brüder"></a><br><b>Band of Brothers – Wir waren wie Brüder</b><br><sub>1944–1945<br>Serie · 2001</sub></td>
-<td align="center" valign="top" width="20%"><b>Camp de Thiaroye</b><br><sub>November und Dezember 1944<br>Film · 1988</sub></td>
+<td align="center" valign="top" width="20%"><b>Camp der Verlorenen</b><br><sub>November und Dezember 1944<br>Film · 1988</sub></td>
 <td align="center" valign="top" width="20%"><b>Flags of Our Fathers</b><br><sub>Februar 1945 und danach<br>Film · 2006</sub></td>
 <td align="center" valign="top" width="20%"><b>Letters from Iwo Jima</b><br><sub>Februar und März 1945<br>Film · 2006</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/der-untergang/p/0104ASFM6G89M5YJN2547A6GBB"><img src="https://posters.movieposterdb.com/04_12/2004/0363163/s_2147_0363163_8e4dc6a1.jpg?v=2" width="140" alt="Plakat zu Der Untergang"></a><br><b>Der Untergang</b> ★<br><sub>April und Mai 1945<br>Film · 2004</sub></td>
@@ -364,15 +364,15 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/first-man"><img src="https://posters.movieposterdb.com/26_09/2018/1213641/s_first-man-movie-poster_dc370c23.webp?v=2" width="140" alt="Plakat zu Aufbruch zum Mond"></a><br><b>Aufbruch zum Mond</b> ★<br><sub>1961–1969<br>Film · 2018</sub></td>
 <td align="center" valign="top" width="20%"><b>Vier Tage im September</b><br><sub>September 1969<br>Film · 1997</sub></td>
 <td align="center" valign="top" width="20%"><b>City of God</b><br><sub>Ende der 1960er bis Anfang der 1980er<br>Film · 2002</sub></td>
-<td align="center" valign="top" width="20%"><b>Matir Moina – The Clay Bird</b><br><sub>Ende der 1960er bis 1971<br>Film · 2002</sub></td>
+<td align="center" valign="top" width="20%"><b>The Clay Bird</b><br><sub>Ende der 1960er bis 1971<br>Film · 2002</sub></td>
 <td align="center" valign="top" width="20%"><b>Roma</b><br><sub>1970–1971<br>Film · 2018</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/es/el-ultimo-rey-de-escocia"><img src="https://posters.movieposterdb.com/07_01/2006/0455590/s_151015_0455590_dff8d0d0.jpg?v=2" width="140" alt="Plakat zu Der letzte König von Schottland"></a><br><b>Der letzte König von Schottland</b><br><sub>ab 1971<br>Film · 2006</sub></td>
-<td align="center" valign="top" width="20%"><b>Für immer hier – Ainda Estou Aqui</b><br><sub>ab 1971<br>Film · 2024</sub></td>
+<td align="center" valign="top" width="20%"><b>Für immer hier</b><br><sub>ab 1971<br>Film · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>September 5 – The Day Terror Went Live</b><br><sub>5. September 1972<br>Film · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>Die Schneegesellschaft</b><br><sub>Oktober bis Dezember 1972<br>Film · 2023</sub></td>
-<td align="center" valign="top" width="20%"><b>Em bé Hà Nội – Girl from Hanoi</b><br><sub>Dezember 1972<br>Film · 1974</sub></td>
+<td align="center" valign="top" width="20%"><b>Das Mädchen aus Hanoi</b><br><sub>Dezember 1972<br>Film · 1974</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><b>Dekada ’70</b><br><sub>1970er-Jahre · Kriegsrecht ab 1972<br>Film · 2002</sub></td>
@@ -382,7 +382,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <td align="center" valign="top" width="20%"><b>La noche de 12 años</b><br><sub>1973–1985<br>Film · 2018</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"><b>Teza – Morgentau</b><br><sub>1970er-Jahre bis um 1990<br>Film · 2008</sub></td>
+<td align="center" valign="top" width="20%"><b>Morgentau</b><br><sub>1970er-Jahre bis um 1990<br>Film · 2008</sub></td>
 <td align="center" valign="top" width="20%"><b>Der weite Weg der Hoffnung</b><br><sub>1975–1979<br>Film · 2017</sub></td>
 <td align="center" valign="top" width="20%"><b>The Killing Fields – Schreiendes Land</b><br><sub>1973–1979<br>Film · 1984</sub></td>
 <td align="center" valign="top" width="20%"><b>Funan</b><br><sub>1975–1979<br>Film · 2018</sub></td>
@@ -405,7 +405,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <tr>
 <td align="center" valign="top" width="20%"><b>Die offizielle Geschichte</b><br><sub>1983<br>Film · 1985</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/la-vie-des-autres/p/012PFGJ4Q83TD3M3F9VS0EH0BB"><img src="https://posters.movieposterdb.com/07_10/2006/405094/s_405094_65e8fb4d.jpg?v=2" width="140" alt="Plakat zu Das Leben der Anderen"></a><br><b>Das Leben der Anderen</b> ★<br><sub>ab 1984<br>Film · 2006</sub></td>
-<td align="center" valign="top" width="20%"><b>Argentina, 1985</b><br><sub>1985<br>Film · 2022</sub></td>
+<td align="center" valign="top" width="20%"><b>Argentinien, 1985 – Nie wieder</b><br><sub>1985<br>Film · 2022</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/chernobyl-2019/p/01G8YQ42D0DDFR5NZ7HKTGE9BA"><img src="https://posters.movieposterdb.com/22_07/2019/7366338/s_7366338_0ad49661.jpg?v=2" width="140" alt="Plakat zu Chernobyl"></a><br><b>Chernobyl</b> ★<br><sub>1986–1987<br>Serie · 2019</sub></td>
 <td align="center" valign="top" width="20%"><b>1987: When the Day Comes</b><br><sub>Januar bis Juni 1987<br>Film · 2017</sub></td>
 </tr>
@@ -424,7 +424,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <table>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/hotel-rwanda/p/010BQ2183GAVRD1AC59YWJGWZB"><img src="https://posters.movieposterdb.com/05_03/2004/0395169/s_10617_0395169_4510c281.jpg?v=2" width="140" alt="Plakat zu Hotel Ruanda"></a><br><b>Hotel Ruanda</b><br><sub>1994<br>Film · 2004</sub></td>
-<td align="center" valign="top" width="20%"><b>Sometimes in April – Jedes Jahr im April</b><br><sub>1994 und zehn Jahre später<br>Film · 2005</sub></td>
+<td align="center" valign="top" width="20%"><b>Als das Morden begann</b><br><sub>1994 und zehn Jahre später<br>Film · 2005</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/quo-vadis-aida/p/01FRF97NC0WK3W56D15RB8NMD2"><img src="https://posters.movieposterdb.com/22_01/2020/8633462/s_8633462_b4fcf4f0.jpg?v=2" width="140" alt="Plakat zu Quo vadis, Aida?"></a><br><b>Quo vadis, Aida?</b> ★<br><sub>Juli 1995<br>Film · 2020</sub></td>
 <td align="center" valign="top" width="20%"><b>Invictus – Unbezwungen</b><br><sub>1994–1995<br>Film · 2009</sub></td>
 <td align="center" valign="top" width="20%"><b>Ilo Ilo</b><br><sub>1997<br>Film · 2013</sub></td>
@@ -432,13 +432,13 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 <tr>
 <td align="center" valign="top" width="20%"><b>Osama</b><br><sub>unter den Taliban · vor 2001<br>Film · 2003</sub></td>
 <td align="center" valign="top" width="20%"><b>Blood Diamond</b><br><sub>1999<br>Film · 2006</sub></td>
-<td align="center" valign="top" width="20%"><b>Und dann der Regen – También la lluvia</b><br><sub>April 2000 · Film im Film ab 1492<br>Film · 2010</sub></td>
+<td align="center" valign="top" width="20%"><b>Und dann der Regen</b><br><sub>April 2000 · Film im Film ab 1492<br>Film · 2010</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/united-93"><img src="https://posters.movieposterdb.com/06_04/2006/0475276/s_109613_0475276_d95357f2.jpg?v=2" width="140" alt="Plakat zu Flug 93"></a><br><b>Flug 93</b><br><sub>11. September 2001<br>Film · 2006</sub></td>
 <td align="center" valign="top" width="20%"><b>Der Junge, der den Wind einfing</b><br><sub>2001–2002<br>Film · 2019</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/the-social-network"><img src="https://posters.movieposterdb.com/10_07/2010/1285016/s_1285016_e7b7dbae.jpg?v=2" width="140" alt="Plakat zu The Social Network"></a><br><b>The Social Network</b><br><sub>ab 2003<br>Film · 2010</sub></td>
-<td align="center" valign="top" width="20%"><b>The First Grader</b><br><sub>2003–2004 mit Rückblenden<br>Film · 2010</sub></td>
+<td align="center" valign="top" width="20%"><b>Der älteste Schüler der Welt</b><br><sub>2003–2004 mit Rückblenden<br>Film · 2010</sub></td>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/the-big-short"><img src="https://posters.movieposterdb.com/15_12/2015/1596363/s_1596363_1853e3fd.jpg?v=2" width="140" alt="Plakat zu The Big Short"></a><br><b>The Big Short</b> ★<br><sub>2005–2008<br>Film · 2015</sub></td>
 <td align="center" valign="top" width="20%"><b>Eine Perle Ewigkeit</b><br><sub>2000er-Jahre<br>Film · 2009</sub></td>
 <td align="center" valign="top" width="20%"><b>Timbuktu</b><br><sub>um 2012<br>Film · 2014</sub></td>
@@ -452,7 +452,7 @@ Vor rund 20.000 Jahren – 415 · 13 Titel
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/de/kabul/p/01M5X5FGBWW6922Q4AZQ0PH3M1"><img src="https://posters.movieposterdb.com/26_10/2025/32056314/s_kabul-movie-poster_93110ee5.jpg?v=2" width="140" alt="Plakat zu Kabul – Flucht aus der Hölle"></a><br><b>Kabul – Flucht aus der Hölle</b><br><sub>August 2021<br>Serie · 2025</sub></td>
-<td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/bucha/p/01M3BXHSAG5ECJMRF3VWS01GBJ"><img src="https://posters.movieposterdb.com/26_09/2024/24373036/s_bucha-movie-poster_becaf841.jpg?v=2" width="140" alt="Plakat zu Butscha Unbroken (Bucha)"></a><br><b>Butscha Unbroken (Bucha)</b><br><sub>Frühjahr 2022<br>Film · 2024</sub></td>
+<td align="center" valign="top" width="20%"><a href="https://movieposterdb.com/fr/bucha/p/01M3BXHSAG5ECJMRF3VWS01GBJ"><img src="https://posters.movieposterdb.com/26_09/2024/24373036/s_bucha-movie-poster_becaf841.jpg?v=2" width="140" alt="Plakat zu Butscha Unbroken"></a><br><b>Butscha Unbroken</b><br><sub>Frühjahr 2022<br>Film · 2024</sub></td>
 <td align="center" valign="top" width="20%"><b>Ich Capitano</b><br><sub>Gegenwart · um 2020<br>Film · 2023</sub></td>
 <td align="center" valign="top" width="20%"><b>Fancy Dance</b><br><sub>Gegenwart · 2020er-Jahre<br>Film · 2023</sub></td>
 <td align="center" valign="top" width="20%"><b>Adolescence</b> ★<br><sub>Gegenwart · 2020er-Jahre<br>Serie · 2025</sub></td>
