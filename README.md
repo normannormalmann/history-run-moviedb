@@ -10,13 +10,13 @@ Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enth
 
 ## Start
 
-Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt 74 Vorschauen von MoviePosterDB und sonst gestaltete Titelkarten. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
+Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Plakate sind von Wikipedia, MoviePosterDB und einzelnen weiteren Seiten eingebunden. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
 
 - **EN** oben rechts stellt die Seite auf Englisch um, **DE** zurück auf Deutsch. Beim ersten Besuch entscheidet die Sprache des Browsers.
 - Der **Zeitstrahl** bleibt beim Scrollen oben stehen und zeigt, in welcher Zeit du gerade bist. Ein Tippen oder Ziehen springt in eine andere Zeit. Mit den Pfeiltasten geht es Reihe für Reihe weiter.
 - Die **Weltkarte** (Globus neben der Ansichtsauswahl) zeigt jeden Titel an einem wichtigen Schauplatz. Beim Ziehen am Zeitstrahl wandert die Reise über die Karte. Mit einem Regionenfilter zoomt sie auf das Gebiet.
 - **Was schauen wir heute?** öffnet einen zufälligen ungesehenen Titel, passend zu den gesetzten Filtern.
-- In der Detailansicht führt **Wo läuft das?** zur Suche von JustWatch. Jeder Titel hat eine eigene Adresse, die du teilen kannst.
+- In der Detailansicht führt **Wo läuft das?** zur Suche von JustWatch. Daneben steht der passende Wikipedia-Artikel. Jeder Titel hat eine eigene Adresse, die du teilen kannst.
 - **Weltreise** zeigt die 137 später aufgenommenen Filme und Serien. Mit **Alle Routen** kehrst du zu allen 237 Titeln zurück.
 - Im **Regionenfilter** kannst du zum Beispiel Südostasien wählen oder ganz Asien erkunden. Er erfasst Handlungsorte und erzählte Perspektiven. Mehrere Zuordnungen sind möglich. Die Zuordnung sagt nichts über das Produktionsland aus.
 - Unter **24 Doppelabende entdecken** findest du thematische Paare. Über **Perspektivwechsel** in der Detailansicht gelangst du direkt zum zweiten Film.
@@ -70,9 +70,9 @@ Die erzeugte Datei liegt unter `dist/Filmzeitreise.html`. Das Titelpanorama ist 
 
 ## Bildrechte und Datenschutz
 
-[Alle 237 Bildnachweise](BILDNACHWEISE.md) sind auch in der Anwendung verlinkt. © Filmplakate und Seriencover bei den jeweiligen Rechteinhabern. Quellenhinweise ersetzen keine Veröffentlichungserlaubnis. Für 74 Titel kommt die [Vorschau-Einbettung von MoviePosterDB](https://movieposterdb.com/it/embed/docs) zum Einsatz. Bei den übrigen 163 Motiven ist eine öffentliche Nutzung nicht geklärt. Webseite und README zeigen sie deshalb nicht.
+[Alle 237 Bildnachweise](BILDNACHWEISE.md) sind auch in der Anwendung verlinkt. © Filmplakate und Seriencover bei den jeweiligen Rechteinhabern. Quellenhinweise ersetzen keine Veröffentlichungserlaubnis. Für 74 Titel kommt die [Vorschau-Einbettung von MoviePosterDB](https://movieposterdb.com/it/embed/docs) zum Einsatz. Die übrigen 163 Motive bindet die Webseite von den verlinkten Fundstellen ein, die meisten von Wikipedia. Eine Erlaubnis der Rechteinhaber ist dafür nicht nachgewiesen. Diese README zeigt sie nicht.
 
-Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Unter **Fortschritt & Einstellungen** lassen sich die Plakate abschalten. Die Wahl speichert der Browser lokal. Die lokale Datei lädt alle Motive ohne Rückfrage. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
+Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Unter **Fortschritt & Einstellungen** lassen sich die Plakate abschalten. Die Wahl speichert der Browser lokal. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
 
 <!-- KATALOG:START -->
 ## Katalog

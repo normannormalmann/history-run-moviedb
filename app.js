@@ -152,16 +152,12 @@ function init(){
   }else if(wanted){english();translatePage()}
   // Der Titel in der jeweils anderen Sprache ist ebenfalls auffindbar.
   const list=globalThis.FILME.map((f,index)=>({...f,pos:index+1,x:timePos(f.when),xy:project(...ORTE[f.id]),keywords:keywords(f)+' '+searchable(f.german?.title||globalThis.ENGLISCH?.[f.id]?.[0]||'')})), $=id=>document.getElementById(id);
-  // Im Netz erscheinen nur die Vorschauen von MoviePosterDB; alle Motive zeigt nur die lokale Datei.
   const local=location.protocol==='file:';
   const SITE='https://normannormalmann.github.io/history-run-moviedb/';
   const storeKey='filmzeitreise.1', legacy='zeitreise-spielfilme-100-v1';
   const base={chapter:0,route:'all',region:'',shelf:'',type:'',lens:'',search:'',unseen:false};
   let state={...base},seen=new Set(),saved=new Set(),view='grid',images,ok=true;
-  // Im Netz laden die Vorschauen von MoviePosterDB, bis jemand sie abschaltet: null = nichts gewählt.
-  let consent=null;
-  images=local?'all':'mpdb';
-  const agree=yes=>{consent=yes;images=yes?'mpdb':'none'};
+  images='all';
   let active=null,visible=[],timer,lastScroll=0,detailList=[],focusTarget=null;
   const byId=id=>list.find(x=>x.id===id);
   $('region').append(...Object.entries(REGIONS).map(([key,title])=>new Option(title,key)));
@@ -169,8 +165,7 @@ function init(){
     const raw=JSON.parse(localStorage.getItem(storeKey)||localStorage.getItem(legacy)||'[]');
     ({seen,saved}=parseProgress(list,raw));
     if(['rows','map'].includes(raw.view))view=raw.view;
-    if(!local){if(typeof raw.posters==='boolean')agree(raw.posters)}
-    else if(['none','mpdb'].includes(raw.images))images=raw.images;
+    if(raw.images==='none'||raw.posters===false)images='none';
   }catch{ok=false}
   const icons={
     globe:'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
@@ -190,14 +185,14 @@ function init(){
   const link=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';
   const titles=n=>t('Titel',n===1?'title':'titles');
   const pressed=(e,n)=>e.setAttribute('aria-pressed',String(n));
-  const progress=()=>({version:1,seen:[...seen],saved:[...saved],view,...(local?{images}:consent===null?{}:{posters:consent})});
+  const progress=()=>({version:1,seen:[...seen],saved:[...saved],view,images});
   // Ein anderer Tab kann inzwischen etwas geändert haben. Der gespeicherte Stand gilt, solange Speichern klappt.
   let stale=false;
   function sync(){
     if(!ok)return;
     try{const raw=localStorage.getItem(storeKey);if(!raw)return;
       const data=JSON.parse(raw);({seen,saved}=parseProgress(list,data));
-      if(!local&&typeof data.posters==='boolean')agree(data.posters);
+      if(['none','all'].includes(data.images))images=data.images;
     }catch{}
   }
   addEventListener('storage',e=>{
@@ -217,7 +212,7 @@ function init(){
     timer=setTimeout(()=>$('toast').hidden=true,3200);
   }
   function art(f,detail=false){
-    const show=images==='all'||(images==='mpdb'&&f.provider==='MoviePosterDB');
+    const show=images==='all';
     return '<span class="poster'+(detail?' contain':'')+'" style="--crop:'+(34+f.id*17%63)+'%">'+
       '<span class="fallback" aria-hidden="true"><small>'+pad(f.pos)+' / '+list.length+'</small><i></i><strong>'+esc(f.title)+'</strong><small>'+f.year+'</small></span>'+
       (show?'<img loading="'+(detail?'eager':'lazy')+'" decoding="async" src="'+esc(f.poster)+'" alt="'+(detail?esc(t('Plakat oder Cover zu ','Poster or cover for ')+f.title):'')+'">':'')+
@@ -588,6 +583,13 @@ function init(){
       else{await navigator.clipboard.writeText(url);toast(t('Link kopiert.','Link copied.'))}
     }catch(e){if(e.name!=='AbortError')toast(url)}
   }
+  // Artikel in der eigenen Sprache, sonst in der anderen.
+  function article(f){
+    const lang=f.wiki[LANG]?LANG:Object.keys(f.wiki)[0],url=f.wiki[lang],host=new URL(url).hostname;
+    if(!host.endsWith('wikipedia.org'))return link(url,'Letterboxd');
+    const site=host.split('.')[0];
+    return link(url,'Wikipedia'+(site===LANG?'':' ('+site.toUpperCase()+')'));
+  }
   function streams(f){
     const find=encodeURIComponent(f.title),[speech,land='']=navigator.language.split('-');
     if(LANG==='de'||speech==='de')return 'https://www.justwatch.com/de/Suche?q='+find;
@@ -610,6 +612,7 @@ function init(){
       <div class="actions where">
         ${link(streams(f),t('Wo läuft das? JustWatch','Where to watch? JustWatch'))}
         ${link('https://www.youtube.com/results?search_query='+encodeURIComponent(t(f.also||f.title,f.title)+' '+f.year),'YouTube')}
+        ${article(f)}
         <button id="share">${t('Link teilen','Share link')}</button>
       </div>
       <div class="note"><strong>${LENSES[f.lens]}</strong><p>${esc(f.history)}</p></div>
@@ -714,7 +717,7 @@ function init(){
     <p>Mit den Pfeiltasten wechselst du zwischen Titeln. Escape schließt das Fenster. Mit / springst du in die Suche.</p>`);
   $('credits').onclick=()=>sheet(t('Bildnachweise','Image credits'),`
     <p>${t('© Plakate, Cover und Werbemotive bei den jeweiligen Rechteinhabern. Die Links führen zu den Fundstellen. Die genannten Bildquellen sind nicht zwingend die Rechteinhaber.','© Posters, covers and promotional images belong to their respective rights holders. The links lead to where the images were found. The sources named are not necessarily the rights holders.')}</p>
-    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} ${t('kleine Vorschauen über','small previews via')} ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. ${t('Die übrigen','The other')} ${list.filter(f=>f.provider!=='MoviePosterDB').length} ${local?t('Motive stammen von den unten verlinkten externen Seiten. Eine Freigabe zur Weiterveröffentlichung dieser Motive ist nicht nachgewiesen.','images come from the external sites linked below. Permission to republish these images has not been established.'):t('Titel erscheinen hier als gestaltete Titelkarte. Der Link führt zu einer Fundstelle des Plakats.','titles appear here as designed title cards. The link leads to a place where the poster can be found.')} ${t('Das Panorama wurde für dieses Projekt mit OpenAI erstellt.','The panorama was created for this project with OpenAI.')}</p>
+    <p>${list.filter(f=>f.provider==='MoviePosterDB').length} ${t('kleine Vorschauen über','small previews via')} ${link('https://movieposterdb.com/it/embed/docs','MoviePosterDB')}. ${t('Die übrigen','The other')} ${list.filter(f=>f.provider!=='MoviePosterDB').length} ${t('Motive sind von den unten verlinkten Seiten eingebunden, die meisten von Wikipedia. Eine Freigabe zur Weiterveröffentlichung ist nicht nachgewiesen.','images are embedded from the sites linked below, most of them from Wikipedia. Permission to republish them has not been established.')} ${t('Das Panorama wurde für dieses Projekt mit OpenAI erstellt.','The panorama was created for this project with OpenAI.')}</p>
     <table><thead><tr><th>${t('Titel','Title')}</th><th>${t('Bildquelle','Image source')}</th></tr></thead><tbody>${list.map(f=>'<tr><td>'+pad(f.pos)+' · '+esc(f.title)+'</td><td>'+link(f.credit,f.provider)+'</td></tr>').join('')}</tbody></table>`);
   $('manage').onclick=()=>{
     sheet(t('Fortschritt &amp; Einstellungen','Progress &amp; settings'),`
@@ -723,9 +726,9 @@ function init(){
       <p id="feedback" role="status">${t('Beim Einlesen werden beide Listen zusammengeführt.','Loading a backup merges both lists.')}</p>
       <h3>${t('Externe Bildquellen','External image sources')}</h3>
       <p>${t('Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Du kannst sie hier abschalten. Ohne externe Bilder erscheinen gestaltete Titelkarten.','When posters load, the image server receives connection data such as your IP address. You can switch them off here. Without external images you see designed title cards.')}</p>
-      <label class="choice"><select aria-label="${t('Bildquellen','Image sources')}" id="images">${local?'<option value="all">'+t('Alle externen Motive','All external images')+'</option>':''}<option value="mpdb">${t('Nur MoviePosterDB','MoviePosterDB only')}</option><option value="none">${t('Nur lokale Titelkarten','Local title cards only')}</option></select></label>`);
+      <label class="choice"><select aria-label="${t('Plakate','Posters')}" id="images"><option value="all">${t('Plakate anzeigen','Show posters')}</option><option value="none">${t('Nur lokale Titelkarten','Local title cards only')}</option></select></label>`);
     $('images').value=images;
-    $('images').onchange=e=>{if(local)images=e.target.value;else agree(e.target.value==='mpdb');persist();render()};
+    $('images').onchange=e=>{images=e.target.value;persist();render()};
     $('download').onclick=()=>{
       const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(progress(),null,2)],{type:'application/json'}));a.download='Filmzeitreise-Fortschritt.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2500);
     };

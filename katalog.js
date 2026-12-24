@@ -20,6 +20,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/20_01/2018/4244998/s_4244998_9fd34664.jpg?v=2",
     "credit": "https://movieposterdb.com/alpha-2018/p/01DXF5RN7R10ZVEDCA2GEWJ447",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Alpha_(2018)","en":"https://en.wikipedia.org/wiki/Alpha_(2018_film)"},
     "regions": [
       "eu"
     ],
@@ -42,9 +43,10 @@ globalThis.FILME = [
       "https://www.filmportal.de/film/der-mann-aus-dem-eis_2f3c58a054de47e4bfd68ad1f9efcca2"
     ],
     "year": 2017,
-    "poster": "https://www.filmladen.at/wp-content/uploads/mannausdemeis_plakat-427x600%402x.jpg",
-    "credit": "https://www.filmladen.at/film/der-mann-aus-dem-eis/",
-    "provider": "filmladen.at",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d3/Iceman_2017_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Iceman_2017_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Mann_aus_dem_Eis","en":"https://en.wikipedia.org/wiki/Iceman_(2017_film)"},
     "regions": [
       "eu"
     ],
@@ -71,6 +73,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_04/2015/3214310/s_3214310_3a0889ed.jpg?v=2",
     "credit": "https://movieposterdb.com/tut",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Tut_%E2%80%93_Der_gr%C3%B6%C3%9Fte_Pharao_aller_Zeiten","en":"https://en.wikipedia.org/wiki/Tut_(miniseries)"},
     "regions": [
       "af"
     ],
@@ -96,6 +99,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/04_12/2004/0332452/s_308_0332452_8a38e6b8.jpg?v=2",
     "credit": "https://movieposterdb.com/de/troja",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Troja_(Film)","en":"https://en.wikipedia.org/wiki/Troy_(film)"},
     "regions": [
       "eu",
       "wa"
@@ -122,6 +126,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/07_12/2006/416449/s_416449_5fbcef24.jpg?v=2",
     "credit": "https://movieposterdb.com/de/300",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/300_(Film)","en":"https://en.wikipedia.org/wiki/300_(film)"},
     "regions": [
       "eu"
     ],
@@ -147,6 +152,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/12_03/2004/346491/s_346491_39984823.jpg?v=2",
     "credit": "https://movieposterdb.com/de/alexander",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Alexander_(Film)","en":"https://en.wikipedia.org/wiki/Alexander_(2004_film)"},
     "regions": [
       "eu",
       "wa",
@@ -175,6 +181,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Asoka_%282001_film%29.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Asoka_(2001_film).jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Asoka_%E2%80%93_Der_Weg_des_Kriegers","en":"https://en.wikipedia.org/wiki/Asoka_(2001_film)"},
     "regions": [
       "su"
     ],
@@ -200,6 +207,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_01/2002/0299977/s_5226_0299977_936125c2.jpg?v=2",
     "credit": "https://movieposterdb.com/de/hero",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Hero_(2002)","en":"https://en.wikipedia.org/wiki/Hero_(2002_film)"},
     "regions": [
       "oa"
     ],
@@ -226,6 +234,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/08_08/2005/384766/s_384766_2a72266d.jpg?v=2",
     "credit": "https://movieposterdb.com/rome",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Rom_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Rome_(TV_series)"},
     "regions": [
       "eu",
       "af"
@@ -252,6 +261,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/21_11/2020/9184986/s_9184986_cad0c2a2.jpg?v=2",
     "credit": "https://movieposterdb.com/barbarians-2020",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Barbaren_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Barbarians_(2020_TV_series)"},
     "regions": [
       "eu"
     ],
@@ -277,6 +287,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/11_05/2000/172495/s_172495_d5884014.jpg?v=2",
     "credit": "https://movieposterdb.com/de/gladiator",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Gladiator_(Film)","en":"https://en.wikipedia.org/wiki/Gladiator_(2000_film)"},
     "regions": [
       "eu"
     ],
@@ -302,6 +313,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/09_02/2008/425637/s_425637_9d10b864.jpg?v=2",
     "credit": "https://movieposterdb.com/chi-bi/p/013YB0375GE7AW51M5D8MX4A2Z",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Red_Cliff_(Film)","en":"https://en.wikipedia.org/wiki/Red_Cliff_(film)"},
     "regions": [
       "oa"
     ],
@@ -326,6 +338,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/10_02/2009/1186830/s_1186830_1e7b5e96.jpg?v=2",
     "credit": "https://movieposterdb.com/de/agora-die-saulen-des-himmels",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Agora_%E2%80%93_Die_S%C3%A4ulen_des_Himmels","en":"https://en.wikipedia.org/wiki/Agora_(film)"},
     "regions": [
       "af"
     ],
@@ -351,6 +364,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/20_01/2018/6931414/s_6931414_64cd9b7a.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/the-great-battle",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Great_Battle","en":"https://en.wikipedia.org/wiki/The_Great_Battle_(film)"},
     "regions": [
       "oa"
     ],
@@ -376,6 +390,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/14_05/2013/2306299/s_2306299_fb7d96ff.jpg?v=2",
     "credit": "https://movieposterdb.com/de/vikings",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Vikings_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Vikings_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -400,6 +415,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_07/2015/4179452/s_4179452_80ee4fd1.jpg?v=2",
     "credit": "https://movieposterdb.com/de/the-last-kingdom/p/019TVEJBN04QD3GXB8GKNMF8T4",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Last_Kingdom_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/The_Last_Kingdom_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -424,6 +440,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_04/2022/11138512/s_the-northman-movie-poster_8a2c67a2.jpg?v=2",
     "credit": "https://movieposterdb.com/the-northman/p/01GX1PDYKRT6XQJC2EAXS8HETK",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Northman","en":"https://en.wikipedia.org/wiki/The_Northman"},
     "regions": [
       "eu"
     ],
@@ -448,9 +465,10 @@ globalThis.FILME = [
       "https://www.isuma.tv/atanarjuat/facts-glance"
     ],
     "year": 2001,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTcxOTI3OTEtYzk1MS00NzIyLThjZDAtZWE3ZDBhZGYzMDRiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt0285441/reviews/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Atanarjuatposter.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Atanarjuatposter.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Atanarjuat_%E2%80%93_Die_Legende_vom_schnellen_L%C3%A4ufer","en":"https://en.wikipedia.org/wiki/Atanarjuat:_The_Fast_Runner"},
     "regions": [],
     "when": 1000
   },
@@ -473,6 +491,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/13_07/2013/2101473/s_2101473_00c4b14c.jpg?v=2",
     "credit": "https://movieposterdb.com/the-physician/p/017ZC4K4X0E2HXPS15Y8Q9BPEH",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Medicus_(Film)","en":"https://en.wikipedia.org/wiki/The_Physician_(2013_film)"},
     "regions": [
       "eu",
       "wa"
@@ -499,6 +518,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/10_11/2010/1453159/s_1453159_72987be8.jpg?v=2",
     "credit": "https://movieposterdb.com/it/i-pilastri-della-terra",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_S%C3%A4ulen_der_Erde_(Film)","en":"https://en.wikipedia.org/wiki/The_Pillars_of_the_Earth_(miniseries)"},
     "regions": [
       "eu"
     ],
@@ -524,6 +544,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/09_02/2005/320661/s_320661_7819a0c2.jpg?v=2",
     "credit": "https://movieposterdb.com/kingdom-of-heaven/p/013XJJ1WM060E2RQ2VJDGDYV0D",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/K%C3%B6nigreich_der_Himmel","en":"https://en.wikipedia.org/wiki/Kingdom_of_Heaven_(film)"},
     "regions": [
       "eu",
       "wa"
@@ -549,6 +570,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/08_08/2007/416044/s_416044_16732104.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/mongol",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Mongole","en":"https://en.wikipedia.org/wiki/Mongol_(film)"},
     "regions": [
       "oa"
     ],
@@ -573,6 +595,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c3/Keita%21.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Keita!.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Ke%C3%AFta!_l%27H%C3%A9ritage_du_griot"},
     "regions": [
       "af"
     ],
@@ -598,6 +621,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Yeelen.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Yeelen.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_Licht_(1987)","en":"https://en.wikipedia.org/wiki/Yeelen"},
     "regions": [
       "af"
     ],
@@ -623,6 +647,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/20_01/2018/6679794/s_6679794_c2f7de07.jpg?v=2",
     "credit": "https://movieposterdb.com/outlaw-king/p/01DXF5R9GRDYVEDT3SEF7B1YVS",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Outlaw_King","en":"https://en.wikipedia.org/wiki/Outlaw_King"},
     "regions": [
       "eu"
     ],
@@ -647,6 +672,7 @@ globalThis.FILME = [
     "poster": "https://de.web.img3.acsta.net/pictures/19/03/06/18/09/5361995.jpg",
     "credit": "https://www.filmstarts.de/serien/22858/bilder/detail/?cmediafile=21599838",
     "provider": "filmstarts.de",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Name_der_Rose_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/The_Name_of_the_Rose_(miniseries)"},
     "regions": [
       "eu"
     ],
@@ -672,6 +698,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/21_11/2021/4244994/s_4244994_5e36f0ea.jpg?v=2",
     "credit": "https://movieposterdb.com/the-last-duel",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Last_Duel","en":"https://en.wikipedia.org/wiki/The_Last_Duel_(2021_film)"},
     "regions": [
       "eu"
     ],
@@ -693,9 +720,10 @@ globalThis.FILME = [
       "https://www.kino.de/film/the-king-2019/"
     ],
     "year": 2019,
-    "poster": "https://fwcdn.pl/fpo/74/62/817462/7896483_1.3.jpg",
-    "credit": "https://www.filmweb.pl/film/Kr%C3%B3l-2019-817462/vod",
-    "provider": "filmweb.pl",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/24/The_King_poster.jpeg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_King_poster.jpeg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_King_(2019)","en":"https://en.wikipedia.org/wiki/The_King_(2019_film)"},
     "regions": [
       "eu"
     ],
@@ -718,9 +746,10 @@ globalThis.FILME = [
       "https://www.fernsehserien.de/die-medici-herrscher-von-florenz/episodenguide/staffel-1/33896"
     ],
     "year": 2016,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTJiYWFjMTYtY2MwMy00NWY1LTlkNDktNzViMzE4MmViYmQ1XkEyXkFqcGc%40._V1_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTJiYWFjMTYtY2MwMy00NWY1LTlkNDktNzViMzE4MmViYmQ1XkEyXkFqcGc%40._V1_SX500.jpg",
     "credit": "https://www.imdb.com/title/tt5057130/mediaviewer/rm2057274625/",
     "provider": "imdb.com",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Medici","en":"https://en.wikipedia.org/wiki/Medici_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -743,9 +772,10 @@ globalThis.FILME = [
       "https://www.rogerebert.com/reviews/1492-conquest-of-paradise-1992"
     ],
     "year": 1992,
-    "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p14302_p_v10_ag.jpg",
-    "credit": "https://www.rottentomatoes.com/m/1492_conquest_of_paradise",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/61/1492film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:1492film.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/1492_%E2%80%93_Die_Eroberung_des_Paradieses","en":"https://en.wikipedia.org/wiki/1492:_Conquest_of_Paradise"},
     "regions": [
       "ka",
       "eu"
@@ -773,6 +803,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/06_09/2006/0472043/s_135275_0472043_3a1b3635.jpg?v=2",
     "credit": "https://movieposterdb.com/de/apocalypto",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Apocalypto","en":"https://en.wikipedia.org/wiki/Apocalypto"},
     "regions": [
       "ka"
     ],
@@ -796,9 +827,10 @@ globalThis.FILME = [
       "https://noisefilmpr.com/projects/last-queen"
     ],
     "year": 2022,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODZlMzhlZTMtNWJhMC00ODQ0LTk2NWYtOWZmM2FmYThjYzMzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODZlMzhlZTMtNWJhMC00ODQ0LTk2NWYtOWZmM2FmYThjYzMzXkEyXkFqcGc%40._V1_SX500.jpg",
     "credit": "https://www.imdb.com/title/tt18039808/",
     "provider": "imdb.com",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_Last_Queen_(film)"},
     "regions": [
       "af"
     ],
@@ -824,6 +856,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/06_05/2003/0309820/s_110360_0309820_a4ab6f95.jpg?v=2",
     "credit": "https://movieposterdb.com/es/lutero/p/011BTHKWFRQNX0FA842B4Z5F0B",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Luther_(2003)","en":"https://en.wikipedia.org/wiki/Luther_(2003_film)"},
     "regions": [
       "eu"
     ],
@@ -846,9 +879,10 @@ globalThis.FILME = [
       "https://www.sensacine.com.mx/series/serie-23708/"
     ],
     "year": 2019,
-    "poster": "https://m.media-amazon.com/images/S/pv-target-images/e068c2bb6e821305de8842293d45ba708734c0d0a951c9f22aaa983ac1b79aaa.jpg",
-    "credit": "https://www.primevideo.com/detail/Hern%C3%A1n/0O738B0LJ4BGEI3LQD3EGSS262",
-    "provider": "primevideo.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2c/Hern%C3%A1n_p%C3%B3ster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Hern%C3%A1n_p%C3%B3ster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Hern%C3%A1n_(TV_series)"},
     "regions": [
       "ka"
     ],
@@ -870,9 +904,10 @@ globalThis.FILME = [
       "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=77394"
     ],
     "year": 2011,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDc5ZTQ2YTUtNGI0Mi00NzE4LWFmYWUtZWE2NDIwMTg4MmY2XkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/title/tt1745863/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/ce/Urumi_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Urumi_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Urumi_(film)"},
     "regions": [
       "su"
     ],
@@ -894,9 +929,10 @@ globalThis.FILME = [
       "https://www.smithsonianmag.com/history/the-real-story-behind-wolf-hall-and-the-fall-of-thomas-cromwell-henry-viiis-most-controversial-adviser-180986258/"
     ],
     "year": 2015,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NjIzNzctM2NlMC00OTM5LTk0N2YtMGZlYTAzYzRmMzEyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NjIzNzctM2NlMC00OTM5LTk0N2YtMGZlYTAzYzRmMzEyXkEyXkFqcGc%40._V1_SX500.jpg",
     "credit": "https://www.imdb.com/title/tt3556920/",
     "provider": "imdb.com",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/W%C3%B6lfe_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Wolf_Hall_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -919,9 +955,10 @@ globalThis.FILME = [
       "https://www.cinema.com/articles/2052/legend-of-suriyothai-the-historical-notes.phtml"
     ],
     "year": 2001,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTIwNzU2NDU2NF5BMl5BanBnXkFtZTcwNzk0MTAwMQ%40%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt0290879/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/75/Suriyothaibox.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Suriyothaibox.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_Legend_of_Suriyothai"},
     "regions": [
       "se"
     ],
@@ -947,6 +984,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Como_Era_Gostoso_o_Meu_Franc%C3%AAs.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/How_Tasty_Was_My_Little_Frenchman"},
     "regions": [
       "sa"
     ],
@@ -972,6 +1010,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/commons/6/68/Aguirre%2C_The_Wrath_of_God_%28New_Yorker_Films%2C_1977%29.jpg",
     "credit": "https://commons.wikimedia.org/wiki/File:Aguirre%2C_The_Wrath_of_God_(New_Yorker_Films%2C_1977).jpg",
     "provider": "Wikimedia Commons",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Aguirre,_der_Zorn_Gottes","en":"https://en.wikipedia.org/wiki/Aguirre,_the_Wrath_of_God"},
     "regions": [
       "sa"
     ],
@@ -997,6 +1036,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/08_11/2007/449994/s_449994_cf2b012e.jpg?v=2",
     "credit": "https://movieposterdb.com/jodhaa-akbar",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Jodhaa_Akbar","en":"https://en.wikipedia.org/wiki/Jodhaa_Akbar"},
     "regions": [
       "su"
     ],
@@ -1022,6 +1062,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c8/Seven_Samurai_Poster.png",
     "credit": "https://en.wikipedia.org/wiki/File:Seven_Samurai_Poster.png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_sieben_Samurai","en":"https://en.wikipedia.org/wiki/Seven_Samurai"},
     "regions": [
       "oa"
     ],
@@ -1045,9 +1086,10 @@ globalThis.FILME = [
       "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?category=ALL&mode=INDEX_FILMS_LIST&movieCd=20129370&pageIndex=1&pageRowSize=10&peopleCd=&s_genre=ALL&searchKeyword=Roaring+Currents+&searchType=ALL&strMenuId=010401&userId="
     ],
     "year": 2014,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmEyOTJiMzMtNzY4ZC00MGRkLWE0OWMtYzE5ZDcxM2UwMWM3XkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/title/tt3541262/mediaviewer/rm533750528/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/3a/Battle_of_Myeongryang_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Battle_of_Myeongryang_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Admiral_%E2%80%93_Roaring_Currents","en":"https://en.wikipedia.org/wiki/The_Admiral:_Roaring_Currents"},
     "regions": [
       "oa"
     ],
@@ -1072,6 +1114,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_12/2023/2788316/s_shogun-movie-poster_0c0e7812.jpg?v=2",
     "credit": "https://movieposterdb.com/es/shogun/p/01HHA5Y3M8AE9YPDPEVD785BB3",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Sh%C5%8Dgun_(2024)","en":"https://en.wikipedia.org/wiki/Sh%C5%8Dgun_(2024_TV_series)"},
     "regions": [
       "oa"
     ],
@@ -1097,6 +1140,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/16/Mughal-e-Azam.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Mughal-e-Azam.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Mughal-e-Azam","en":"https://en.wikipedia.org/wiki/Mughal-e-Azam"},
     "regions": [
       "su"
     ],
@@ -1119,9 +1163,10 @@ globalThis.FILME = [
       "https://www.nps.gov/people/pocahontas.htm?pubDate=20250623"
     ],
     "year": 2005,
-    "poster": "https://www.impawards.com/2005/posters/new_world_ver9.jpg",
-    "credit": "https://www.impawards.com/2005/new_world_ver9.html",
-    "provider": "impawards.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ed/The_New_World_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_New_World_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_New_World","en":"https://en.wikipedia.org/wiki/The_New_World_(2005_film)"},
     "regions": [
       "us"
     ],
@@ -1144,9 +1189,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/622702/die-drei-musketiere-milady"
     ],
     "year": 2023,
-    "poster": "https://de.web.img2.acsta.net/c_620_826/pictures/23/02/08/11/04/0295087.jpg",
-    "credit": "https://www.filmstarts.de/kritiken/288402.html",
-    "provider": "filmstarts.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/69/The_Three_Musketeers_-_D%27Artagnan_%282023%29_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Three_Musketeers_-_D%27Artagnan_(2023)_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_drei_Musketiere_%E2%80%93_D%E2%80%99Artagnan","en":"https://en.wikipedia.org/wiki/The_Three_Musketeers:_D%27Artagnan"},
     "regions": [
       "eu"
     ],
@@ -1173,6 +1219,7 @@ globalThis.FILME = [
     "poster": "https://images.plex.tv/photo?size=large-1280&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FkY5IMnZzxs1tr5Ic7ArEPoQz0ro.jpg",
     "credit": "https://watch.plex.tv/movie/sultan-agung-tahta-perjuangan-cinta",
     "provider": "Plex",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Sultan_Agung_Mataram_1628"},
     "regions": [
       "se"
     ],
@@ -1198,6 +1245,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/19_12/2017/7160176/s_7160176_6c21a702.jpg?v=2",
     "credit": "https://movieposterdb.com/namhansanseong",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Fortress_(Film)","en":"https://en.wikipedia.org/wiki/The_Fortress_(2017_film)"},
     "regions": [
       "oa"
     ],
@@ -1223,6 +1271,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/3/36/Silence_%282016_film%29.png",
     "credit": "https://en.wikipedia.org/wiki/File:Silence_(2016_film).png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Silence_(Film)","en":"https://en.wikipedia.org/wiki/Silence_(2016_film)"},
     "regions": [
       "oa"
     ],
@@ -1248,6 +1297,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/08_01/2003/335119/s_335119_68541c5a.jpg?v=2",
     "credit": "https://movieposterdb.com/de/das-madchen-mit-einem-perlenohrring",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_M%C3%A4dchen_mit_dem_Perlenohrring_(Film)","en":"https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring_(film)"},
     "regions": [
       "eu"
     ],
@@ -1272,6 +1322,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_12/2015/3830558/s_3830558_42aa01c6.jpg?v=2",
     "credit": "https://movieposterdb.com/versailles-2015/p/01A5P5GK98W0HQMRAAVZD7PZWE",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Versailles_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Versailles_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -1296,6 +1347,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Quilombo_FilmPoster.jpeg",
     "credit": "https://en.wikipedia.org/wiki/File:Quilombo_FilmPoster.jpeg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Quilombo_(film)"},
     "regions": [
       "sa"
     ],
@@ -1320,6 +1372,7 @@ globalThis.FILME = [
     "poster": "https://metadata-static.plex.tv/a/gracenote/a0e2355cb2741b72609616aac1c005e7.jpg",
     "credit": "https://watch.plex.tv/movie/adanggaman",
     "provider": "Plex",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Adanggaman"},
     "regions": [
       "af"
     ],
@@ -1344,6 +1397,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Ceddo_1977.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Ceddo_1977.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Ceddo_(film)"},
     "regions": [
       "af"
     ],
@@ -1368,6 +1422,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/22_08/2018/5083738/s_5083738_2926cefe.png?v=2",
     "credit": "https://movieposterdb.com/the-favourite/p/01GA3YHJ10S20X196D6GSSK0BV",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Favourite_%E2%80%93_Intrigen_und_Irrsinn","en":"https://en.wikipedia.org/wiki/The_Favourite_(2018_film)"},
     "regions": [
       "eu"
     ],
@@ -1390,9 +1445,10 @@ globalThis.FILME = [
       "https://whatson.bfi.org.uk/LFF/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=deadlands"
     ],
     "year": 2014,
-    "poster": "https://images.squarespace-cdn.com/content/v1/57d1def615d5dba01a341040/1474315508111-RR1S9UFXL5OM7HY5MYVT/Magnolia_TheDeadLands_10865MAG-WW.jpg",
-    "credit": "https://www.magnetreleasingfilms.com/action",
-    "provider": "magnetreleasingfilms.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e2/The_Dead_Lands.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Dead_Lands.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_Dead_Lands"},
     "regions": [
       "oz"
     ],
@@ -1419,6 +1475,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c1/The_Mission_%281986_film_poster%29.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Mission_(1986_film_poster).jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Mission_(Film)","en":"https://en.wikipedia.org/wiki/The_Mission_(1986_film)"},
     "regions": [
       "sa"
     ],
@@ -1444,6 +1501,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/f4/Bang_Rajan_film_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Bang_Rajan_film_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Bang_Rajan_%E2%80%93_Kampf_der_Verlorenen","en":"https://en.wikipedia.org/wiki/Bang_Rajan_(film)"},
     "regions": [
       "se"
     ],
@@ -1468,6 +1526,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/12_02/2012/1276419/s_1276419_690851b6.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/royal-affair",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_K%C3%B6nigin_und_der_Leibarzt","en":"https://en.wikipedia.org/wiki/A_Royal_Affair"},
     "regions": [
       "eu"
     ],
@@ -1490,9 +1549,10 @@ globalThis.FILME = [
       "https://www.hbomax.com/la/en/show/6437fc79-b0cf-4a1f-8fc0-f214c8c060d7"
     ],
     "year": 2008,
-    "poster": "https://prdaficalmjediwestussa.blob.core.windows.net/images/2019/06/johnadams.jpg",
-    "credit": "https://www.afi.com/award/afi-awards-2008/",
-    "provider": "afi.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/73/JohnAdamsHBO.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:JohnAdamsHBO.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/John_Adams_%E2%80%93_Freiheit_f%C3%BCr_Amerika","en":"https://en.wikipedia.org/wiki/John_Adams_(miniseries)"},
     "regions": [
       "us"
     ],
@@ -1517,6 +1577,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/12_04/2012/1753813/s_1753813_e42f61e6.jpg?v=2",
     "credit": "https://movieposterdb.com/es/adios-a-la-reina",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Leb_wohl,_meine_K%C3%B6nigin!","en":"https://en.wikipedia.org/wiki/Farewell,_My_Queen"},
     "regions": [
       "eu"
     ],
@@ -1539,9 +1600,10 @@ globalThis.FILME = [
       "https://tv.apple.com/de/movie/ein-volk-und-sein-konig/umc.cmc.3yrdh3uxdt970o5bttwj27319"
     ],
     "year": 2018,
-    "poster": "https://fr.web.img4.acsta.net/pictures/18/09/05/14/22/0215512.jpg",
-    "credit": "https://www.allocine.fr/film/fichefilm-256870/photos/detail/?cmediafile=21541679",
-    "provider": "allocine.fr",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/63/One_Nation%2C_One_King_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:One_Nation,_One_King_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/One_Nation,_One_King"},
     "regions": [
       "eu"
     ],
@@ -1567,6 +1629,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Zama_%282017_film%29.png",
     "credit": "https://en.wikipedia.org/wiki/File:Zama_(2017_film).png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Zama_(Film)","en":"https://en.wikipedia.org/wiki/Zama_(film)"},
     "regions": [
       "sa"
     ],
@@ -1589,9 +1652,10 @@ globalThis.FILME = [
       "https://www.africanfilmfestival.org/2013/toussaint-louverture/"
     ],
     "year": 2012,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzUzODMxMzQtYTgyYi00MWQ1LTlhZmMtNzBhYWUzZGU0NGNjXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt2062690/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/fb/Toussaint_Louverture_dvd_cover.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Toussaint_Louverture_dvd_cover.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Toussaint_Louverture_(film)"},
     "regions": [
       "ka"
     ],
@@ -1619,6 +1683,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_10/2002/0253839/s_61261_0253839_4ac48582.jpg?v=2",
     "credit": "https://movieposterdb.com/napoleon-2002",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Napoleon_(2002)","en":"https://en.wikipedia.org/wiki/Napol%C3%A9on_(miniseries)"},
     "regions": [
       "eu"
     ],
@@ -1643,6 +1708,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/2/27/Adieu_Bonaparte.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Adieu_Bonaparte.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Adieu_Bonaparte"},
     "regions": [
       "af"
     ],
@@ -1667,6 +1733,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/06_05/2003/0311113/s_114869_0311113_bdd9cdb3.jpg?v=2",
     "credit": "https://movieposterdb.com/de/master-and-commander-bis-ans-ende-der-welt",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Master_and_Commander_%E2%80%93_Bis_ans_Ende_der_Welt","en":"https://en.wikipedia.org/wiki/Master_and_Commander:_The_Far_Side_of_the_World"},
     "regions": [
       "sa",
       "eu"
@@ -1693,6 +1760,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/16_01/2016/3910804/s_3910804_2a3cb7f7.jpg?v=2",
     "credit": "https://movieposterdb.com/it/war-peace",
     "provider": "MoviePosterDB",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/War_&_Peace_(2016_TV_series)"},
     "regions": [
       "eu"
     ],
@@ -1716,9 +1784,10 @@ globalThis.FILME = [
       "https://sede.mcu.gob.es/CatalogoICAA/Peliculas/Detalle?Pelicula=54112"
     ],
     "year": 2013,
-    "poster": "https://cohenmedia.net/userFiles/uploads/filmtrack/05CD47F9-C3C1-E311-A4A4-D4AE527C3B65/TheLiberatorPoster.jpg",
-    "credit": "https://cohenmedia.net/product/the-liberator",
-    "provider": "cohenmedia.net",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9e/The_Liberator_movie_poster%2C_United_States.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Liberator_movie_poster,_United_States.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Liberator_(Film)","en":"https://en.wikipedia.org/wiki/The_Liberator_(film)"},
     "regions": [
       "sa"
     ],
@@ -1743,6 +1812,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/26_06/2017/3647998/s_taboo-movie-poster_5007b871.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/taboo-tt3647998",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Taboo_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Taboo_(2017_TV_series)"},
     "regions": [
       "eu"
     ],
@@ -1766,9 +1836,10 @@ globalThis.FILME = [
       "https://dcfilmsociety.org/storyboard1904.htm"
     ],
     "year": 2018,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2ZjZGRiNmEtNWVmYy00MDBkLWFjNmEtOGQ5YjY5NGE1MDA3XkEyXkFqcGc%40._V1_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2ZjZGRiNmEtNWVmYy00MDBkLWFjNmEtOGQ5YjY5NGE1MDA3XkEyXkFqcGc%40._V1_SX500.jpg",
     "credit": "https://www.imdb.com/title/tt4614612/",
     "provider": "imdb.com",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Peterloo_(Film)","en":"https://en.wikipedia.org/wiki/Peterloo_(film)"},
     "regions": [
       "eu"
     ],
@@ -1791,9 +1862,10 @@ globalThis.FILME = [
       "https://www.filmstarts.de/kritiken/288404.html"
     ],
     "year": 2024,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTU0OTBmM2EtMGU3NS00MGUzLTlkNTAtMTUxMmVlMDZhZDRlXkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/title/tt26446278/mediaviewer/rm638877441/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/d0/Le_Comte_de_Monte-Cristo_2024_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Le_Comte_de_Monte-Cristo_2024_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Graf_von_Monte_Christo_(2024)","en":"https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo_(2024_film)"},
     "regions": [
       "eu"
     ],
@@ -1820,6 +1892,7 @@ globalThis.FILME = [
     "poster": "https://metadata-static.plex.tv/5/gracenote/53323c1a95fd1767f961e867e12a99cc.jpg",
     "credit": "https://watch.plex.tv/show/shaka-zulu",
     "provider": "Plex",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Shaka_Zulu_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Shaka_Zulu_(TV_series)"},
     "regions": [
       "af"
     ],
@@ -1844,6 +1917,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_04/2022/8093700/s_the-woman-king-movie-poster_1ea5d2bc.jpg?v=2",
     "credit": "https://movieposterdb.com/the-woman-king",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Woman_King","en":"https://en.wikipedia.org/wiki/The_Woman_King"},
     "regions": [
       "af"
     ],
@@ -1866,9 +1940,10 @@ globalThis.FILME = [
       "https://hughglass.org/the-legend/revenant-the-movie/"
     ],
     "year": 2015,
-    "poster": "https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster--dark-mode.png/0/images/masterrepository/Fandango/189773/therevenantIMAX3D.jpg",
-    "credit": "https://www.fandango.com/the-revenant-the-imax-experience-189773/movie-overview",
-    "provider": "fandango.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b6/The_Revenant_2015_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Revenant_2015_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Revenant_%E2%80%93_Der_R%C3%BCckkehrer","en":"https://en.wikipedia.org/wiki/The_Revenant_(2015_film)"},
     "regions": [
       "us"
     ],
@@ -1894,6 +1969,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/12_11/2012/1707386/s_1707386_a47139df.jpg?v=2",
     "credit": "https://movieposterdb.com/de/les-miserables-2012",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Les_Mis%C3%A9rables_(2012)","en":"https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(2012_film)"},
     "regions": [
       "eu"
     ],
@@ -1915,9 +1991,10 @@ globalThis.FILME = [
       "https://www.nzfilm.co.nz/films/convert"
     ],
     "year": 2023,
-    "poster": "https://fr.web.img6.acsta.net/r_1280_720/img/47/fe/47fe2ee5d41dbe66c4cb853e8eb7ee09.jpg",
-    "credit": "https://www.allocine.fr/film/fichefilm-304349/photos/detail/?cmediafile=9001981147",
-    "provider": "allocine.fr",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7c/The_Convert_2024_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Convert_2024_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Convert_(Film)","en":"https://en.wikipedia.org/wiki/The_Convert"},
     "regions": [
       "oz"
     ],
@@ -1943,6 +2020,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/13_12/2013/2024544/s_2024544_44bb40fe.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/12-years-a-slave",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/12_Years_a_Slave","en":"https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)"},
     "regions": [
       "us"
     ],
@@ -1965,9 +2043,10 @@ globalThis.FILME = [
       "https://www.filmportal.de/film/die-andere-heimat-chronik-einer-sehnsucht_7d9f6415b61d48fea651b8a359a5535c"
     ],
     "year": 2013,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjA1YTU0YzQtOTIxYi00MzIxLTk3YWUtZThkY2MxZWNkNDUwXkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/de/title/tt1998204/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/40/Home_from_Home_%282013_film%29.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Home_from_Home_(2013_film).png",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_andere_Heimat_%E2%80%93_Chronik_einer_Sehnsucht","en":"https://en.wikipedia.org/wiki/Home_from_Home_(2013_film)"},
     "regions": [
       "eu"
     ],
@@ -1990,9 +2069,10 @@ globalThis.FILME = [
       "https://www.fbw-filmbewertung.com/film/der_junge_karl_marx"
     ],
     "year": 2017,
-    "poster": "https://www.neuevisionen.de/media/8a/6d/8a6d11419fc80c73-1600-1600-f-80.jpg",
-    "credit": "https://www.neuevisionen.de/de/filme/der-junge-karl-marx-56",
-    "provider": "neuevisionen.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5f/The_Young_Karl_Marx_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Young_Karl_Marx_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_junge_Karl_Marx","en":"https://en.wikipedia.org/wiki/The_Young_Karl_Marx"},
     "regions": [
       "eu"
     ],
@@ -2018,6 +2098,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Camila1984.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Camila1984.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Camila_%E2%80%93_Das_M%C3%A4dchen_und_der_Priester","en":"https://en.wikipedia.org/wiki/Camila_(film)"},
     "regions": [
       "sa"
     ],
@@ -2040,9 +2121,10 @@ globalThis.FILME = [
       "https://www.smithsonianmag.com/smithsonian-institution/true-story-harriet-tubman-movie-180973413/"
     ],
     "year": 2019,
-    "poster": "https://images.contentstack.io/v3/assets/blt223a4a92692ca457/bltaa93322feca393cb/69b09e14c1628e0008bc61a8/Harriet_One_Sheet.jpg?branch=production&width=3840",
-    "credit": "https://www.focusfeatures.com/harriet",
-    "provider": "focusfeatures.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/01/HarrietFilmPoster.jpeg",
+    "credit": "https://en.wikipedia.org/wiki/File:HarrietFilmPoster.jpeg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Harriet_%E2%80%93_Der_Weg_in_die_Freiheit","en":"https://en.wikipedia.org/wiki/Harriet_(film)"},
     "regions": [
       "us"
     ],
@@ -2065,9 +2147,10 @@ globalThis.FILME = [
       "https://www.filmstarts.de/serien/26467.html"
     ],
     "year": 2022,
-    "poster": "https://image.pmgstatic.com/cache/resized/w663/files/images/film/posters/169/542/169542483_afp0rs.jpg",
-    "credit": "https://www.csfd.cz/en/film/1223540-the-empress/gallery/posters/",
-    "provider": "csfd.cz",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b5/The_Empress_Netflix_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Empress_Netflix_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Kaiserin_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/The_Empress_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -2094,6 +2177,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/The_Chess_Players_%281977_film%29.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Chess_Players_(1977_film).jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Schachspieler","en":"https://en.wikipedia.org/wiki/The_Chess_Players_(film)"},
     "regions": [
       "su"
     ],
@@ -2115,9 +2199,10 @@ globalThis.FILME = [
       "https://www.netflix.com/de/title/81392676"
     ],
     "year": 2025,
-    "poster": "https://resizing.flixster.com/eeg3Gf9jVO4IDwjjJOObFE5ZCVY%3D/ems.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvYmE3MzEwNGMtNGJiZS00MzU5LTg1OTUtMDBmZWYxYTQ1YjQxLmpwZw%3D%3D",
-    "credit": "https://www.rottentomatoes.com/tv/the_leopard",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/ef/The_Leopard_Netflix.jpeg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Leopard_Netflix.jpeg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Leopard_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/The_Leopard_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -2140,9 +2225,10 @@ globalThis.FILME = [
       "https://www.rtl2.de/sendungen/die-spielfilme-bei-rtlzwei/spielfilm/26125-der-mit-dem-wolf-tanzt"
     ],
     "year": 1990,
-    "poster": "https://gfx.videobuster.de/archive/v/cszTnNLhCddP64BlewrFzcQcz0lMkawqiUyRqglMkZpbWGZJTJGanBlZyUyRmMzZWY3ZmQ5YfmoZLnd3-hkZGHUZLtmYi5qcGcmcj137zg/der-mit-dem-wolf-tanzt.jpg",
-    "credit": "https://www.videobuster.de/dvd-bluray-verleih/63131/der-mit-dem-wolf-tanzt",
-    "provider": "videobuster.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/82/Dances_with_Wolves_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Dances_with_Wolves_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_mit_dem_Wolf_tanzt","en":"https://en.wikipedia.org/wiki/Dances_With_Wolves"},
     "regions": [
       "us"
     ],
@@ -2169,6 +2255,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/13_01/2012/443272/s_443272_1026aa8c.jpg?v=2",
     "credit": "https://movieposterdb.com/es/lincoln",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Lincoln_(2012)","en":"https://en.wikipedia.org/wiki/Lincoln_(film)"},
     "regions": [
       "us"
     ],
@@ -2193,6 +2280,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/Gomburza_2023_MMFF.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Gomburza_2023_MMFF.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/GomBurZa_(film)"},
     "regions": [
       "se"
     ],
@@ -2218,6 +2306,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/04_12/2003/0325710/s_506_0325710_41283dce.jpg?v=2",
     "credit": "https://movieposterdb.com/the-last-samurai",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Last_Samurai","en":"https://en.wikipedia.org/wiki/The_Last_Samurai"},
     "regions": [
       "oa"
     ],
@@ -2240,9 +2329,10 @@ globalThis.FILME = [
       "https://www.hbomax.com/de/de/movie/af27249b-46ba-474e-8254-1553e0595273"
     ],
     "year": 2007,
-    "poster": "https://www.moviemeter.nl/images/cover/42000/42698.jpg?cb=1652936260",
-    "credit": "https://www.moviemeter.nl/film/42698",
-    "provider": "moviemeter.nl",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/6f/Bury_My_Heart_At_Wounded_Knee_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Bury_My_Heart_At_Wounded_Knee_Poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Bury_My_Heart_at_Wounded_Knee_(film)"},
     "regions": [
       "us"
     ],
@@ -2269,6 +2359,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Night_of_Counting_the_Years_%281969%29.jpg",
     "credit": "https://commons.wikimedia.org/wiki/File:The_Night_of_Counting_the_Years_(1969).jpg",
     "provider": "Wikimedia Commons",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_Night_of_Counting_the_Years"},
     "regions": [
       "af"
     ],
@@ -2290,9 +2381,10 @@ globalThis.FILME = [
       "https://www.ardmediathek.de/video/Y3JpZDovL21kci5kZS9zZW5kdW5nLzI4MjA0MC81NDMwODItNTI4ODQ2"
     ],
     "year": 2017,
-    "poster": "https://images.thalia.media/-/BF2000-2000/8f4dcb7673064f7e82a498d01256b8b3/charite-staffel-1-2-dvds-dvd-thomas-loibl.jpeg",
-    "credit": "https://www.thalia.de/shop/home/artikeldetails/A1043949501",
-    "provider": "thalia.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/bd/Charit%C3%A9_poster_Netflix.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Charit%C3%A9_poster_Netflix.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Charit%C3%A9_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Charit%C3%A9_(TV_series)"},
     "regions": [
       "eu"
     ],
@@ -2315,9 +2407,10 @@ globalThis.FILME = [
       "https://indiancinema.sites.uiowa.edu/lagaan"
     ],
     "year": 2001,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTRiMjdhZmItMDc3MC00MTdlLTgyZDktZGQwMTczYzJhNTdiXkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/title/tt0169102/mediaviewer/rm865733120",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b6/Lagaan.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Lagaan.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Lagaan_%E2%80%93_Es_war_einmal_in_Indien","en":"https://en.wikipedia.org/wiki/Lagaan"},
     "regions": [
       "su"
     ],
@@ -2343,6 +2436,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/e9/Measures_of_Men_film.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Measures_of_Men_film.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_vermessene_Mensch","en":"https://en.wikipedia.org/wiki/Measures_of_Men"},
     "regions": [
       "eu",
       "af"
@@ -2368,6 +2462,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Jose_Rizal_original_Philippine_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Jose_Rizal_original_Philippine_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Jos%C3%A9_Rizal_(film)"},
     "regions": [
       "se"
     ],
@@ -2394,6 +2489,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/pt/5/5f/Guerra_de_Canudos.jpg",
     "credit": "https://pt.wikipedia.org/wiki/Guerra_de_Canudos_(filme)",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://pt.wikipedia.org/wiki/Guerra_de_Canudos_(filme)"},
     "regions": [
       "sa"
     ],
@@ -2418,6 +2514,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/07_11/2007/469494/s_469494_95a68147.jpg?v=2",
     "credit": "https://movieposterdb.com/de/there-will-be-blood",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/There_Will_Be_Blood","en":"https://en.wikipedia.org/wiki/There_Will_Be_Blood"},
     "regions": [
       "us"
     ],
@@ -2440,9 +2537,10 @@ globalThis.FILME = [
       "https://philippine-embassy.de/2015/12/10/heneral-luna-caps-the-pilot-run-of-the-first-reel-philippine-film-festival-berlin/"
     ],
     "year": 2015,
-    "poster": "https://static.wixstatic.com/media/8e5514_5754a851c7d248059f00bbec88f3b9db.jpg/v1/fill/w_484%2Ch_626%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/Heneral%20Luna.jpg",
-    "credit": "https://www.jerroldtarog.com/heneral-luna",
-    "provider": "jerroldtarog.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/3/35/Heneral_Luna_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Heneral_Luna_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Heneral_Luna"},
     "regions": [
       "se"
     ],
@@ -2467,6 +2565,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/7/71/Tjoet_Nja%27_Dhien_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Tjoet_Nja'_Dhien_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Tjoet_Nja%27_Dhien"},
     "regions": [
       "se"
     ],
@@ -2493,6 +2592,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/45/SarraouniaFilm.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:SarraouniaFilm.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Kampf_der_schwarzen_K%C3%B6nigin","en":"https://en.wikipedia.org/wiki/Sarraounia_(film)"},
     "regions": [
       "af"
     ],
@@ -2518,6 +2618,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/49/Goyo_Ang_Batang_Heneral_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Goyo_Ang_Batang_Heneral_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Goyo:_The_Boy_General"},
     "regions": [
       "se"
     ],
@@ -2540,9 +2641,10 @@ globalThis.FILME = [
       "https://www.youtube.com/watch?v=oRB5eGRSUJA"
     ],
     "year": 2017,
-    "poster": "https://awsimages.detik.net.id/community/media/visual/2017/02/02/dc91cb79-9dce-4610-a1c0-0660f4e78e2a.jpg?w=1200",
-    "credit": "https://www.detik.com/pop/movie/d-7302864/5-judul-film-yang-bisa-kamu-tonton-di-hari-kartini",
-    "provider": "detik.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Kartini_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Kartini_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Kartini_(film)"},
     "regions": [
       "se"
     ],
@@ -2568,6 +2670,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/ae/Fitzcarraldo.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Fitzcarraldo.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Fitzcarraldo","en":"https://en.wikipedia.org/wiki/Fitzcarraldo"},
     "regions": [
       "sa"
     ],
@@ -2591,9 +2694,10 @@ globalThis.FILME = [
       "https://www.iffmh.de/festival/unser-filmprogramm/filme/die-siedler/index_ger.html"
     ],
     "year": 2023,
-    "poster": "https://resizing.flixster.com/2Q8k6gOFEwL77ms_dyW09JkyDrI%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzEyYWY4OTY3LTNkZTYtNGRjNS1hMzJmLWQ3NGU0MTFjYmUyZS5wbmc%3D",
-    "credit": "https://www.rottentomatoes.com/m/the_settlers_2023",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Settlers_%282023_film%29_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Settlers_(2023_film)_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Colonos","en":"https://en.wikipedia.org/wiki/The_Settlers_(2023_film)"},
     "regions": [
       "sa"
     ],
@@ -2620,6 +2724,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/d/d4/Morenga_%28film%29_Poster.png",
     "credit": "https://en.wikipedia.org/wiki/File:Morenga_(film)_Poster.png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Morenga_(Film)","en":"https://en.wikipedia.org/wiki/Morenga_(film)"},
     "regions": [
       "af",
       "eu"
@@ -2647,6 +2752,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/e5/The_Last_Emperor_filmposter.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Last_Emperor_filmposter.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_letzte_Kaiser","en":"https://en.wikipedia.org/wiki/The_Last_Emperor"},
     "regions": [
       "oa"
     ],
@@ -2669,9 +2775,10 @@ globalThis.FILME = [
       "https://trigon-film.s3.amazonaws.com/production/media/films/el-abrazo-de-la-serpiente/Dossier_Medien.pdf#page=3"
     ],
     "year": 2015,
-    "poster": "https://trigon-film.s3.amazonaws.com/production/media/__processed__/9a9/4b1/flyer_large-e832f01dbdbb.jpeg",
-    "credit": "https://trigon-film.org/en/films/el-abrazo-de-la-serpiente/",
-    "provider": "trigon-film.org",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/11/Embrace_of_the_Serpent_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Embrace_of_the_Serpent_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Schamane_und_die_Schlange_%E2%80%93_Eine_Reise_auf_dem_Amazonas","en":"https://en.wikipedia.org/wiki/Embrace_of_the_Serpent"},
     "regions": [
       "sa"
     ],
@@ -2698,6 +2805,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_09/2015/3077214/s_3077214_bb8316f8.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/les-suffragettes",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Suffragette_%E2%80%93_Taten_statt_Worte","en":"https://en.wikipedia.org/wiki/Suffragette_(film)"},
     "regions": [
       "eu"
     ],
@@ -2722,6 +2830,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/09_10/2009/1149362/s_1149362_189d1bf5.jpg?v=2",
     "credit": "https://movieposterdb.com/de/das-wei%C3%9Fe-band-eine-deutsche-kindergeschichte",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_wei%C3%9Fe_Band_%E2%80%93_Eine_deutsche_Kindergeschichte","en":"https://en.wikipedia.org/wiki/The_White_Ribbon"},
     "regions": [
       "eu"
     ],
@@ -2747,6 +2856,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/Gandhi-poster.png",
     "credit": "https://en.wikipedia.org/wiki/File:Gandhi-poster.png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Gandhi_(Film)","en":"https://en.wikipedia.org/wiki/Gandhi_(film)"},
     "regions": [
       "su",
       "af"
@@ -2770,9 +2880,10 @@ globalThis.FILME = [
       "https://filmmovement.com/product/theeb"
     ],
     "year": 2014,
-    "poster": "https://cdn.moviepilot.de/files/b60ea2e0f65007df4bd0e7b55e4119fcfb224213fd2b40541f1d4486b858/copyright/theeb-poster.jpg",
-    "credit": "https://www.moviepilot.de/movies/theeb",
-    "provider": "moviepilot.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/70/Theeb_Film_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Theeb_Film_Poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Theeb","en":"https://en.wikipedia.org/wiki/Theeb"},
     "regions": [
       "wa"
     ],
@@ -2798,6 +2909,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/21_01/2019/8579674/s_8579674_0d3547f1.jpg?v=2",
     "credit": "https://movieposterdb.com/it/1917/p/01EWR2ET38A2ZAJQ0G3FP87GM1",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/1917_(Film)","en":"https://en.wikipedia.org/wiki/1917_(2019_film)"},
     "regions": [
       "eu"
     ],
@@ -2822,6 +2934,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/25_11/2022/1016150/s_im-westen-nichts-neues-movie-poster_21be6cd4.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/a-louest-rien-de-nouveau-tt1016150",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Im_Westen_nichts_Neues_(2022)","en":"https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(2022_film)"},
     "regions": [
       "eu"
     ],
@@ -2846,6 +2959,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/14_08/2013/2442560/s_2442560_57ca968f.jpg?v=2",
     "credit": "https://movieposterdb.com/de/peaky-blinders-gangs-of-birmingham",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Peaky_Blinders_%E2%80%93_Gangs_of_Birmingham","en":"https://en.wikipedia.org/wiki/Peaky_Blinders"},
     "regions": [
       "eu"
     ],
@@ -2868,9 +2982,10 @@ globalThis.FILME = [
       "https://www.paramountpictures.com/movies/killers-of-the-flower-moon"
     ],
     "year": 2023,
-    "poster": "https://resizing.flixster.com/GGQKtXozu58SHWKH0Cz-5jQ9U38%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzZhOWE1N2ZkLTY4MzgtNDA3Yi05MDEwLWQzN2QwMTFkZDdmNS5qcGc%3D",
-    "credit": "https://www.rottentomatoes.com/m/killers_of_the_flower_moon",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/88/Killers_of_the_Flower_Moon_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Killers_of_the_Flower_Moon_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Killers_of_the_Flower_Moon","en":"https://en.wikipedia.org/wiki/Killers_of_the_Flower_Moon"},
     "regions": [
       "us"
     ],
@@ -2896,6 +3011,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/48/La_Patagonia_rebelde_%28film_poster%29.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:La_Patagonia_rebelde_(film_poster).jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Rebellion_in_Patagonia"},
     "regions": [
       "sa"
     ],
@@ -2919,9 +3035,10 @@ globalThis.FILME = [
       "https://en.wikipedia.org/wiki/The_Rebel_%282007_film%29"
     ],
     "year": 2007,
-    "poster": "https://media.senscritique.com/media/000007149634/0/the_rebel.jpg",
-    "credit": "https://www.senscritique.com/film/the_rebel/467360",
-    "provider": "senscritique.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/The_Rebel_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Rebel_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_Rebel_(2007_film)"},
     "regions": [
       "se"
     ],
@@ -2947,6 +3064,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c5/Farewell_My_Concubine_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Farewell_My_Concubine_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Lebewohl,_meine_Konkubine","en":"https://en.wikipedia.org/wiki/Farewell_My_Concubine_(film)"},
     "regions": [
       "oa"
     ],
@@ -2972,6 +3090,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/24_03/2018/4378376/s_babylon-berlin-movie-poster_a44b6d01.jpg?v=2",
     "credit": "https://movieposterdb.com/babylon-berlin",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Babylon_Berlin","en":"https://en.wikipedia.org/wiki/Babylon_Berlin"},
     "regions": [
       "eu"
     ],
@@ -2998,6 +3117,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/5/59/Lion_of_the_Desert_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Lion_of_the_Desert_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Omar_Mukhtar_%E2%80%93_L%C3%B6we_der_W%C3%BCste","en":"https://en.wikipedia.org/wiki/Lion_of_the_Desert"},
     "regions": [
       "af"
     ],
@@ -3023,6 +3143,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/2/29/Indochine-movie-poster-1992-french.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Indochine-movie-poster-1992-french.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Indochine_(Film)","en":"https://en.wikipedia.org/wiki/Indochine_(film)"},
     "regions": [
       "se"
     ],
@@ -3046,9 +3167,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/520416/long-walk-home"
     ],
     "year": 2002,
-    "poster": "https://cdn.sanity.io/images/dhoneoxg/production/ab3db7f977d44d260dd0a2bf6cea38124eb8e68a-673x996.jpg",
-    "credit": "https://www.nfsa.gov.au/collection/item/american-one-sheet-poster-rabbit-proof-fence",
-    "provider": "nfsa.gov.au",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/b1/Rabbit-Proof_Fence_movie_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Rabbit-Proof_Fence_movie_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Long_Walk_Home","en":"https://en.wikipedia.org/wiki/Rabbit-Proof_Fence"},
     "regions": [
       "oz"
     ],
@@ -3074,6 +3196,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/f7/Paraguayan_Hammock.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Paraguayan_Hammock.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Paraguayan_Hammock"},
     "regions": [
       "sa"
     ],
@@ -3098,6 +3221,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/fe/Olga_Film_Poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Olga_Film_Poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Olga_(2004_film)"},
     "regions": [
       "sa",
       "eu"
@@ -3122,9 +3246,10 @@ globalThis.FILME = [
       "https://taz.de/Film-ueber-japanisches-Kriegsverbrechen/%215144438/"
     ],
     "year": 2009,
-    "poster": "https://kinolorber.com/media_cache/userFiles/uploads/films/city-of-life-and-death/full/film_poster_1190.jpg",
-    "credit": "https://kinolorber.com/product/city-of-life-and-death-itunes",
-    "provider": "kinolorber.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/29/CityofLifeandDeath.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:CityofLifeandDeath.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/City_of_Life_and_Death_%E2%80%93_Das_Nanjing_Massaker","en":"https://en.wikipedia.org/wiki/City_of_Life_and_Death"},
     "regions": [
       "oa"
     ],
@@ -3150,6 +3275,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Kundun_film_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Kundun_film_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Kundun","en":"https://en.wikipedia.org/wiki/Kundun"},
     "regions": [
       "oa"
     ],
@@ -3171,9 +3297,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/artikel/fd244238/munchen-im-angesicht-des-krieges"
     ],
     "year": 2021,
-    "poster": "https://www.impawards.com/intl/uk/2022/posters/munich_the_edge_of_war_xxlg.jpg",
-    "credit": "https://www.impawards.com/intl/uk/2022/munich_the_edge_of_war_xxlg.html",
-    "provider": "impawards.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a9/Munich_edge_of_war_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Munich_edge_of_war_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/M%C3%BCnchen_%E2%80%93_Im_Angesicht_des_Krieges","en":"https://en.wikipedia.org/wiki/Munich_%E2%80%93_The_Edge_of_War"},
     "regions": [
       "eu"
     ],
@@ -3198,6 +3325,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/10_12/2010/1504320/s_1504320_65b7a052.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/le-discours-dun-roi",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_King%E2%80%99s_Speech","en":"https://en.wikipedia.org/wiki/The_King%27s_Speech"},
     "regions": [
       "eu"
     ],
@@ -3223,6 +3351,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_12/2002/0253474/s_74021_0253474_0789ca82.jpg?v=2",
     "credit": "https://movieposterdb.com/the-pianist",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Pianist","en":"https://en.wikipedia.org/wiki/The_Pianist_(2002_film)"},
     "regions": [
       "eu"
     ],
@@ -3248,6 +3377,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chronique_des_annees_de_braise.jpg",
     "credit": "https://commons.wikimedia.org/wiki/File:Chronique_des_annees_de_braise.jpg",
     "provider": "Wikimedia Commons",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Chronicle_of_the_Years_of_Fire"},
     "regions": [
       "af"
     ],
@@ -3272,6 +3402,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_02/2017/5013056/s_dunkirk-movie-poster_4e89cfce.jpg?v=2",
     "credit": "https://movieposterdb.com/it/dunkirk/p/01GR6G53T80FYJ7TQP9Y38NP87",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Dunkirk_(2017)","en":"https://en.wikipedia.org/wiki/Dunkirk_(2017_film)"},
     "regions": [
       "eu"
     ],
@@ -3296,6 +3427,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/9/9a/Oro_Plata_Mata_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Oro_Plata_Mata_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Oro,_Plata,_Mata"},
     "regions": [
       "se"
     ],
@@ -3321,6 +3453,7 @@ globalThis.FILME = [
     "poster": "https://image.film.at/images/cfs_3_2_xxlarge/6746101/qyWRI3ZhxpgmMfhcN1H1AiJnTNh.jpg",
     "credit": "https://www.film.at/die-wannseekonferenz",
     "provider": "film.at",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Wannseekonferenz_(2022)","en":"https://en.wikipedia.org/wiki/Die_Wannseekonferenz_(2022_film)"},
     "regions": [
       "eu"
     ],
@@ -3345,6 +3478,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/Leftenan_Adnan.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Leftenan_Adnan.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Leftenan_Adnan"},
     "regions": [
       "se"
     ],
@@ -3370,6 +3504,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/1d/Emitai_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Emitai_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Emita%C3%AF"},
     "regions": [
       "af"
     ],
@@ -3394,6 +3529,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/09_02/2005/426578/s_426578_f1fe5ca2.jpg?v=2",
     "credit": "https://movieposterdb.com/sophie-scholl-die-letzten-tage",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Sophie_Scholl_%E2%80%93_Die_letzten_Tage","en":"https://en.wikipedia.org/wiki/Sophie_Scholl_%E2%80%93_The_Final_Days"},
     "regions": [
       "eu"
     ],
@@ -3417,9 +3553,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/531793/tage-des-ruhms"
     ],
     "year": 2006,
-    "poster": "https://www.cofinova.com/wp-content/uploads/26PrHCNxS14DG387yzyCMC67Z2Z.jpg",
-    "credit": "https://www.cofinova.com/nos-films-et-series/indig%C3%A8nes/",
-    "provider": "cofinova.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/ba/Indig-film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Indig-film.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Tage_des_Ruhms","en":"https://en.wikipedia.org/wiki/Days_of_Glory_(2006_film)"},
     "regions": [
       "af",
       "eu"
@@ -3447,6 +3584,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/f0/Dvd_ashani_sanket.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Dvd_ashani_sanket.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Ferner_Donner","en":"https://en.wikipedia.org/wiki/Distant_Thunder_(1973_film)"},
     "regions": [
       "su"
     ],
@@ -3471,6 +3609,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_08/2001/0185906/s_47934_0185906_e530b563.jpg?v=2",
     "credit": "https://movieposterdb.com/es/hermanos-de-sangre",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Band_of_Brothers_%E2%80%93_Wir_waren_wie_Br%C3%BCder","en":"https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)"},
     "regions": [
       "eu",
       "us"
@@ -3497,6 +3636,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/a0/Camp_de_Thiaroye.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Camp_de_Thiaroye.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Camp_de_Thiaroye"},
     "regions": [
       "af"
     ],
@@ -3519,9 +3659,10 @@ globalThis.FILME = [
       "https://jmkextern.bmb.gv.at/app/detail.aspx?FILID=16160"
     ],
     "year": 2006,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWU3N2ExNTQtYWY3Yy00M2IzLTkyNGUtYWRhNTlmMWE5MTVkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt0418689/mediaviewer/rm1501581825/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/51/Flags_of_our_fathers.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Flags_of_our_fathers.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Flags_of_Our_Fathers","en":"https://en.wikipedia.org/wiki/Flags_of_Our_Fathers_(film)"},
     "regions": [
       "us",
       "oa"
@@ -3545,9 +3686,10 @@ globalThis.FILME = [
       "https://www.de.emb-japan.go.jp/NaJ/NaJ0703/iwo.htm"
     ],
     "year": 2006,
-    "poster": "https://amblin.com/wp-content/uploads/2019/08/lettersfromiwojima_2006_poster_7-683x1024.jpg",
-    "credit": "https://amblin.com/movie/letters-from-iwo-jima/",
-    "provider": "amblin.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/Letters_from_Iwo_Jima.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Letters_from_Iwo_Jima.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Letters_from_Iwo_Jima","en":"https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima"},
     "regions": [
       "oa"
     ],
@@ -3572,6 +3714,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/04_12/2004/0363163/s_2147_0363163_8e4dc6a1.jpg?v=2",
     "credit": "https://movieposterdb.com/der-untergang/p/0104ASFM6G89M5YJN2547A6GBB",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Untergang","en":"https://en.wikipedia.org/wiki/Downfall_(2004_film)"},
     "regions": [
       "eu"
     ],
@@ -3596,6 +3739,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_06/2023/15398776/s_oppenheimer-movie-poster_22ad489e.jpg?v=2",
     "credit": "https://movieposterdb.com/de/oppenheimer",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Oppenheimer_(2023)","en":"https://en.wikipedia.org/wiki/Oppenheimer_(film)"},
     "regions": [
       "us"
     ],
@@ -3618,9 +3762,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/550038/in-this-corner-of-the-world"
     ],
     "year": 2016,
-    "poster": "https://media.eiga.com/images/movie/82278/photo/873c2e9b6750b2af/640.jpg",
-    "credit": "https://eiga.com/movie/82278/gallery/",
-    "provider": "eiga.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/54/In_This_Corner_of_the_World_poster.jpeg",
+    "credit": "https://en.wikipedia.org/wiki/File:In_This_Corner_of_the_World_poster.jpeg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/In_this_Corner_of_the_World","en":"https://en.wikipedia.org/wiki/In_This_Corner_of_the_World_(film)"},
     "regions": [
       "oa"
     ],
@@ -3647,6 +3792,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grave_of_the_Fireflies_Japanese_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Grave_of_the_Fireflies_Japanese_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_letzten_Gl%C3%BChw%C3%BCrmchen","en":"https://en.wikipedia.org/wiki/Grave_of_the_Fireflies"},
     "regions": [
       "oa"
     ],
@@ -3671,6 +3817,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/f/ff/Soekarno_film_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Soekarno_film_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Soekarno_(film)"},
     "regions": [
       "se"
     ],
@@ -3697,6 +3844,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Burmese_Harp_Nikkatsu_1956_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Burmese_Harp_Nikkatsu_1956_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Freunde_bis_zum_letzten","en":"https://en.wikipedia.org/wiki/The_Burmese_Harp_(1956_film)"},
     "regions": [
       "se",
       "oa"
@@ -3720,9 +3868,10 @@ globalThis.FILME = [
       "https://www.festival-cannes.com/en/f/manto/"
     ],
     "year": 2018,
-    "poster": "https://asiasociety.org/sites/default/files/styles/1200w/public/2018-09/24-x-34_Stroke_0.jpg",
-    "credit": "https://asiasociety.org/india/events/manto-special-pre-release-screening",
-    "provider": "asiasociety.org",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/d/dc/Manto_film_poster_2017.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Manto_film_poster_2017.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Manto_(2018_film)"},
     "regions": [
       "su"
     ],
@@ -3749,6 +3898,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/ef/To_Live_Poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:To_Live_Poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Leben!","en":"https://en.wikipedia.org/wiki/To_Live_(1994_film)"},
     "regions": [
       "oa"
     ],
@@ -3774,6 +3924,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/1947_Earth_film_poster_Aamir_Khan.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:1947_Earth_film_poster_Aamir_Khan.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Earth_(1998_film)"},
     "regions": [
       "su"
     ],
@@ -3800,6 +3951,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/44/Beiqing-chengshi-taiwanese-movie-poster-md.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Beiqing-chengshi-taiwanese-movie-poster-md.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Eine_Stadt_der_Traurigkeit","en":"https://en.wikipedia.org/wiki/A_City_of_Sadness"},
     "regions": [
       "oa"
     ],
@@ -3822,9 +3974,10 @@ globalThis.FILME = [
       "https://www.safarfilmfestival.co.uk/screenings/farha/"
     ],
     "year": 2021,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjk0YTAwNzMtMWI0NS00ZmI4LTkwNWEtMmFlZTY0YWNhMWFkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt11555492/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0a/Farha_%28film%29_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Farha_(film)_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Farha_(film)"},
     "regions": [
       "wa"
     ],
@@ -3850,6 +4003,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/4a/GreenPapaya93.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:GreenPapaya93.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Duft_der_gr%C3%BCnen_Papaya","en":"https://en.wikipedia.org/wiki/The_Scent_of_Green_Papaya"},
     "regions": [
       "se"
     ],
@@ -3872,9 +4026,10 @@ globalThis.FILME = [
       "https://www.fbw-filmbewertung.com/film/die_reise_des_jungen_che_motorcycle_diaries"
     ],
     "year": 2004,
-    "poster": "https://www.ecartelera.com/carteles/000/27/001_gnnsgf.jpg",
-    "credit": "https://www.ecartelera.com/peliculas/diarios-de-motocicleta/cartel/2682/",
-    "provider": "ecartelera.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/9b/The_Motorcycle_Diaries.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Motorcycle_Diaries.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Reise_des_jungen_Che","en":"https://en.wikipedia.org/wiki/The_Motorcycle_Diaries_(film)"},
     "regions": [
       "sa"
     ],
@@ -3902,6 +4057,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c7/Quiet_american.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Quiet_american.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_stille_Amerikaner_(Film)","en":"https://en.wikipedia.org/wiki/The_Quiet_American_(2002_film)"},
     "regions": [
       "se"
     ],
@@ -3926,6 +4082,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_10/2003/0326429/s_55847_0326429_4509eb86.jpg?v=2",
     "credit": "https://movieposterdb.com/de/das-wunder-von-bern",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_Wunder_von_Bern","en":"https://en.wikipedia.org/wiki/The_Miracle_of_Bern"},
     "regions": [
       "eu"
     ],
@@ -3951,6 +4108,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/aa/The_Battle_of_Algiers_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Battle_of_Algiers_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Schlacht_um_Algier","en":"https://en.wikipedia.org/wiki/The_Battle_of_Algiers"},
     "regions": [
       "af"
     ],
@@ -3976,6 +4134,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/20_01/2018/6576556/s_6576556_665fc4d3.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/la-revolution-silencieuse",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_schweigende_Klassenzimmer","en":"https://en.wikipedia.org/wiki/The_Silent_Revolution_(2018_film)"},
     "regions": [
       "eu"
     ],
@@ -3998,9 +4157,10 @@ globalThis.FILME = [
       "https://www.kinofenster.de/index.php/filme/filme-des-monats/der-staat-gegen-fritz-bauer/40785/der-staat-gegen-fritz-bauer"
     ],
     "year": 2015,
-    "poster": "https://www.fbw-filmbewertung.com/uploads/fbwdb_film/poster/cb0c038ebaef35d384df4c6197a8ef8f18c823df.jpg",
-    "credit": "https://www.fbw-filmbewertung.com/film/der_staat_gegen_fritz_bauer",
-    "provider": "fbw-filmbewertung.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/04/The_People_vs._Fritz_Bauer.png",
+    "credit": "https://en.wikipedia.org/wiki/File:The_People_vs._Fritz_Bauer.png",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Staat_gegen_Fritz_Bauer","en":"https://en.wikipedia.org/wiki/The_People_vs._Fritz_Bauer"},
     "regions": [
       "eu"
     ],
@@ -4023,9 +4183,10 @@ globalThis.FILME = [
       "https://europeanfilmfestival.eu/film/lumumba/"
     ],
     "year": 2000,
-    "poster": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak%3D/v3/t/assets/p28097_p_v8_aa.jpg",
-    "credit": "https://www.rottentomatoes.com/m/lumumba",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/a5/Lumumba2000.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Lumumba2000.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Lumumba_(film)"},
     "regions": [
       "af"
     ],
@@ -4051,6 +4212,7 @@ globalThis.FILME = [
     "poster": "https://metadata-static.plex.tv/3/gracenote/385d7738ff28c4a51001dc0add945bd6.jpg",
     "credit": "https://watch.plex.tv/movie/sambizanga",
     "provider": "Plex",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Sambizanga_(film)"},
     "regions": [
       "af"
     ],
@@ -4076,6 +4238,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_09/2015/3682448/s_3682448_e6943df5.jpg?v=2",
     "credit": "https://movieposterdb.com/de/bridge-of-spies",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Bridge_of_Spies_%E2%80%93_Der_Unterh%C3%A4ndler","en":"https://en.wikipedia.org/wiki/Bridge_of_Spies_(film)"},
     "regions": [
       "eu",
       "us"
@@ -4099,9 +4262,10 @@ globalThis.FILME = [
       "https://www.space.com/35145-hidden-figures-right-stuff-history.html"
     ],
     "year": 2016,
-    "poster": "https://www.impawards.com/2016/posters/hidden_figures_ver10.jpg",
-    "credit": "https://www.impawards.com/2016/hidden_figures_ver10.html",
-    "provider": "impawards.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/4f/The_official_poster_for_the_film_Hidden_Figures%2C_2016.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_official_poster_for_the_film_Hidden_Figures,_2016.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Hidden_Figures_%E2%80%93_Unerkannte_Heldinnen","en":"https://en.wikipedia.org/wiki/Hidden_Figures"},
     "regions": [
       "us"
     ],
@@ -4127,6 +4291,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/Mandela_-_Long_Walk_to_Freedom_ZA_poster.png",
     "credit": "https://en.wikipedia.org/wiki/File:Mandela_-_Long_Walk_to_Freedom_ZA_poster.png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Mandela_%E2%80%93_Der_lange_Weg_zur_Freiheit","en":"https://en.wikipedia.org/wiki/Mandela:_Long_Walk_to_Freedom"},
     "regions": [
       "af"
     ],
@@ -4149,9 +4314,10 @@ globalThis.FILME = [
       "https://www.hnn.us/article/what-selma-gets-wrong"
     ],
     "year": 2014,
-    "poster": "https://de.web.img3.acsta.net/pictures/14/11/07/12/17/488332.jpg",
-    "credit": "https://www.filmstarts.de/kritiken/175581/bilder/?cmediafile=21149818",
-    "provider": "filmstarts.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Selma_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Selma_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Selma_(Film)","en":"https://en.wikipedia.org/wiki/Selma_(film)"},
     "regions": [
       "us"
     ],
@@ -4178,6 +4344,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/6/6b/La_noire_de%E2%80%A6_%281966%29.png",
     "credit": "https://en.wikipedia.org/wiki/File:La_noire_de%E2%80%A6_(1966).png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Schwarze_aus_Dakar","en":"https://en.wikipedia.org/wiki/Black_Girl_(1966_film)"},
     "regions": [
       "af",
       "eu"
@@ -4205,6 +4372,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/Year_of_living_dangerously.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Year_of_living_dangerously.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Ein_Jahr_in_der_H%C3%B6lle","en":"https://en.wikipedia.org/wiki/The_Year_of_Living_Dangerously_(film)"},
     "regions": [
       "se"
     ],
@@ -4229,6 +4397,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Gie_film_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Gie_film_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Gie"},
     "regions": [
       "se"
     ],
@@ -4251,9 +4420,10 @@ globalThis.FILME = [
       "https://www.filmlinc.org/films/half-of-a-yellow-sun/"
     ],
     "year": 2013,
-    "poster": "https://pics.filmaffinity.com/Half_of_a_Yellow_Sun-962147378-large.jpg",
-    "credit": "https://www.filmaffinity.com/en/film297799.html",
-    "provider": "filmaffinity.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/25/Half_of_a_Yellow_Sun.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Half_of_a_Yellow_Sun.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Half_of_a_Yellow_Sun_(film)"},
     "regions": [
       "af"
     ],
@@ -4280,6 +4450,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/vi/d/df/Diadao2024.jpg",
     "credit": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o:_M%E1%BA%B7t_tr%E1%BB%9Di_trong_b%C3%B3ng_t%E1%BB%91i",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://letterboxd.com/film/tunnels-sun-in-the-dark/"},
     "regions": [
       "se"
     ],
@@ -4306,6 +4477,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/e1/BloodoftheCondor.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:BloodoftheCondor.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_Blut_des_Condors","en":"https://en.wikipedia.org/wiki/Blood_of_the_Condor"},
     "regions": [
       "sa"
     ],
@@ -4331,6 +4503,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/e/ea/Birds_of_Passage.png",
     "credit": "https://en.wikipedia.org/wiki/File:Birds_of_Passage.png",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Birds_of_Passage_(film)"},
     "regions": [
       "sa"
     ],
@@ -4355,6 +4528,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/26_09/2018/1213641/s_first-man-movie-poster_dc370c23.webp?v=2",
     "credit": "https://movieposterdb.com/first-man",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Aufbruch_zum_Mond","en":"https://en.wikipedia.org/wiki/First_Man_(film)"},
     "regions": [
       "us"
     ],
@@ -4381,6 +4555,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/c/c6/OQEIsso.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:OQEIsso.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Vier_Tage_im_September","en":"https://en.wikipedia.org/wiki/Four_Days_in_September"},
     "regions": [
       "sa"
     ],
@@ -4407,6 +4582,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/1/10/CidadedeDeus.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:CidadedeDeus.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/City_of_God_(Film)","en":"https://en.wikipedia.org/wiki/City_of_God_(2002_film)"},
     "regions": [
       "sa"
     ],
@@ -4432,6 +4608,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/6/69/Matir_Moina.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Matir_Moina.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Matir_Moina"},
     "regions": [
       "su"
     ],
@@ -4454,9 +4631,10 @@ globalThis.FILME = [
       "https://www.criterion.com/films/30124-roma"
     ],
     "year": 2018,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjUxNjQ0NTY1N15BMl5BanBnXkFtZTgwNzcxNzk1NjM%40._V1_.jpg",
-    "credit": "https://www.imdb.com/title/tt6155172/mediaviewer/rm2207478272",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/85/Roma_theatrical_poster.png",
+    "credit": "https://en.wikipedia.org/wiki/File:Roma_theatrical_poster.png",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Roma_(2018)","en":"https://en.wikipedia.org/wiki/Roma_(2018_film)"},
     "regions": [
       "ka"
     ],
@@ -4481,6 +4659,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/07_01/2006/0455590/s_151015_0455590_dff8d0d0.jpg?v=2",
     "credit": "https://movieposterdb.com/es/el-ultimo-rey-de-escocia",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_letzte_K%C3%B6nig_von_Schottland_%E2%80%93_In_den_F%C3%A4ngen_der_Macht","en":"https://en.wikipedia.org/wiki/The_Last_King_of_Scotland_(film)"},
     "regions": [
       "af"
     ],
@@ -4504,9 +4683,10 @@ globalThis.FILME = [
       "https://www.arte.tv/de/videos/128668-000-A/fuer-immer-hier/"
     ],
     "year": 2024,
-    "poster": "https://playhousecinema.ca/files/princesscinemas/movie-posters/media_publicwebassets_mm_imstillhere_onesheet_fernanda_311b8ce2-2fa1-ef11-ba59-0efdbb9167fd.jpg",
-    "credit": "https://playhousecinema.ca/movie/im-still-here",
-    "provider": "playhousecinema.ca",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0a/I%27m_Still_Here_%282024_film%29_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:I%27m_Still_Here_(2024_film)_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/F%C3%BCr_immer_hier","en":"https://en.wikipedia.org/wiki/I%27m_Still_Here_(2024_film)"},
     "regions": [
       "sa"
     ],
@@ -4528,9 +4708,10 @@ globalThis.FILME = [
       "https://www.kinofenster.de/filme/filme-des-monats/september-5/200246/september-5-the-day-terror-went-live"
     ],
     "year": 2024,
-    "poster": "https://resizing.flixster.com/XFXXv2GVC0OJgrmYozLgDimwoIU%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2E4NTdmOWE1LTFjYjAtNDkyYy1hOGE0LWVkNmViNzI0NjgzMy5qcGc%3D",
-    "credit": "https://www.rottentomatoes.com/m/september_5",
-    "provider": "rottentomatoes.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/ce/September_5_Tim_Fehlbaum.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:September_5_Tim_Fehlbaum.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/September_5","en":"https://en.wikipedia.org/wiki/September_5_(film)"},
     "regions": [
       "eu",
       "wa",
@@ -4554,9 +4735,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/artikel/fd247618/die-schneegesellschaft"
     ],
     "year": 2023,
-    "poster": "https://cdn.kinocheck.com/i/apvj7by1yc.jpg",
-    "credit": "https://kinocheck.de/film/k36/die-schneegesellschaft-2023",
-    "provider": "kinocheck.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/76/Society_of_the_Snow_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Society_of_the_Snow_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Schneegesellschaft","en":"https://en.wikipedia.org/wiki/Society_of_the_Snow"},
     "regions": [
       "sa"
     ],
@@ -4582,6 +4764,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/4/4b/Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG",
     "credit": "https://en.wikipedia.org/wiki/File:Em_b%C3%A9_H%C3%A0_N%E1%BB%99i.PNG",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Girl_from_Hanoi"},
     "regions": [
       "se"
     ],
@@ -4606,6 +4789,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/ae/Dekada_%2770%2C_poster%2C_2002.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Dekada_'70%2C_poster%2C_2002.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Dekada_%2770_(film)"},
     "regions": [
       "se"
     ],
@@ -4628,9 +4812,10 @@ globalThis.FILME = [
       "https://www.filmfesthamburg.de/film-info/machuca/"
     ],
     "year": 2004,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTY0OTNhODQtZGZjYi00ZWJkLTk4ZTUtMzY5ZGQyMmU5NzFjXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt0378284/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/Machuca_film_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Machuca_film_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Machuca,_mein_Freund","en":"https://en.wikipedia.org/wiki/Machuca"},
     "regions": [
       "sa"
     ],
@@ -4656,6 +4841,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/7/79/Mortu_Nega_%281988%29_Film_Poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Mortu_Nega_(1988)_Film_Poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Mortu_Nega_%E2%80%93_Vom_Tod_verschm%C3%A4ht","en":"https://en.wikipedia.org/wiki/Mortu_Nega"},
     "regions": [
       "af"
     ],
@@ -4682,6 +4868,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/Missing_1982_film.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Missing_1982_film.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Vermi%C3%9Ft_(Film)","en":"https://en.wikipedia.org/wiki/Missing_(1982_film)"},
     "regions": [
       "sa"
     ],
@@ -4707,6 +4894,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/ad/A_Twelve-Year_Night.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:A_Twelve-Year_Night.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/A_Twelve-Year_Night"},
     "regions": [
       "sa"
     ],
@@ -4733,6 +4921,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Teza_%28film%29_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Teza_(film)_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Morgentau_(2008)","en":"https://en.wikipedia.org/wiki/Teza_(film)"},
     "regions": [
       "af",
       "eu"
@@ -4756,9 +4945,10 @@ globalThis.FILME = [
       "https://www.aai.uni-hamburg.de/soa/aktuelles/18-12-11-filmabend.html"
     ],
     "year": 2017,
-    "poster": "https://www.showbizjunkies.com/wp-content/uploads/2017/08/first-they-killed-my-father-poster-405x600.jpg",
-    "credit": "https://www.showbizjunkies.com/tv/first-they-killed-my-father-trailer/",
-    "provider": "showbizjunkies.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/eb/First_They_Killed_My_Father.png",
+    "credit": "https://en.wikipedia.org/wiki/File:First_They_Killed_My_Father.png",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_weite_Weg_der_Hoffnung_(Film)","en":"https://en.wikipedia.org/wiki/First_They_Killed_My_Father_(film)"},
     "regions": [
       "se"
     ],
@@ -4785,6 +4975,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/3/32/The_Killing_Fields_film.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Killing_Fields_film.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Killing_Fields_%E2%80%93_Schreiendes_Land","en":"https://en.wikipedia.org/wiki/The_Killing_Fields_(film)"},
     "regions": [
       "se"
     ],
@@ -4809,6 +5000,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/9/9c/Funan_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Funan_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Funan_(film)"},
     "regions": [
       "se"
     ],
@@ -4835,6 +5027,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/a/a8/Balibo_%282009_film%29.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Balibo_(2009_film).jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Balibo_(Film)","en":"https://en.wikipedia.org/wiki/Balibo_(film)"},
     "regions": [
       "se"
     ],
@@ -4862,6 +5055,7 @@ globalThis.FILME = [
     "poster": "https://metadata-static.plex.tv/9/gracenote/9db2b26cb07ee487be9b5d3f2a1fc9c6.jpg",
     "credit": "https://watch.plex.tv/movie/beatrizs-war",
     "provider": "Plex",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/A_Guerra_da_Beatriz","en":"https://en.wikipedia.org/wiki/Beatriz%27s_War"},
     "regions": [
       "se"
     ],
@@ -4887,6 +5081,7 @@ globalThis.FILME = [
     "poster": "https://trigon-film.s3.amazonaws.com/production/media/films/flame/flyer_large.jpeg",
     "credit": "https://trigon-film.org/de/filme/flame",
     "provider": "trigon-film.org",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Flame_(1996_film)"},
     "regions": [
       "af"
     ],
@@ -4912,6 +5107,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/d/d2/Sarafina_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Sarafina_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Sarafina!","en":"https://en.wikipedia.org/wiki/Sarafina!_(film)"},
     "regions": [
       "af"
     ],
@@ -4938,6 +5134,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/6/62/1976_%28film%29_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:1976_(film)_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/1976_(Film)","en":"https://en.wikipedia.org/wiki/1976_(film)"},
     "regions": [
       "sa"
     ],
@@ -4962,6 +5159,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/08_06/2008/765432/s_765432_1cb6bff7.jpg?v=2",
     "credit": "https://movieposterdb.com/de/der-baader-meinhof-komplex/p/0139YD6ACR20KM5M4H4WAN3GZK",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Baader_Meinhof_Komplex","en":"https://en.wikipedia.org/wiki/The_Baader_Meinhof_Complex"},
     "regions": [
       "eu"
     ],
@@ -4988,6 +5186,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/8/8f/Cry_Freedom.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Cry_Freedom.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Schrei_nach_Freiheit","en":"https://en.wikipedia.org/wiki/Cry_Freedom"},
     "regions": [
       "af"
     ],
@@ -5010,9 +5209,10 @@ globalThis.FILME = [
       "https://www.viennale.at/de/film/persepolis"
     ],
     "year": 2007,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZThjMmZlMjUtMWQ1Ny00Mjk2LWFhMzUtMDE2NzJiNWU0YTFhXkEyXkFqcGc%40._V1_.jpg",
-    "credit": "https://www.imdb.com/it/title/tt0808417/mediaviewer/rm3420537344/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0b/Persepolis_film.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Persepolis_film.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Persepolis_(Film)","en":"https://en.wikipedia.org/wiki/Persepolis_(film)"},
     "regions": [
       "wa",
       "eu"
@@ -5038,6 +5238,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/12_10/2012/1024648/s_1024648_79be3161.jpg?v=2",
     "credit": "https://movieposterdb.com/es/argo",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Argo_(Film)","en":"https://en.wikipedia.org/wiki/Argo_(2012_film)"},
     "regions": [
       "wa",
       "us"
@@ -5065,6 +5266,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/vi/c/c6/Bao_gi%E1%BB%9D_cho_%C4%91%E1%BA%BFn_th%C3%A1ng_M%C6%B0%E1%BB%9Di.jpg",
     "credit": "https://vi.wikipedia.org/wiki/Bao_gi%E1%BB%9D_cho_%C4%91%E1%BA%BFn_th%C3%A1ng_M%C6%B0%E1%BB%9Di",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/When_the_Tenth_Month_Comes"},
     "regions": [
       "se"
     ],
@@ -5087,9 +5289,10 @@ globalThis.FILME = [
       "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?category=ALL&mode=INDEX_FILMS_LIST&movieCd=20162869&pageIndex=1&pageRowSize=10&peopleCd=&s_genre=ALL&searchKeyword=A+Taxi+Driver+&searchType=ALL&strMenuId=010401&userId="
     ],
     "year": 2017,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGNlOTg1NzktYmJhNy00MjVkLWJkYmEtODA4MDc2ODdiNmVmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt6878038/mediaviewer/rm528623872",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/23/A_Taxi_Driver.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:A_Taxi_Driver.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/A_Taxi_Driver","en":"https://en.wikipedia.org/wiki/A_Taxi_Driver"},
     "regions": [
       "oa"
     ],
@@ -5117,6 +5320,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/b/b4/La_Historia_Oficial.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:La_Historia_Oficial.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_offizielle_Geschichte","en":"https://en.wikipedia.org/wiki/The_Official_Story"},
     "regions": [
       "sa"
     ],
@@ -5142,6 +5346,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/07_10/2006/405094/s_405094_65e8fb4d.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/la-vie-des-autres/p/012PFGJ4Q83TD3M3F9VS0EH0BB",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Das_Leben_der_Anderen","en":"https://en.wikipedia.org/wiki/The_Lives_of_Others"},
     "regions": [
       "eu"
     ],
@@ -5165,9 +5370,10 @@ globalThis.FILME = [
       "https://buenosairesherald.com/culture-ideas/film-series/argentina-1985-wins-golden-globe-for-best-picture-in-non-english-language"
     ],
     "year": 2022,
-    "poster": "https://cartelera.elpais.com/assets/uploads/2022/09/30030144/C_24970.jpg",
-    "credit": "https://cartelera.elpais.com/pelicula/argentina-1985/",
-    "provider": "cartelera.elpais.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/af/Argentina_1985.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Argentina_1985.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Argentinien,_1985_%E2%80%93_Nie_wieder","en":"https://en.wikipedia.org/wiki/Argentina,_1985"},
     "regions": [
       "sa"
     ],
@@ -5193,6 +5399,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/22_07/2019/7366338/s_7366338_0ad49661.jpg?v=2",
     "credit": "https://movieposterdb.com/chernobyl-2019/p/01G8YQ42D0DDFR5NZ7HKTGE9BA",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Chernobyl_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Chernobyl_(miniseries)"},
     "regions": [
       "eu"
     ],
@@ -5218,6 +5425,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/8/87/1987_When_the_Day_Comes.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:1987_When_the_Day_Comes.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/1987_(Film)","en":"https://en.wikipedia.org/wiki/1987:_When_the_Day_Comes"},
     "regions": [
       "oa"
     ],
@@ -5240,9 +5448,10 @@ globalThis.FILME = [
       "https://cinechile.cl/pelicula/no"
     ],
     "year": 2012,
-    "poster": "https://cpd-images.b-cdn.net/sm1p3uz6t4hg/3FkD48hOxZeFEEXGDRl1jw/8526fcab3a36094f58b3030b4f6a54ad/AutoImport_No_?aspect_ratio=480%3A720&optimizer=image",
-    "credit": "https://www.cineplex.de/nuernberg/film/no-44DE0000012FWBXJYB",
-    "provider": "cineplex.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e0/No_%282012_film%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:No_(2012_film).jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/No!","en":"https://en.wikipedia.org/wiki/No_(2012_film)"},
     "regions": [
       "sa"
     ],
@@ -5265,9 +5474,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/film/details/539377/the-lady"
     ],
     "year": 2011,
-    "poster": "https://kinolorber.com/media_cache/userFiles/uploads/films/the-lady/full/cohen-CMG14-Full-Image-en-US_copy.jpg",
-    "credit": "https://kinolorber.com/film/the-lady",
-    "provider": "kinolorber.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/a/ab/The-lady-2011-poster-french.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The-lady-2011-poster-french.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Lady","en":"https://en.wikipedia.org/wiki/The_Lady_(2011_film)"},
     "regions": [
       "se"
     ],
@@ -5292,6 +5502,7 @@ globalThis.FILME = [
     "poster": "https://gfx.videobuster.de/archive/v/cRUaab689BgMCw-kw_S9VFwcz0lMkawrSUyRqYlMkZpbWGZJTJGanBlZyUyRmPHqNdkqmbtZvvcZWawYdk1ZmMwNGYzLmpwZyZyPWimMDA/bornholmer-strasse-stream-cover.jpg",
     "credit": "https://www.videobuster.de/dvd-bluray-verleih/197735/bornholmer-strasse",
     "provider": "videobuster.de",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Bornholmer_Stra%C3%9Fe_(Film)"},
     "regions": [
       "eu"
     ],
@@ -5316,6 +5527,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_07/2003/0301357/s_29118_0301357_7d470b1d.jpg?v=2",
     "credit": "https://movieposterdb.com/de/good-bye-lenin",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Good_Bye,_Lenin!","en":"https://en.wikipedia.org/wiki/Good_Bye,_Lenin!"},
     "regions": [
       "eu"
     ],
@@ -5341,6 +5553,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/05_03/2004/0395169/s_10617_0395169_4510c281.jpg?v=2",
     "credit": "https://movieposterdb.com/hotel-rwanda/p/010BQ2183GAVRD1AC59YWJGWZB",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Hotel_Ruanda","en":"https://en.wikipedia.org/wiki/Hotel_Rwanda"},
     "regions": [
       "af"
     ],
@@ -5364,9 +5577,10 @@ globalThis.FILME = [
       "https://www.fiff.ch/en/sometimes-april"
     ],
     "year": 2005,
-    "poster": "https://m.media-amazon.com/images/S/pv-target-images/a2297fceea27018229b7978d4b7da79250a4d8d9c576974fd723707afce44218.jpg",
-    "credit": "https://www.primevideo.com/detail/Sometimes-in-April/0SZMST4S07PEG5POQCL10W1WNP",
-    "provider": "primevideo.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Sometimes_in_april.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Sometimes_in_april.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Als_das_Morden_begann","en":"https://en.wikipedia.org/wiki/Sometimes_in_April"},
     "regions": [
       "af"
     ],
@@ -5392,6 +5606,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/22_01/2020/8633462/s_8633462_b4fcf4f0.jpg?v=2",
     "credit": "https://movieposterdb.com/quo-vadis-aida/p/01FRF97NC0WK3W56D15RB8NMD2",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Quo_Vadis,_Aida%3F","en":"https://en.wikipedia.org/wiki/Quo_Vadis,_Aida%3F"},
     "regions": [
       "eu"
     ],
@@ -5417,6 +5632,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/0/05/Invictus-poster.png",
     "credit": "https://en.wikipedia.org/wiki/File:Invictus-poster.png",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Invictus_%E2%80%93_Unbezwungen","en":"https://en.wikipedia.org/wiki/Invictus_(film)"},
     "regions": [
       "af"
     ],
@@ -5439,9 +5655,10 @@ globalThis.FILME = [
       "https://www.filmlinc.org/films/ilo-ilo/"
     ],
     "year": 2013,
-    "poster": "https://filmmovement.com/userFiles/uploads/films/ilo-ilo/ilo-ilo_cover.jpg",
-    "credit": "https://filmmovement.com/product/ilo-ilo",
-    "provider": "filmmovement.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/97/Ilo_Ilo_Movie_Poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Ilo_Ilo_Movie_Poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Ilo_Ilo","en":"https://en.wikipedia.org/wiki/Ilo_Ilo"},
     "regions": [
       "se"
     ],
@@ -5467,6 +5684,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/d/da/Osama_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Osama_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Osama_(Film)","en":"https://en.wikipedia.org/wiki/Osama_(film)"},
     "regions": [
       "su"
     ],
@@ -5492,6 +5710,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/5/5a/Blooddiamondposter.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Blooddiamondposter.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Blood_Diamond","en":"https://en.wikipedia.org/wiki/Blood_Diamond"},
     "regions": [
       "af"
     ],
@@ -5515,9 +5734,10 @@ globalThis.FILME = [
       "https://www.fbw-filmbewertung.com/film/und_dann_der_regen"
     ],
     "year": 2010,
-    "poster": "https://pragda.com/wp-content/uploads/2014/12/EventheRain_Poster.jpg",
-    "credit": "https://pragda.com/film/even-the-rain/",
-    "provider": "pragda.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e6/EvenTheRain.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:EvenTheRain.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Und_dann_der_Regen","en":"https://en.wikipedia.org/wiki/Even_the_Rain"},
     "regions": [
       "sa"
     ],
@@ -5542,6 +5762,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/06_04/2006/0475276/s_109613_0475276_d95357f2.jpg?v=2",
     "credit": "https://movieposterdb.com/united-93",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Flug_93","en":"https://en.wikipedia.org/wiki/United_93_(film)"},
     "regions": [
       "us"
     ],
@@ -5564,9 +5785,10 @@ globalThis.FILME = [
       "https://www.filmdienst.de/artikel/fd228994/der-junge-der-den-wind-einfing"
     ],
     "year": 2019,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjM2OTg5MTA0OV5BMl5BanBnXkFtZTgwNTMyNTY0NzM%40._V1_FMjpg_UX1000_.jpg",
-    "credit": "https://www.imdb.com/title/tt7533152/",
-    "provider": "imdb.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/4/44/The_Boy_Who_Harnessed_the_Wind.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Boy_Who_Harnessed_the_Wind.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Der_Junge,_der_den_Wind_einfing","en":"https://en.wikipedia.org/wiki/The_Boy_Who_Harnessed_the_Wind"},
     "regions": [
       "af"
     ],
@@ -5592,6 +5814,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/10_07/2010/1285016/s_1285016_e7b7dbae.jpg?v=2",
     "credit": "https://movieposterdb.com/the-social-network",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Social_Network","en":"https://en.wikipedia.org/wiki/The_Social_Network"},
     "regions": [
       "us"
     ],
@@ -5617,6 +5840,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/d/de/The_First_Graderfilm.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_First_Graderfilm.jpg",
     "provider": "Wikipedia",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/The_First_Grader"},
     "regions": [
       "af"
     ],
@@ -5641,6 +5865,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/15_12/2015/1596363/s_1596363_1853e3fd.jpg?v=2",
     "credit": "https://movieposterdb.com/de/the-big-short",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/The_Big_Short_(Film)","en":"https://en.wikipedia.org/wiki/The_Big_Short_(film)"},
     "regions": [
       "us"
     ],
@@ -5667,6 +5892,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/8/82/The_Milk_Of_Sorrow.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:The_Milk_Of_Sorrow.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Eine_Perle_Ewigkeit","en":"https://en.wikipedia.org/wiki/The_Milk_of_Sorrow"},
     "regions": [
       "sa"
     ],
@@ -5689,9 +5915,10 @@ globalThis.FILME = [
       "https://trigon-film.org/de/filme/timbuktu/"
     ],
     "year": 2014,
-    "poster": "https://www.trigon-film.org/en/shop/Posters_One_Sheet/Timbuktu/cover_full.jpg",
-    "credit": "https://www.trigon-film.org/en/shop/Posters_One_Sheet/Timbuktu",
-    "provider": "trigon-film.org",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/7d/Timbuktu_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Timbuktu_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Timbuktu_(2014)","en":"https://en.wikipedia.org/wiki/Timbuktu_(2014_film)"},
     "regions": [
       "af"
     ],
@@ -5717,6 +5944,7 @@ globalThis.FILME = [
     "poster": "https://de.web.img2.acsta.net/img/85/70/8570fab27e1320195a8b20e63aa7a0f1.jpg",
     "credit": "https://www.filmstarts.de/kritiken/278597.html",
     "provider": "Filmstarts",
+    "wiki": {"en":"https://letterboxd.com/film/samia-2024/"},
     "regions": [
       "af"
     ],
@@ -5741,6 +5969,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/23_09/2016/3774114/s_snowden-movie-poster_a40b4f84.jpg?v=2",
     "credit": "https://movieposterdb.com/snowden/p/01HAYD36T0BPZ3YZYV1SRKV3FA",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Snowden_(Film)","en":"https://en.wikipedia.org/wiki/Snowden_(film)"},
     "regions": [
       "us",
       "oa"
@@ -5763,9 +5992,10 @@ globalThis.FILME = [
       "https://www.netflix.com/tudum/articles/the-swimmers-release-date-cast-news?inapp=trueOs"
     ],
     "year": 2022,
-    "poster": "https://www.hoefekino.de/fileadmin/hackesche-hoefe/media/Archiv/2023_Plakate/S_/Schwimmerinnen_Plakat.jpg",
-    "credit": "https://www.hoefekino.de/filme/die-schwimmerinnen-29470/",
-    "provider": "hoefekino.de",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/9/99/The_Swimmers.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:The_Swimmers.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Die_Schwimmerinnen","en":"https://en.wikipedia.org/wiki/The_Swimmers_(2022_film)"},
     "regions": [
       "eu",
       "wa",
@@ -5792,6 +6022,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/22_08/2022/12262116/s_12262116_43feb770.jpg?v=2",
     "credit": "https://movieposterdb.com/thirteen-lives/p/01GAP4BCH813XYM2FNK16NHSR1",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Dreizehn_Leben","en":"https://en.wikipedia.org/wiki/Thirteen_Lives"},
     "regions": [
       "se"
     ],
@@ -5816,6 +6047,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/22_05/2021/13649036/s_13649036_d0a50040.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/help-2021/p/01G4AVNMHGMCGH8J2Z0CS7FBA2",
     "provider": "MoviePosterDB",
+    "wiki": {"en":"https://en.wikipedia.org/wiki/Help_(2021_TV_film)"},
     "regions": [
       "eu"
     ],
@@ -5841,6 +6073,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/26_10/2025/32056314/s_kabul-movie-poster_93110ee5.jpg?v=2",
     "credit": "https://movieposterdb.com/de/kabul/p/01M5X5FGBWW6922Q4AZQ0PH3M1",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Kabul_%E2%80%93_Flucht_aus_der_H%C3%B6lle","en":"https://en.wikipedia.org/wiki/Kabul_(TV_series)"},
     "regions": [
       "su"
     ],
@@ -5868,6 +6101,7 @@ globalThis.FILME = [
     "poster": "https://posters.movieposterdb.com/26_09/2024/24373036/s_bucha-movie-poster_becaf841.jpg?v=2",
     "credit": "https://movieposterdb.com/fr/bucha/p/01M3BXHSAG5ECJMRF3VWS01GBJ",
     "provider": "MoviePosterDB",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Butscha_Unbroken","en":"https://en.wikipedia.org/wiki/Bucha_(film)"},
     "regions": [
       "eu"
     ],
@@ -5894,6 +6128,7 @@ globalThis.FILME = [
     "poster": "https://upload.wikimedia.org/wikipedia/en/6/61/Io_capitano_2023_film_poster.jpg",
     "credit": "https://en.wikipedia.org/wiki/File:Io_capitano_2023_film_poster.jpg",
     "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Ich_Capitano","en":"https://en.wikipedia.org/wiki/Io_capitano"},
     "regions": [
       "af"
     ],
@@ -5917,9 +6152,10 @@ globalThis.FILME = [
       "https://www.apple.com/tv-pr/news/2024/02/apple-original-films-lands-critically-acclaimed-feature-fancy-dance-starring-academy-award-nominee-lily-gladstone-and-hailing-from-director-and-co-writer-erica-tremblay/"
     ],
     "year": 2023,
-    "poster": "https://www.cowboysindians.com/wp-content/uploads/2024/02/FancyDancePoster2.jpg",
-    "credit": "https://www.cowboysindians.com/2024/04/lily-gladstone-ready-to-fancy-dance/",
-    "provider": "cowboysindians.com",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/60/Fancy_Dance_poster.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Fancy_Dance_poster.jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Fancy_Dance","en":"https://en.wikipedia.org/wiki/Fancy_Dance_(film)"},
     "regions": [
       "us"
     ],
@@ -5942,9 +6178,10 @@ globalThis.FILME = [
       "https://www.netflix.com/tudum/articles/adolescence-cast-release-date-photos-news"
     ],
     "year": 2025,
-    "poster": "https://www.filmtv.it/imgbank/articoli/inline/67cef6a10d680-adolescence-poster.jpg",
-    "credit": "https://www.filmtv.it/articoli/1635/adolescence-serie-netflix-trama-cast-spiegazione-foto/",
-    "provider": "filmtv.it",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/5/5d/Adolescence_%28TV_series%29.jpg",
+    "credit": "https://en.wikipedia.org/wiki/File:Adolescence_(TV_series).jpg",
+    "provider": "Wikipedia",
+    "wiki": {"de":"https://de.wikipedia.org/wiki/Adolescence_(Fernsehserie)","en":"https://en.wikipedia.org/wiki/Adolescence_(TV_series)"},
     "regions": [
       "eu"
     ],

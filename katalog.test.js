@@ -32,6 +32,8 @@ test('Bildnachweise, kleine MPDB-Vorschauen und Quellen sind konsistent',()=>{
   for(const f of films){
     for(const url of [f.poster,f.credit,...f.sources])assert.equal(new URL(url).protocol,'https:');
     assert.ok(f.provider);
+    assert.ok(Object.keys(f.wiki).length);
+    for(const [lang,url] of Object.entries(f.wiki))assert.match(url,lang==='de'?/^https:\/\/de\.wikipedia\.org\/wiki\/./:/^https:\/\/((en|pt)\.wikipedia\.org\/wiki|letterboxd\.com\/film)\/./);
     if(f.provider==='MoviePosterDB'){
       assert.equal(new URL(f.poster).host,'posters.movieposterdb.com');
       assert.ok(new URL(f.poster).pathname.split('/').pop().startsWith('s_'));
@@ -128,9 +130,6 @@ test('Impressum und Datenschutz sind erreichbar und laden nichts von außen',()=
     assert.match(page,/01099 Dresden/);assert.match(page,/mailto:/);
     assert.doesNotMatch(page,/<script|src="https?:/);
   }
-  // Die genannte Zahl der Plakate stimmt mit dem Katalog überein.
-  const count=films.filter(f=>f.provider==='MoviePosterDB').length;
-  assert.ok(read('datenschutz.html').includes(count+' Vorschaubilder'));
 });
 // Stellt den Katalog um und muss deshalb zuletzt laufen.
 test('Die englische Fassung ist vollständig',()=>{
