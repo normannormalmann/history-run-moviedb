@@ -10,7 +10,7 @@ Eine chronologische Reise von der Eiszeit bis in die Gegenwart. Der Katalog enth
 
 ## Start
 
-Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt zuerst gestaltete Titelkarten. Mit **Plakate laden** kommen 74 Vorschauen von MoviePosterDB dazu. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
+Öffne `index.html` in einem aktuellen Browser. Die Anwendung funktioniert als statische Seite direkt aus dem Projektordner. Die Bilder der Filme und Serien benötigen eine Internetverbindung. Die Webseite zeigt 74 Vorschauen von MoviePosterDB und sonst gestaltete Titelkarten. Bei einem Ladefehler bleibt eine gestaltete Titelkarte mit Titel und Jahr sichtbar.
 
 - **EN** oben rechts stellt die Seite auf Englisch um, **DE** zurück auf Deutsch. Beim ersten Besuch entscheidet die Sprache des Browsers.
 - Der **Zeitstrahl** bleibt beim Scrollen oben stehen und zeigt, in welcher Zeit du gerade bist. Ein Tippen oder Ziehen springt in eine andere Zeit. Mit den Pfeiltasten geht es Reihe für Reihe weiter.
@@ -72,7 +72,7 @@ Die erzeugte Datei liegt unter `dist/Filmzeitreise.html`. Das Titelpanorama ist 
 
 [Alle 237 Bildnachweise](BILDNACHWEISE.md) sind auch in der Anwendung verlinkt. © Filmplakate und Seriencover bei den jeweiligen Rechteinhabern. Quellenhinweise ersetzen keine Veröffentlichungserlaubnis. Für 74 Titel kommt die [Vorschau-Einbettung von MoviePosterDB](https://movieposterdb.com/it/embed/docs) zum Einsatz. Bei den übrigen 163 Motiven ist eine öffentliche Nutzung nicht geklärt. Webseite und README zeigen sie deshalb nicht.
 
-Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Auf der Webseite laden Plakate deshalb erst nach Zustimmung. Die Wahl speichert der Browser lokal. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Unter **Fortschritt & Einstellungen** lässt sie sich jederzeit ändern. Die lokale Datei lädt alle Motive ohne Rückfrage. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
+Beim Abruf der Bilder erhält der jeweilige Anbieter die üblichen Verbindungsdaten. Das Projekt enthält keine Analyse- oder Tracking-Skripte. Unter **Fortschritt & Einstellungen** lassen sich die Plakate abschalten. Die Wahl speichert der Browser lokal. Die lokale Datei lädt alle Motive ohne Rückfrage. Vor öffentlicher Bereitstellung sind die Nutzungsbedingungen und Rechte für den konkreten Einsatz zu prüfen.
 
 <!-- KATALOG:START -->
 ## Katalog

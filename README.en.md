@@ -10,7 +10,7 @@
 
 ## Getting started
 
-Open `index.html` in a current browser. The app is a static page and runs straight from the project folder. Images need an internet connection. The website starts with designed title cards. **Load posters** adds 74 previews from MoviePosterDB. They only load after you agree, because the provider then sees your IP address.
+Open `index.html` in a current browser. The app is a static page and runs straight from the project folder. Images need an internet connection. The website shows 74 previews from MoviePosterDB and designed title cards for everything else. The provider sees your IP address. You can switch the posters off under **Progress & settings**.
 
 - **EN** and **DE** at the top right switch the language. On your first visit the browser language decides.
 - The **timeline** stays at the top as you scroll and shows which period you are in. Tap or drag to jump to another time. The arrow keys move row by row.

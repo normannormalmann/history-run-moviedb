@@ -158,9 +158,9 @@ function init(){
   const storeKey='filmzeitreise.1', legacy='zeitreise-spielfilme-100-v1';
   const base={chapter:0,route:'all',region:'',shelf:'',type:'',lens:'',search:'',unseen:false};
   let state={...base},seen=new Set(),saved=new Set(),view='grid',images,ok=true;
-  // Im Netz laden Plakate erst nach Zustimmung: null = noch nicht gefragt.
+  // Im Netz laden die Vorschauen von MoviePosterDB, bis jemand sie abschaltet: null = nichts gewählt.
   let consent=null;
-  images=local?'all':'none';
+  images=local?'all':'mpdb';
   const agree=yes=>{consent=yes;images=yes?'mpdb':'none'};
   let active=null,visible=[],timer,lastScroll=0,detailList=[],focusTarget=null;
   const byId=id=>list.find(x=>x.id===id);
@@ -258,7 +258,6 @@ function init(){
     $('eras').querySelectorAll('button').forEach((el,i)=>pressed(el,i===state.chapter));
     const label=state.shelf==='seen'?t('Gesehen','Watched'):state.shelf==='saved'?t('Merkliste','Watchlist'):state.route==='world'?t('Weltreise','World tour'):state.route==='short'?t('Kurzroute','Short route'):state.route==='nap'?t('Napoleon bis 1848','Napoleon to 1848'):t('Chronologisch','Chronological');
     $('result').textContent=label+(state.region?' · '+REGIONS[state.region]:'')+' · '+visible.length+' '+titles(visible.length);
-    $('posters').hidden=local||consent!==null;
     $('reset').hidden=Object.keys(base).every(k=>state[k]===base[k]);
     $('empty').hidden=visible.length!==0;
     [$('emptyHeading').textContent,$('emptyText').textContent]=
@@ -519,7 +518,6 @@ function init(){
     if(!pool.length){toast(t('Für diese Filter gibt es keinen Titel.','There is no title for these filters.'));return}
     detailList=[...visible];detail(pool[Math.floor(Math.random()*pool.length)]);
   };
-  $('loadPosters').onclick=()=>{agree(true);persist();render();$('info').focus({preventScroll:true})};
   $('reset').onclick=$('all').onclick=()=>reset({},true);
   $('shelf').onclick=()=>reset({shelf:state.shelf==='saved'?'':'saved'},true);
   $('seenList').onclick=()=>reset({shelf:state.shelf==='seen'?'':'seen'},true);
@@ -724,7 +722,7 @@ function init(){
       <div class="actions"><button id="download" class="primary">${t('Sicherung speichern','Save backup')}</button><button id="upload" class="glass">${t('Sicherung einlesen','Load backup')}</button><input id="import" type="file" accept=".json,application/json" hidden></div>
       <p id="feedback" role="status">${t('Beim Einlesen werden beide Listen zusammengeführt.','Loading a backup merges both lists.')}</p>
       <h3>${t('Externe Bildquellen','External image sources')}</h3>
-      <p>${t('Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Auf der Webseite laden sie erst, wenn du zustimmst. Ohne externe Bilder erscheinen gestaltete Titelkarten.','When posters load, the image server receives connection data such as your IP address. On the website they only load once you agree. Without external images you see designed title cards.')}</p>
+      <p>${t('Beim Laden der Plakate erhält der jeweilige Bildserver Verbindungsdaten wie deine IP-Adresse. Du kannst sie hier abschalten. Ohne externe Bilder erscheinen gestaltete Titelkarten.','When posters load, the image server receives connection data such as your IP address. You can switch them off here. Without external images you see designed title cards.')}</p>
       <label class="choice"><select aria-label="${t('Bildquellen','Image sources')}" id="images">${local?'<option value="all">'+t('Alle externen Motive','All external images')+'</option>':''}<option value="mpdb">${t('Nur MoviePosterDB','MoviePosterDB only')}</option><option value="none">${t('Nur lokale Titelkarten','Local title cards only')}</option></select></label>`);
     $('images').value=images;
     $('images').onchange=e=>{if(local)images=e.target.value;else agree(e.target.value==='mpdb');persist();render()};

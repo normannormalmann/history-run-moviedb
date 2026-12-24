@@ -307,8 +307,6 @@ span[data-icon]:empty{width:20px;height:20px}
 #failed{display:none;padding:40px 0;font-size:18px}
 html.failed #failed{display:block}
 html.failed :is(#programm,body>footer){display:none}
-#posters{padding:6px 0 2px}
-#loadPosters{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
 .link{min-height:32px}
 .footerActions>*{display:inline-flex;align-items:center;min-height:44px}
 .links a,.credit a,.sheet td a{display:inline-block;padding:3px 0;min-height:24px}

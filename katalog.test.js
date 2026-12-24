@@ -130,7 +130,7 @@ test('Impressum und Datenschutz sind erreichbar und laden nichts von außen',()=
   }
   // Die genannte Zahl der Plakate stimmt mit dem Katalog überein.
   const count=films.filter(f=>f.provider==='MoviePosterDB').length;
-  assert.ok(read('datenschutz.html').includes(count+' Vorschaubilder')&&index.includes(count+' Plakate kommen'));
+  assert.ok(read('datenschutz.html').includes(count+' Vorschaubilder'));
 });
 // Stellt den Katalog um und muss deshalb zuletzt laufen.
 test('Die englische Fassung ist vollständig',()=>{
